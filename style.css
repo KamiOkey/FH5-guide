@@ -152,7 +152,17 @@ tbody tr:last-child td{border-bottom:none}
 .lvl.d{background:#8a94a3}.lvl.c{background:#5a9e5f}.lvl.b{background:#3b82c4}
 .lvl.a{background:#8e5fc7}.lvl.s1{background:#e0a02a}.lvl.s2{background:var(--accent)}
 .lvl.x{background:linear-gradient(135deg,var(--accent),#8e5fc7)}
+.lvl.r{background:linear-gradient(135deg,#c0392b,#7a1f1a)}
 .pi-val{font-size:11px;color:var(--text-3);display:block;margin-top:2px}
+
+/* ---------- 游戏切换器 ---------- */
+.game-switch{display:flex;gap:3px;background:var(--bg);padding:3px;border-radius:8px;margin-right:14px}
+.game-switch button{
+  padding:6px 14px;border:none;border-radius:6px;background:transparent;
+  color:var(--text-2);cursor:pointer;font-size:12px;font-weight:600;transition:.15s;
+}
+.game-switch button:hover{color:var(--text)}
+.game-switch button.active{background:var(--accent);color:#fff;box-shadow:0 1px 4px rgba(232,69,44,.25)}
 .stat-bar{display:inline-block;width:36px;height:5px;background:var(--border);border-radius:3px;vertical-align:middle;margin-left:4px;overflow:hidden}
 .stat-bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
 .na{color:var(--text-3);font-size:11px}

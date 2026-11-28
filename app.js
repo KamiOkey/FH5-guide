@@ -1,8 +1,9 @@
 /* ============================================================
-   FH5 查攻略助手 - 前端逻辑
+   Forza 查攻略助手 - 前端逻辑（支持 FH5 / FH6 切换）
    ============================================================ */
 
 const STATE = {
+  game: 'fh5',           // 当前游戏：fh5 / fh6
   vehicles: [],
   recs: [],
   filters: { classes:new Set(), categories:new Set(), makes:new Set(), acqs:new Set(), search:'', onlyPI:false },
@@ -11,9 +12,29 @@ const STATE = {
   sort: 'pi_desc',
 };
 
+/* ---------- 游戏配置 ---------- */
+const GAMES = {
+  fh5: {
+    name:'地平线 5', sub:'墨西哥', classes:['D','C','B','A','S1','S2','X'], dataBase:'data/',
+    tiers:[
+      ['D','100–499','入门级'], ['C','500–599','初级'], ['B','600–699','中级'],
+      ['A','700–799','高级'], ['S1','800–899','高性能跑车级'], ['S2','900–998','顶级超跑'],
+      ['X','999+','需重度改装才能达到，原厂车不可达'],
+    ],
+  },
+  fh6: {
+    name:'地平线 6', sub:'日本', classes:['D','C','B','A','S1','S2','R'], dataBase:'data/fh6/',
+    tiers:[
+      ['D','100–400','入门级'], ['C','401–500','初级'], ['B','501–600','中级'],
+      ['A','601–700','高级'], ['S1','701–800','高性能跑车级'], ['S2','801–900','顶级超跑'],
+      ['R','901–998','顶级原厂车，地平线 6 最高等级'],
+    ],
+  },
+};
+
 /* ---------- 中英映射 ---------- */
-const CLASS_ZH = {D:'D 级',C:'C 级',B:'B 级',A:'A 级',S1:'S1 级',S2:'S2 级',X:'X 级'};
-const CLASS_ORDER = ['D','C','B','A','S1','S2','X'];
+const CLASS_ZH = {D:'D 级',C:'C 级',B:'B 级',A:'A 级',S1:'S1 级',S2:'S2 级',X:'X 级',R:'R 级'};
+let CLASS_ORDER = ['D','C','B','A','S1','S2','X'];  // 随游戏切换
 
 const CAT_ZH = {
   'Backstage, Super Saloons':'后台·超级轿车','Buggies':'沙丘车','Classic Muscle':'经典肌肉车',
@@ -100,22 +121,46 @@ function statBar(v){
 }
 
 /* ---------- 数据加载 ---------- */
+function dataUrl(type){
+  const base=GAMES[STATE.game].dataBase;
+  const file=type==='vehicles'?'vehicles.json':'recommendations.json';
+  return base+file;
+}
+
 async function loadData(){
   const badge=$('#dataBadge');
+  badge.textContent='数据加载中…'; badge.className='badge loading';
   try{
     const [vr,rr]=await Promise.all([
-      fetch('data/vehicles_raw.json').then(r=>{if(!r.ok)throw 0;return r.json()}),
-      fetch('data/recommendations_raw.json').then(r=>{if(!r.ok)throw 0;return r.json()}),
+      fetch(dataUrl('vehicles')).then(r=>{if(!r.ok)throw 0;return r.json()}),
+      fetch(dataUrl('recommendations')).then(r=>{if(!r.ok)throw 0;return r.json()}),
     ]);
     STATE.vehicles=vr; STATE.recs=rr;
-    badge.textContent=`✓ ${vr.length} 辆车 · ${rr.length} 条推荐`;
+    CLASS_ORDER=[...GAMES[STATE.game].classes];
+    badge.textContent=`✓ ${GAMES[STATE.game].name} · ${vr.length} 辆车 · ${rr.length} 条推荐`;
     badge.className='badge';
+    // 切换游戏时重置筛选
+    STATE.filters={classes:new Set(),categories:new Set(),makes:new Set(),acqs:new Set(),search:'',onlyPI:false};
+    STATE.page=1;
+    $$('.chip').forEach(c=>c.classList.remove('active'));
+    $$('.check-item input').forEach(c=>c.checked=false);
+    $('#searchInput').value=''; $('#onlyWithPI').checked=false;
     initFilters();
-    renderTable();
+    applyFilters();
     initRecPage();
+    // 更新关于页文案里的游戏名 + 动态生成等级表
+    renderClassTable();
   }catch(e){
     badge.textContent='数据加载失败'; badge.className='badge error';
+    console.error('数据加载失败:',e);
   }
+}
+
+async function switchGame(game){
+  if(game===STATE.game)return;
+  STATE.game=game;
+  $$('.game-switch button').forEach(b=>b.classList.toggle('active',b.dataset.game===game));
+  await loadData();
 }
 
 /* ---------- 筛选器初始化 ---------- */
@@ -350,7 +395,23 @@ function renderRecs(){
   };
 }
 function lvColor(lv){
-  return {D:'#8a94a3',C:'#5a9e5f',B:'#3b82c4',A:'#8e5fc7',S1:'#e0a02a',S2:'#e8452c',X:'#7a3fd0'}[lv]||'#5b6472';
+  return {D:'#8a94a3',C:'#5a9e5f',B:'#3b82c4',A:'#8e5fc7',S1:'#e0a02a',S2:'#e8452c',X:'#7a3fd0',R:'#c0392b'}[lv]||'#5b6472';
+}
+
+/* ---------- 动态生成性能等级说明表（随游戏切换） ---------- */
+function renderClassTable(){
+  const g=GAMES[STATE.game];
+  const head='<tr><th>等级</th><th>PI 区间</th><th>说明</th></tr>';
+  const rows=g.tiers.map(([c,range,desc])=>
+    `<tr><td><span class="lvl ${c.toLowerCase()}">${c}</span></td><td>${range}</td><td>${desc}</td></tr>`
+  ).join('');
+  const table=$('#classTable');
+  if(table)table.innerHTML=head+rows;
+  $$('.game-name').forEach(el=>el.textContent=g.name);
+  $$('.game-name-inline').forEach(el=>el.textContent=`（${g.name} · ${g.sub}）`);
+  const recDesc=$('.rec-intro-desc');
+  if(recDesc)recDesc.innerHTML=`比赛常限制车辆类别与性能等级。下面按类别和等级整理推荐用车，点击调校码即可复制。${g.sub==='日本'?'<b>R 级（901–998）是最高等级</b>，均为顶级原厂车。':'<b>X 级（999+）需重度改装</b>才能达到，原厂车最高到 S2。'}`;
+  document.title=`${g.name} 查攻略助手 · 车辆库与推荐用车`;
 }
 
 /* ---------- 标签切换 ---------- */
@@ -374,9 +435,12 @@ $('#exportBtn').addEventListener('click',()=>{
   const csv='\uFEFF'+[head,...rows].map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(',')).join('\r\n');
   const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);
-  a.download='FH5车辆筛选结果.csv';a.click();URL.revokeObjectURL(a.href);
+  a.download=`${STATE.game.toUpperCase()}车辆筛选结果.csv`;a.click();URL.revokeObjectURL(a.href);
   toast(`✓ 已导出 ${list.length} 辆车`);
 });
+
+/* ---------- 游戏切换绑定 ---------- */
+$$('.game-switch button').forEach(b=>b.addEventListener('click',()=>switchGame(b.dataset.game)));
 
 /* ---------- 启动 ---------- */
 loadData();
