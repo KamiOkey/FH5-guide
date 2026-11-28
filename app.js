@@ -296,7 +296,7 @@ function renderTable(){
     const acq=v.acquisition.map(a=>`<span class="acq-tag ${ACQ_HOT.has(a)?'hot':''}">${esc(acqZh(a))}</span>`).join('');
     const dlc=v.added && v.added!=='Launch'?`<span class="acq-tag" style="background:#f0ecff;color:#6b46a8">${esc(v.added)}</span>`:'';
     return `<tr>
-      <td><div class="car-name">${esc(v.name_en)}</div><div class="car-zh">${esc(makeZh(v.make))} · ${v.year}</div></td>
+      <td><div class="car-name clickable" data-car="${esc(v.name_en)}" title="点击查看车辆详情">${esc(v.name_en)}</div><div class="car-zh">${esc(makeZh(v.make))} · ${v.year}</div></td>
       <td><span class="cat-tag">${esc(catZh(v.category))}</span></td>
       <td class="center">${lvlBadge(v.pi_class)}<span class="pi-val">${v.pi??'—'}</span></td>
       <td class="center">${statBar(v.stats?.speed)}</td>
@@ -442,6 +442,77 @@ $('#exportBtn').addEventListener('click',()=>{
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);
   a.download=`${STATE.game.toUpperCase()}车辆筛选结果.csv`;a.click();URL.revokeObjectURL(a.href);
   toast(`✓ 已导出 ${list.length} 辆车`);
+});
+
+/* ---------- 车辆详情弹窗 ---------- */
+function driveSVG(drivetrain){
+  const d=(drivetrain||'').toUpperCase();
+  // 简化车辆俯视图：车身 + 四个轮子，驱动轮高亮
+  const fwd=d==='FWD', rwd=d==='RWD';
+  const fw=fwd?'var(--accent)':'#8a94a3', rw=rwd?'var(--accent)':'#8a94a3';
+  return `<svg viewBox="0 0 120 76" xmlns="http://www.w3.org/2000/svg">
+    <rect x="46" y="10" width="28" height="56" rx="9" fill="#e8eaee" stroke="#8a94a3" stroke-width="2"/>
+    <rect x="52" y="16" width="16" height="18" rx="4" fill="#c8ccd3"/>
+    <rect x="8" y="14" width="16" height="12" rx="3" fill="${fw}"/>
+    <rect x="96" y="14" width="16" height="12" rx="3" fill="${fw}"/>
+    <rect x="8" y="50" width="16" height="12" rx="3" fill="${rw}"/>
+    <rect x="96" y="50" width="16" height="12" rx="3" fill="${rw}"/>
+  </svg>`;
+}
+
+function rarityOf(v){
+  const pi=v.pi||0;
+  if(pi>=900)return ['legendary','传奇'];
+  if(pi>=800)return ['epic','史诗'];
+  if(pi>=600)return ['rare','稀有'];
+  return ['common','普通'];
+}
+
+function openCarModal(name){
+  const v=STATE.vehicles.find(x=>x.name_en===name);
+  if(!v)return;
+  const [rcls,rzh]=rarityOf(v);
+  const img=v.image
+    ? `<img class="mc-img" src="${esc(v.image)}" alt="${esc(v.name_en)}" onerror="this.outerHTML='<div class=&quot;mc-img-placeholder&quot;>暂无图片</div>'">`
+    : `<div class="mc-img-placeholder">暂无图片</div>`;
+  const s=v.stats||{};
+  const statCell=(k,label)=>`<div class="mc-stat"><div class="v">${s[k]!=null?s[k]:'—'}</div><div class="k">${label}</div></div>`;
+  $('#modalContent').innerHTML=`
+    <div class="mc-head">
+      <div class="mc-title">${esc((v.model||'').toUpperCase())}</div>
+      <div class="mc-make">${esc((v.make||'').toUpperCase())}</div>
+      <div class="mc-year">${v.year}</div>
+    </div>
+    ${img}
+    <div class="mc-info">
+      <div class="mc-bar">
+        <div class="mc-drive">${driveSVG(v.drivetrain)}</div>
+        <div class="mc-class">${lvlBadge(v.pi_class)}<span class="mc-pi">${v.pi||'—'}</span></div>
+      </div>
+      <div class="mc-rarity ${rcls}"><span>${rzh}</span><span class="mc-download">⇩</span></div>
+      <div class="mc-stats">
+        ${statCell('speed','速度')}${statCell('handling','操控')}${statCell('acceleration','加速')}
+        ${statCell('launch','起步')}${statCell('braking','制动')}${statCell('offroad','越野')}
+      </div>
+      <div class="mc-meta">
+        <div><b>类别：</b>${esc(catZh(v.category))}</div>
+        <div><b>获取：</b>${v.acquisition.map(acqZh).join(' / ')}</div>
+        <div><b>动力：</b>${v.power_hp||'—'} HP &nbsp; <b>重量：</b>${v.weight_lbs||'—'} lbs</div>
+        ${v.top_speed_mph?`<div><b>极速：</b>${v.top_speed_mph} mph</div>`:''}
+        ${v.price_cr?`<div><b>价格：</b>${Number(v.price_cr).toLocaleString()} CR</div>`:''}
+      </div>
+    </div>`;
+  $('#carModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeCarModal(){
+  $('#carModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCarModal()});
+$('#vehicleBody').addEventListener('click',e=>{
+  const el=e.target.closest('[data-car]');
+  if(el)openCarModal(el.dataset.car);
 });
 
 /* ---------- 游戏切换绑定 ---------- */

@@ -154,6 +154,14 @@
 
 <div id="toast" class="toast"></div>
 
+<!-- 车辆详情弹窗 -->
+<div id="carModal" class="modal" onclick="if(event.target===this)closeCarModal()">
+  <div class="modal-card">
+    <button class="modal-close" onclick="closeCarModal()" title="关闭">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
 <script src="app.js"></script>
 </body>
 </html>
