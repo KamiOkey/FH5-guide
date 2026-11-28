@@ -53,6 +53,11 @@ const CAT_ZH = {
   // 推荐数据特有的类别（中文社区常用分类）
   'Drag Cars':'直线加速车','Formula Drift':'漂移方程式','Muscle Cars':'肌肉车',
   'Street Race':'街道赛','Vintage Stock Cars':'古董房车',
+  // 地平线 6 新增/变体类别（Title Case 转换后的写法）
+  'Eclectic Domestics':'美式混搭车','Gt Cars':'GT 赛车','Super Gt':'超级 GT',
+  'Modern Super Saloons':'现代超级轿车','Retro Super Saloons':'复古超级轿车',
+  "Pick-Ups & 4X4's":'皮卡与四驱',"Utv's":'全地形车 UTV',
+  'Retro Racers':'复古赛车','Utility Heroes':'运动型 SUV',
 };
 
 const MAKE_ZH = {

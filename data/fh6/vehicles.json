@@ -4,7 +4,7 @@
   "make": "Abarth",
   "model": "595 ESSEESSE",
   "name_en": "1968 Abarth 595 ESSEESSE",
-  "category": null,
+  "category": "Retro Hot Hatch",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -277,7 +277,7 @@
   "make": "Alfa Romeo",
   "model": "33 STRADALE",
   "name_en": "1968 Alfa Romeo 33 STRADALE",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -383,7 +383,7 @@
   "make": "Alfa Romeo",
   "model": "8C COMPETIZIONE",
   "name_en": "2007 Alfa Romeo 8C COMPETIZIONE",
-  "category": null,
+  "category": "Modern Supercars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -705,7 +705,7 @@
   "make": "Aston Martin",
   "model": "DB5",
   "name_en": "1964 Aston Martin DB5",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -839,7 +839,7 @@
   "make": "Aston Martin",
   "model": "DBS SUPERLEGGERA",
   "name_en": "2019 Aston Martin DBS SUPERLEGGERA",
-  "category": null,
+  "category": "Hypercars",
   "acquisition": [
    "Wheelspin"
   ],
@@ -1431,7 +1431,7 @@
   "make": "Audi",
   "model": "RS 4 AVANT",
   "name_en": "2018 Audi RS 4 AVANT",
-  "category": null,
+  "category": "Modern Super Saloons",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -1726,7 +1726,7 @@
   "make": "Bentley",
   "model": "Continental GT Convertible",
   "name_en": "2021 Bentley Continental GT Convertible",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Collection Journal",
    "Autoshow",
@@ -2834,7 +2834,7 @@
   "make": "Chevrolet",
   "model": "150 UTILITY SEDAN",
   "name_en": "1955 Chevrolet 150 UTILITY SEDAN",
-  "category": null,
+  "category": "Trucks",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -2861,7 +2861,7 @@
   "make": "Chevrolet",
   "model": "BEL AIR",
   "name_en": "1957 Chevrolet BEL AIR",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -2914,7 +2914,7 @@
   "make": "Chevrolet",
   "model": "IMPALA SUPER SPORT 409",
   "name_en": "1964 Chevrolet IMPALA SUPER SPORT 409",
-  "category": null,
+  "category": "Retro Muscle",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -3102,7 +3102,7 @@
   "make": "Chevrolet",
   "model": "EL CAMINO SUPER SPORT 454",
   "name_en": "1970 Chevrolet EL CAMINO SUPER SPORT 454",
-  "category": null,
+  "category": "Retro Muscle",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -4172,7 +4172,7 @@
   "make": "Dodge",
   "model": "CHALLENGER SRT HELLCAT",
   "name_en": "2015 Dodge CHALLENGER SRT HELLCAT",
-  "category": null,
+  "category": "Modern Muscle",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -4467,7 +4467,7 @@
   "make": "Ferrari",
   "model": "#24 FERRARI SPA 330 P4",
   "name_en": "1967 Ferrari #24 FERRARI SPA 330 P4",
-  "category": null,
+  "category": "Classic Racers",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -4547,7 +4547,7 @@
   "make": "Ferrari",
   "model": "512 S",
   "name_en": "1970 Ferrari 512 S",
-  "category": null,
+  "category": "Classic Racers",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -4628,7 +4628,7 @@
   "make": "Ferrari",
   "model": "F40 COMPETIZIONE",
   "name_en": "1989 Ferrari F40 COMPETIZIONE",
-  "category": null,
+  "category": "Hypercars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -4655,7 +4655,7 @@
   "make": "Ferrari",
   "model": "512 TR",
   "name_en": "1992 Ferrari 512 TR",
-  "category": null,
+  "category": "Retro Supercars",
   "acquisition": [
    "Wheelspin"
   ],
@@ -5457,7 +5457,7 @@
   "make": "Ford",
   "model": "DE LUXE FIVE-WINDOW COUPE",
   "name_en": "1932 Ford DE LUXE FIVE-WINDOW COUPE",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -5484,7 +5484,7 @@
   "make": "Ford",
   "model": "THUNDERBIRD",
   "name_en": "1957 Ford THUNDERBIRD",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Other"
   ],
@@ -5537,7 +5537,7 @@
   "make": "Ford",
   "model": "#2 GT40 MK II",
   "name_en": "1966 Ford #2 GT40 MK II",
-  "category": null,
+  "category": "Classic Racers",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -5591,7 +5591,7 @@
   "make": "Ford",
   "model": "MUSTANG GT 2+2 FASTBACK Forza Edition",
   "name_en": "1968 Ford MUSTANG GT 2+2 FASTBACK Forza Edition",
-  "category": null,
+  "category": "Retro Muscle",
   "acquisition": [
    "Season Event",
    "Festival Playlist",
@@ -5969,7 +5969,7 @@
   "make": "Ford",
   "model": "#4 FORD FOCUS RS",
   "name_en": "2001 Ford #4 FORD FOCUS RS",
-  "category": null,
+  "category": "Modern Rally",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -6425,7 +6425,7 @@
   "make": "Ford",
   "model": "MUSTANG RTR SPEC 5",
   "name_en": "2018 Ford MUSTANG RTR SPEC 5",
-  "category": null,
+  "category": "Modern Muscle",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -6506,7 +6506,7 @@
   "make": "Ford",
   "model": "SUPER DUTY F-450 DRW PLATINUM",
   "name_en": "2020 Ford SUPER DUTY F-450 DRW PLATINUM",
-  "category": null,
+  "category": "Trucks",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -7580,7 +7580,7 @@
   "make": "Honda",
   "model": "S800",
   "name_en": "1970 Honda S800",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -7874,7 +7874,7 @@
   "make": "Honda",
   "model": "ACTY",
   "name_en": "1994 Honda ACTY",
-  "category": null,
+  "category": "Vans & Utility",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -8115,7 +8115,7 @@
   "make": "Honda",
   "model": "NSX-R GT",
   "name_en": "2005 Honda NSX-R GT",
-  "category": null,
+  "category": "Modern Supercars",
   "acquisition": [
    "Barn / Treasure"
   ],
@@ -8547,7 +8547,7 @@
   "make": "Jaguar",
   "model": "D-TYPE",
   "name_en": "1956 Jaguar D-TYPE",
-  "category": null,
+  "category": "Vintage Racers",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -8574,7 +8574,7 @@
   "make": "Jaguar",
   "model": "E-TYPE",
   "name_en": "1961 Jaguar E-TYPE",
-  "category": null,
+  "category": "Classic Sports Cars",
   "acquisition": [
    "Wheelspin"
   ],
@@ -8600,7 +8600,7 @@
   "make": "Jaguar",
   "model": "LIGHTWEIGHT E-TYPE",
   "name_en": "1964 Jaguar LIGHTWEIGHT E-TYPE",
-  "category": null,
+  "category": "Classic Sports Cars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -8949,7 +8949,7 @@
   "make": "Jimco",
   "model": "#179 HAMMERHEAD CLASS 1",
   "name_en": "2020 Jimco #179 HAMMERHEAD CLASS 1",
-  "category": null,
+  "category": "Unlimited Buggies",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -9083,7 +9083,7 @@
   "make": "Koenigsegg",
   "model": "AGERA RS",
   "name_en": "2017 Koenigsegg AGERA RS",
-  "category": null,
+  "category": "Hypercars",
   "acquisition": [
    "Collection Journal",
    "Autoshow",
@@ -9191,7 +9191,7 @@
   "make": "Lamborghini",
   "model": "MIURA P400",
   "name_en": "1967 Lamborghini MIURA P400",
-  "category": null,
+  "category": "Retro Supercars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -10130,7 +10130,7 @@
   "make": "Lincoln",
   "model": "CONTINENTAL",
   "name_en": "1962 Lincoln CONTINENTAL",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Barn / Treasure"
   ],
@@ -10664,7 +10664,7 @@
   "make": "Mazda",
   "model": "#55 MAZDA 787B",
   "name_en": "1991 Mazda #55 MAZDA 787B",
-  "category": null,
+  "category": "Classic Racers",
   "acquisition": [
    "Barn / Treasure"
   ],
@@ -11578,7 +11578,7 @@
   "make": "Mercedes-AMG",
   "model": "SL 63",
   "name_en": "2021 Mercedes-AMG SL 63",
-  "category": null,
+  "category": "Modern Supercars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -11631,7 +11631,7 @@
   "make": "Mercedes-Benz",
   "model": "300 SL COUPÉ",
   "name_en": "1954 Mercedes-Benz 300 SL COUPÉ",
-  "category": null,
+  "category": "Classic Sports Cars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -11658,7 +11658,7 @@
   "make": "Mercedes-Benz",
   "model": "300 SLR",
   "name_en": "1955 Mercedes-Benz 300 SLR",
-  "category": null,
+  "category": "Hypercars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -12063,7 +12063,7 @@
   "make": "MINI",
   "model": "COOPER S",
   "name_en": "1965 MINI COOPER S",
-  "category": null,
+  "category": "Cult Cars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -12493,7 +12493,7 @@
   "make": "Mitsubishi",
   "model": "#1 Sierra Sierra Enterprises Lancer Evolution Time Attack",
   "name_en": "2005 Mitsubishi #1 Sierra Sierra Enterprises Lancer Evolution Time Attack",
-  "category": null,
+  "category": "Modern Rally",
   "acquisition": [
    "Barn / Treasure"
   ],
@@ -12678,7 +12678,7 @@
   "make": "Nissan",
   "model": "#11 SKYLINE TURBO SUPER SILHOUETTE",
   "name_en": "1983 Nissan #11 SKYLINE TURBO SUPER SILHOUETTE",
-  "category": null,
+  "category": "Modern Rally",
   "acquisition": [
    "Barn / Treasure"
   ],
@@ -13263,7 +13263,7 @@
   "make": "Nissan",
   "model": "#23 Pennzoil NISMO Skyline GT-R",
   "name_en": "1998 Nissan #23 Pennzoil NISMO Skyline GT-R",
-  "category": null,
+  "category": "Classic Racers",
   "acquisition": [
    "Barn / Treasure"
   ],
@@ -13880,7 +13880,7 @@
   "make": "Peel",
   "model": "P50 Trolli Edition",
   "name_en": "1962 Peel P50 Trolli Edition",
-  "category": null,
+  "category": "Cult Cars",
   "acquisition": [
    "Other"
   ],
@@ -14015,7 +14015,7 @@
   "make": "Plymouth",
   "model": "FURY",
   "name_en": "1958 Plymouth FURY",
-  "category": null,
+  "category": "Retro Muscle",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -14205,7 +14205,7 @@
   "make": "Porsche",
   "model": "#3 917 LH",
   "name_en": "1970 Porsche #3 917 LH",
-  "category": null,
+  "category": "Vintage Racers",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -14313,7 +14313,7 @@
   "make": "Porsche",
   "model": "#185 959 PRODRIVE RALLY RAID",
   "name_en": "1985 Porsche #185 959 PRODRIVE RALLY RAID",
-  "category": null,
+  "category": "Classic Rally",
   "acquisition": [
    "Autoshow",
    "Wheelspin",
@@ -14499,7 +14499,7 @@
   "make": "Porsche",
   "model": "968 TURBO S",
   "name_en": "1993 Porsche 968 TURBO S",
-  "category": null,
+  "category": "Classic Sports Cars",
   "acquisition": [
    "Autoshow",
    "Wheelspin",
@@ -14527,7 +14527,7 @@
   "make": "Porsche",
   "model": "911 GT2",
   "name_en": "1995 Porsche 911 GT2",
-  "category": null,
+  "category": "Modern Supercars",
   "acquisition": [
    "Wheelspin"
   ],
@@ -15574,7 +15574,7 @@
   "make": "Shelby",
   "model": "COBRA 427 S/C",
   "name_en": "1965 Shelby COBRA 427 S/C",
-  "category": null,
+  "category": "Classic Sports Cars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -15601,7 +15601,7 @@
   "make": "Shelby",
   "model": "COBRA DAYTONA COUPE",
   "name_en": "1965 Shelby COBRA DAYTONA COUPE",
-  "category": null,
+  "category": "Classic Racers",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -16249,7 +16249,7 @@
   "make": "Toyota",
   "model": "Sports 800 Fanta Edition",
   "name_en": "1965 Toyota Sports 800 Fanta Edition",
-  "category": null,
+  "category": "Rare Classics",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -17369,7 +17369,7 @@
   "make": "Volkswagen",
   "model": "BEETLE",
   "name_en": "1963 Volkswagen BEETLE",
-  "category": null,
+  "category": "Cult Cars",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
@@ -17396,7 +17396,7 @@
   "make": "Volkswagen",
   "model": "TYPE 2 DE LUXE",
   "name_en": "1963 Volkswagen TYPE 2 DE LUXE",
-  "category": null,
+  "category": "Vans & Utility",
   "acquisition": [
    "Autoshow",
    "Wheelspin"
