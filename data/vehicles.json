@@ -9,8 +9,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 562,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23,7 +23,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_746.jpg"
  },
  {
   "year": 2016,
@@ -36,8 +37,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 657,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -50,7 +51,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_742.jpg"
  },
  {
   "year": 1980,
@@ -63,8 +65,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 510,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -77,7 +79,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_744.jpg"
  },
  {
   "year": 1968,
@@ -89,8 +92,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 100,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -103,7 +106,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_732.jpg"
  },
  {
   "year": 2017,
@@ -194,8 +198,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 775,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -208,7 +212,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_733.jpg"
  },
  {
   "year": 2014,
@@ -221,8 +226,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 755,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -235,7 +240,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_743.jpg"
  },
  {
   "year": 2007,
@@ -247,8 +253,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 755,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -261,7 +267,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_745.jpg"
  },
  {
   "year": 1992,
@@ -274,8 +281,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 561,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -288,7 +295,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_740.jpg"
  },
  {
   "year": 1968,
@@ -300,8 +308,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 707,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -314,7 +322,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_734.jpg"
  },
  {
   "year": 1965,
@@ -326,8 +335,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 486,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -340,7 +349,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_736.jpg"
  },
  {
   "year": 1965,
@@ -352,8 +362,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 641,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -366,7 +376,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_735.jpg"
  },
  {
   "year": 2017,
@@ -434,8 +445,8 @@
    "Autoshow DLC"
   ],
   "added": "Rally Adventure Expansion",
-  "pi": null,
-  "pi_class": null,
+  "pi": 596,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -448,7 +459,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_690.jpg"
  },
  {
   "year": 2021,
@@ -460,8 +472,8 @@
    "Autoshow DLC"
   ],
   "added": "Rally Adventure Expansion",
-  "pi": null,
-  "pi_class": null,
+  "pi": 689,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -474,7 +486,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_696.jpg"
  },
  {
   "year": 2015,
@@ -487,8 +500,8 @@
    "Wheelspin"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 642,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -501,7 +514,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_006.jpg"
  },
  {
   "year": 1973,
@@ -624,7 +638,7 @@
   ],
   "added": "Welcome Pack",
   "pi": 998,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.6,
    "handling": 10.0,
@@ -652,7 +666,7 @@
   ],
   "added": "Launch",
   "pi": 963,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.4,
    "handling": 10.0,
@@ -708,7 +722,7 @@
   ],
   "added": "Launch",
   "pi": 924,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 6.3,
    "handling": 8.8,
@@ -761,8 +775,8 @@
    "Seasonal"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 978,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -775,7 +789,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_798.jpg"
  },
  {
   "year": 2022,
@@ -788,8 +803,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 998,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -802,7 +817,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_816.jpg"
  },
  {
   "year": 2021,
@@ -871,7 +887,7 @@
   ],
   "added": "Launch",
   "pi": 959,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.5,
    "handling": 9.2,
@@ -954,8 +970,8 @@
    "Seasonal"
   ],
   "added": "Series 36",
-  "pi": null,
-  "pi_class": null,
+  "pi": 803,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -968,7 +984,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_865.jpg"
  },
  {
   "year": 2017,
@@ -982,7 +999,7 @@
   ],
   "added": "Launch",
   "pi": 953,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.7,
    "handling": 9.6,
@@ -1008,8 +1025,8 @@
    "Accolade"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 829,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1091,8 +1108,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 746,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1105,7 +1122,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_800.jpg"
  },
  {
   "year": 1990,
@@ -1118,8 +1136,8 @@
    "Seasonal"
   ],
   "added": "Series 39",
-  "pi": null,
-  "pi_class": null,
+  "pi": 502,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1132,7 +1150,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_885.jpg"
  },
  {
   "year": 1964,
@@ -1172,8 +1191,8 @@
    "Autoshow"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 678,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1186,7 +1205,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_784.jpg"
  },
  {
   "year": 2018,
@@ -1241,7 +1261,7 @@
   "weight_lbs": 4574.6,
   "top_speed_mph": 196.1,
   "price_cr": 250000,
-  "image": "images/fh5_703.jpg"
+  "image": "images/fh5_649.jpg"
  },
  {
   "year": 2021,
@@ -1335,8 +1355,8 @@
    "Seasonal"
   ],
   "added": "Series 32",
-  "pi": null,
-  "pi_class": null,
+  "pi": 765,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1349,7 +1369,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_833.jpg"
  },
  {
   "year": 2018,
@@ -1404,7 +1425,7 @@
   "weight_lbs": 3988.2,
   "top_speed_mph": 194.3,
   "price_cr": 95000,
-  "image": "images/fh5_029.jpg"
+  "image": "images/fh5_604.jpg"
  },
  {
   "year": 2018,
@@ -1542,7 +1563,8 @@
   "power_hp": 310,
   "weight_lbs": 3051.2,
   "top_speed_mph": 184.2,
-  "price_cr": 52000
+  "price_cr": 52000,
+  "image": "images/fh5_034.jpg"
  },
  {
   "year": 2013,
@@ -1682,7 +1704,7 @@
   "weight_lbs": 3829.4,
   "top_speed_mph": 185.1,
   "price_cr": 88000,
-  "image": "images/fh5_604.jpg"
+  "image": "images/fh5_029.jpg"
  },
  {
   "year": 2010,
@@ -1709,7 +1731,8 @@
   "power_hp": 335,
   "weight_lbs": 3293.7,
   "top_speed_mph": 181.1,
-  "price_cr": 66000
+  "price_cr": 66000,
+  "image": "images/fh5_027.jpg"
  },
  {
   "year": 2009,
@@ -1834,8 +1857,8 @@
    "Wheelspin"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 601,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1848,7 +1871,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_022.jpg"
  },
  {
   "year": 1986,
@@ -1970,8 +1994,8 @@
    "Autoshow DLC"
   ],
   "added": "European Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 928,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1984,7 +2008,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_820.jpg"
  },
  {
   "year": 1993,
@@ -1996,8 +2021,8 @@
    "Autoshow DLC"
   ],
   "added": "JDM Jewels Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 450,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2010,7 +2035,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_870.jpg"
  },
  {
   "year": 2014,
@@ -2050,8 +2076,8 @@
    "Autoshow DLC"
   ],
   "added": "European Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 759,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2064,7 +2090,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_817.jpg"
  },
  {
   "year": 2021,
@@ -2076,8 +2103,8 @@
    "Seasonal"
   ],
   "added": "Series 41",
-  "pi": null,
-  "pi_class": null,
+  "pi": 719,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2090,7 +2117,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_892.jpg"
  },
  {
   "year": 2017,
@@ -2158,8 +2186,8 @@
    "Seasonal"
   ],
   "added": "Series 12",
-  "pi": null,
-  "pi_class": null,
+  "pi": 543,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2172,7 +2200,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_652.jpg"
  },
  {
   "year": 1930,
@@ -2241,8 +2270,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 762,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2255,7 +2284,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_760.jpg"
  },
  {
   "year": 2022,
@@ -2268,8 +2298,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 633,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2282,7 +2312,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_761.jpg"
  },
  {
   "year": 2022,
@@ -2295,8 +2326,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 703,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2309,7 +2340,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_759.jpg"
  },
  {
   "year": 2022,
@@ -2322,8 +2354,8 @@
    "Seasonal"
   ],
   "added": "Series 41",
-  "pi": null,
-  "pi_class": null,
+  "pi": 827,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2336,7 +2368,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_894.jpg"
  },
  {
   "year": 2021,
@@ -2349,8 +2382,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 772,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2363,7 +2396,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_758.jpg"
  },
  {
   "year": 2021,
@@ -2458,8 +2492,8 @@
    "Autoshow DLC"
   ],
   "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 910,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2472,7 +2506,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_838.jpg"
  },
  {
   "year": 2018,
@@ -2764,7 +2799,7 @@
   ],
   "added": "VIP",
   "pi": 998,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.0,
    "handling": 10.0,
@@ -2790,8 +2825,8 @@
    "Seasonal"
   ],
   "added": "Series 11",
-  "pi": null,
-  "pi_class": null,
+  "pi": 794,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2804,7 +2839,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_643.jpg"
  },
  {
   "year": 2009,
@@ -3040,8 +3076,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 610,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3054,7 +3090,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_757.jpg"
  },
  {
   "year": 1995,
@@ -3151,8 +3188,8 @@
    "Seasonal"
   ],
   "added": "Series 34",
-  "pi": null,
-  "pi_class": null,
+  "pi": 589,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3165,7 +3202,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_852.jpg"
  },
  {
   "year": 1981,
@@ -3261,7 +3299,7 @@
   ],
   "added": "Hot Wheels Expansion",
   "pi": 974,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.3,
    "handling": 10.0,
@@ -3289,7 +3327,7 @@
   ],
   "added": "Launch",
   "pi": 958,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 9.6,
    "handling": 9.9,
@@ -3317,7 +3355,7 @@
   ],
   "added": "Launch",
   "pi": 927,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 10.0,
    "handling": 7.9,
@@ -3344,7 +3382,7 @@
   ],
   "added": "Launch",
   "pi": 913,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 9.9,
    "handling": 7.9,
@@ -3593,8 +3631,8 @@
    "Autoshow DLC"
   ],
   "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 890,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3607,7 +3645,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_839.jpg"
  },
  {
   "year": 2014,
@@ -3620,8 +3659,8 @@
    "Seasonal"
   ],
   "added": "Series 41",
-  "pi": null,
-  "pi_class": null,
+  "pi": 724,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3634,7 +3673,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_895.jpg"
  },
  {
   "year": 2013,
@@ -3757,35 +3797,8 @@
    "Autoshow"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
-  "stats": {
-   "speed": null,
-   "handling": null,
-   "acceleration": null,
-   "launch": null,
-   "braking": null,
-   "offroad": null
-  },
-  "drivetrain": null,
-  "power_hp": null,
-  "weight_lbs": null,
-  "top_speed_mph": null,
-  "price_cr": null
- },
- {
-  "year": 2023,
-  "make": "Chevrolet",
-  "model": "Corvette Z06",
-  "name_en": "2023 Chevrolet Corvette Z06",
-  "category": "Track Toys",
-  "acquisition": [
-   "Backstage",
-   "Seasonal"
-  ],
-  "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 834,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3799,20 +3812,21 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_096.jpg"
+  "image": "images/fh5_762.jpg"
  },
  {
-  "year": 2020,
+  "year": 2023,
   "make": "Chevrolet",
-  "model": "#3 Corvette Racing C8.R",
-  "name_en": "2020 Chevrolet #3 Corvette Racing C8.R",
-  "category": "Extreme Track Toys",
+  "model": "Corvette Z06",
+  "name_en": "2023 Chevrolet Corvette Z06",
+  "category": "Track Toys",
   "acquisition": [
-   "Autoshow DLC"
+   "Backstage",
+   "Seasonal"
   ],
-  "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "added": "Series 27",
+  "pi": 855,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3825,7 +3839,35 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_772.jpg"
+ },
+ {
+  "year": 2020,
+  "make": "Chevrolet",
+  "model": "#3 Corvette Racing C8.R",
+  "name_en": "2020 Chevrolet #3 Corvette Racing C8.R",
+  "category": "Extreme Track Toys",
+  "acquisition": [
+   "Autoshow DLC"
+  ],
+  "added": "Apex Allstars Car Pack",
+  "pi": 910,
+  "pi_class": "",
+  "stats": {
+   "speed": null,
+   "handling": null,
+   "acceleration": null,
+   "launch": null,
+   "braking": null,
+   "offroad": null
+  },
+  "drivetrain": null,
+  "power_hp": null,
+  "weight_lbs": null,
+  "top_speed_mph": null,
+  "price_cr": null,
+  "image": "images/fh5_840.jpg"
  },
  {
   "year": 2020,
@@ -3864,8 +3906,8 @@
    "Autoshow DLC"
   ],
   "added": "American Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 561,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3878,7 +3920,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_782.jpg"
  },
  {
   "year": 2019,
@@ -4084,8 +4127,8 @@
    "Seasonal"
   ],
   "added": "Series 33",
-  "pi": null,
-  "pi_class": null,
+  "pi": 919,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4098,7 +4141,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_845.jpg"
  },
  {
   "year": 2009,
@@ -4279,8 +4323,8 @@
    "Seasonal"
   ],
   "added": "Series 21",
-  "pi": null,
-  "pi_class": null,
+  "pi": 369,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4293,7 +4337,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_707.jpg"
  },
  {
   "year": 1970,
@@ -4528,8 +4573,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 554,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4542,7 +4587,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_774.jpg"
  },
  {
   "year": 1964,
@@ -4637,8 +4683,8 @@
    "Autoshow"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 658,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4651,7 +4697,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_724.jpg"
  },
  {
   "year": 1955,
@@ -4747,8 +4794,8 @@
    "Seasonal"
   ],
   "added": "Series 34",
-  "pi": null,
-  "pi_class": null,
+  "pi": 567,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4761,7 +4808,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_854.jpg"
  },
  {
   "year": 2022,
@@ -4773,8 +4821,8 @@
    "Autoshow"
   ],
   "added": "Series 21",
-  "pi": null,
-  "pi_class": null,
+  "pi": 740,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4787,7 +4835,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_709.jpg"
  },
  {
   "year": 2022,
@@ -4799,8 +4848,8 @@
    "Autoshow"
   ],
   "added": "Series 21",
-  "pi": null,
-  "pi_class": null,
+  "pi": 677,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4813,7 +4862,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_710.jpg"
  },
  {
   "year": 2022,
@@ -4852,8 +4902,8 @@
    "Autoshow DLC"
   ],
   "added": "American Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 998,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4866,7 +4916,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_783.jpg"
  },
  {
   "year": 1970,
@@ -4907,8 +4958,8 @@
    "Seasonal"
   ],
   "added": "Series 21",
-  "pi": null,
-  "pi_class": null,
+  "pi": 665,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4921,7 +4972,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_705.jpg"
  },
  {
   "year": 2019,
@@ -4989,8 +5041,8 @@
    "Wheelspin"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 691,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5003,7 +5055,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_106.jpg"
  },
  {
   "year": 2018,
@@ -5016,8 +5069,8 @@
    "Seasonal"
   ],
   "added": "Series 23",
-  "pi": null,
-  "pi_class": null,
+  "pi": 824,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5030,7 +5083,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_727.jpg"
  },
  {
   "year": 2018,
@@ -5043,8 +5097,8 @@
    "Seasonal"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 749,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5057,7 +5111,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_104.jpg"
  },
  {
   "year": 1965,
@@ -5070,8 +5125,8 @@
    "Seasonal"
   ],
   "added": "Series 41",
-  "pi": null,
-  "pi_class": null,
+  "pi": 802,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5084,7 +5139,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_896.jpg"
  },
  {
   "year": 1961,
@@ -5096,8 +5152,8 @@
    "Autoshow DLC"
   ],
   "added": "American Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 799,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5110,7 +5166,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_781.jpg"
  },
  {
   "year": 1982,
@@ -5149,8 +5206,8 @@
    "Seasonal"
   ],
   "added": "Series 43",
-  "pi": null,
-  "pi_class": null,
+  "pi": 802,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5163,7 +5220,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_897.jpg"
  },
  {
   "year": 2021,
@@ -5176,8 +5234,8 @@
    "Seasonal"
   ],
   "added": "Series 37",
-  "pi": null,
-  "pi_class": null,
+  "pi": 744,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5190,7 +5248,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_877.jpg"
  },
  {
   "year": 2018,
@@ -5396,8 +5455,8 @@
    "Autoshow DLC"
   ],
   "added": "Car Pass",
-  "pi": null,
-  "pi_class": null,
+  "pi": 669,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5671,8 +5730,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 330,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5685,7 +5744,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_823.jpg"
  },
  {
   "year": 2012,
@@ -5724,8 +5784,8 @@
    "Autoshow DLC"
   ],
   "added": "Super Speed Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 867,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5738,7 +5798,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_771.jpg"
  },
  {
   "year": 2018,
@@ -6076,8 +6137,8 @@
    "Autoshow DLC"
   ],
   "added": "Fast X Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 831,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6090,7 +6151,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_791.jpg"
  },
  {
   "year": 2022,
@@ -6102,8 +6164,8 @@
    "Autoshow DLC"
   ],
   "added": "Fast X Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 815,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6116,7 +6178,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_792.jpg"
  },
  {
   "year": 1973,
@@ -6128,8 +6191,8 @@
    "Autoshow DLC"
   ],
   "added": "Fast X Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 838,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6142,7 +6205,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_790.jpg"
  },
  {
   "year": 1970,
@@ -6154,8 +6218,8 @@
    "Autoshow DLC"
   ],
   "added": "Fast X Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 855,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6168,7 +6232,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_788.jpg"
  },
  {
   "year": 1966,
@@ -6180,8 +6245,8 @@
    "Autoshow DLC"
   ],
   "added": "Fast X Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 836,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6194,7 +6259,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_789.jpg"
  },
  {
   "year": 2022,
@@ -6206,8 +6272,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 892,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6220,7 +6286,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_749.jpg"
  },
  {
   "year": 2020,
@@ -6232,8 +6299,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 830,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6246,7 +6313,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_750.jpg"
  },
  {
   "year": 2020,
@@ -6259,7 +6327,7 @@
   ],
   "added": "Series 7",
   "pi": 915,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.8,
    "handling": 8.1,
@@ -6313,8 +6381,8 @@
    "Autoshow DLC"
   ],
   "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 910,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6327,7 +6395,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_843.jpg"
  },
  {
   "year": 2019,
@@ -6339,8 +6408,8 @@
    "Seasonal"
   ],
   "added": "Series 7",
-  "pi": null,
-  "pi_class": null,
+  "pi": 891,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6394,7 +6463,7 @@
   ],
   "added": "Car Pass",
   "pi": 998,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.1,
    "handling": 10.0,
@@ -6449,7 +6518,7 @@
   ],
   "added": "Car Pass",
   "pi": 911,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.5,
    "handling": 9.2,
@@ -6642,7 +6711,7 @@
   ],
   "added": "Launch",
   "pi": 979,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.1,
    "handling": 10.0,
@@ -6698,7 +6767,7 @@
   ],
   "added": "Launch",
   "pi": 934,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 9.4,
    "handling": 9.0,
@@ -6725,8 +6794,8 @@
    "Wheelspin"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 952,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6739,7 +6808,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_134.jpg"
  },
  {
   "year": 2010,
@@ -6780,7 +6850,7 @@
   ],
   "added": "Series 13",
   "pi": 924,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.3,
    "handling": 8.9,
@@ -6864,7 +6934,7 @@
   ],
   "added": "Launch",
   "pi": 956,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.4,
    "handling": 10.0,
@@ -6976,7 +7046,7 @@
   ],
   "added": "Launch",
   "pi": 976,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.1,
    "handling": 10.0,
@@ -7086,8 +7156,8 @@
    "Barn Find"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 947,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7100,7 +7170,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_523.jpg"
  },
  {
   "year": 1987,
@@ -7168,8 +7239,8 @@
    "Autoshow"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 861,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7182,7 +7253,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_786.jpg"
  },
  {
   "year": 1969,
@@ -7389,8 +7461,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 288,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7403,7 +7475,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_737.jpg"
  },
  {
   "year": 1969,
@@ -7416,8 +7489,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 498,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7430,7 +7503,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_806.jpg"
  },
  {
   "year": 2024,
@@ -7443,8 +7517,8 @@
    "Seasonal"
   ],
   "added": "Series 35",
-  "pi": null,
-  "pi_class": null,
+  "pi": 772,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7457,7 +7531,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_855.jpg"
  },
  {
   "year": 2024,
@@ -7469,8 +7544,8 @@
    "Seasonal"
   ],
   "added": "Series 32",
-  "pi": null,
-  "pi_class": null,
+  "pi": 739,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7484,7 +7559,7 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_192.jpg"
+  "image": "images/fh5_836.jpg"
  },
  {
   "year": 2023,
@@ -7496,34 +7571,8 @@
    "Seasonal"
   ],
   "added": "Series 32",
-  "pi": null,
-  "pi_class": null,
-  "stats": {
-   "speed": null,
-   "handling": null,
-   "acceleration": null,
-   "launch": null,
-   "braking": null,
-   "offroad": null
-  },
-  "drivetrain": null,
-  "power_hp": null,
-  "weight_lbs": null,
-  "top_speed_mph": null,
-  "price_cr": null
- },
- {
-  "year": 2023,
-  "make": "Ford",
-  "model": "Fiesta ST",
-  "name_en": "2023 Ford Fiesta ST",
-  "category": "Hot Hatch",
-  "acquisition": [
-   "Seasonal"
-  ],
-  "added": "Series 37",
-  "pi": null,
-  "pi_class": null,
+  "pi": 659,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7537,20 +7586,20 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_179.jpg"
+  "image": "images/fh5_837.jpg"
  },
  {
-  "year": 2022,
+  "year": 2023,
   "make": "Ford",
-  "model": "Bronco Raptor",
-  "name_en": "2022 Ford Bronco Raptor",
-  "category": "Pickups & 4x4s",
+  "model": "Fiesta ST",
+  "name_en": "2023 Ford Fiesta ST",
+  "category": "Hot Hatch",
   "acquisition": [
    "Seasonal"
   ],
-  "added": "Series 26",
-  "pi": null,
-  "pi_class": null,
+  "added": "Series 37",
+  "pi": 615,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7563,7 +7612,35 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_876.jpg"
+ },
+ {
+  "year": 2022,
+  "make": "Ford",
+  "model": "Bronco Raptor",
+  "name_en": "2022 Ford Bronco Raptor",
+  "category": "Pickups & 4x4s",
+  "acquisition": [
+   "Seasonal"
+  ],
+  "added": "Series 26",
+  "pi": 588,
+  "pi_class": "C",
+  "stats": {
+   "speed": null,
+   "handling": null,
+   "acceleration": null,
+   "launch": null,
+   "braking": null,
+   "offroad": null
+  },
+  "drivetrain": null,
+  "power_hp": null,
+  "weight_lbs": null,
+  "top_speed_mph": null,
+  "price_cr": null,
+  "image": "images/fh5_766.jpg"
  },
  {
   "year": 2022,
@@ -7603,8 +7680,8 @@
    "Seasonal"
   ],
   "added": "Series 37",
-  "pi": null,
-  "pi_class": null,
+  "pi": 707,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7617,7 +7694,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_874.jpg"
  },
  {
   "year": 2022,
@@ -7629,8 +7707,8 @@
    "Autoshow DLC"
   ],
   "added": "Acceleration Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 953,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7643,7 +7721,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_830.jpg"
  },
  {
   "year": 2021,
@@ -8155,8 +8234,8 @@
    "Seasonal"
   ],
   "added": "Series 33",
-  "pi": null,
-  "pi_class": null,
+  "pi": 910,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8169,7 +8248,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_846.jpg"
  },
  {
   "year": 2016,
@@ -8573,8 +8653,8 @@
    "Seasonal"
   ],
   "added": "Series 32",
-  "pi": null,
-  "pi_class": null,
+  "pi": 639,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8587,7 +8667,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_834.jpg"
  },
  {
   "year": 2001,
@@ -8710,8 +8791,8 @@
    "Seasonal"
   ],
   "added": "Series 43",
-  "pi": null,
-  "pi_class": null,
+  "pi": 625,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8724,7 +8805,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_898.jpg"
  },
  {
   "year": 1994,
@@ -8764,8 +8846,8 @@
    "Accolade"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 900,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8778,7 +8860,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_713.jpg"
  },
  {
   "year": 1993,
@@ -8903,8 +8986,8 @@
    "Seasonal"
   ],
   "added": "Series 21",
-  "pi": null,
-  "pi_class": null,
+  "pi": 357,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8917,7 +9000,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_706.jpg"
  },
  {
   "year": 1986,
@@ -9153,8 +9237,8 @@
    "Seasonal"
   ],
   "added": "Series 23",
-  "pi": null,
-  "pi_class": null,
+  "pi": 532,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -9167,7 +9251,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_728.jpg"
  },
  {
   "year": 1972,
@@ -9345,8 +9430,8 @@
    "Wheelspin"
   ],
   "added": "Launch",
-  "pi": null,
-  "pi_class": null,
+  "pi": 771,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -9359,7 +9444,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_151.jpg"
  },
  {
   "year": 1966,
@@ -9621,8 +9707,8 @@
    "Promotional DLC"
   ],
   "added": "Promo code",
-  "pi": null,
-  "pi_class": null,
+  "pi": 800,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -9635,7 +9721,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_514.jpg"
  },
  {
   "year": 2023,
@@ -9647,8 +9734,8 @@
    "Seasonal"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 854,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -9661,7 +9748,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_715.jpg"
  },
  {
   "year": 2020,
@@ -10004,8 +10092,8 @@
    "Accolade"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 822,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10018,7 +10106,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_714.jpg"
  },
  {
   "year": 1995,
@@ -10085,8 +10174,8 @@
    "Autoshow DLC"
   ],
   "added": "Horizon Racing Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 881,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10099,7 +10188,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_722.jpg"
  },
  {
   "year": 2014,
@@ -10220,8 +10310,8 @@
    "Autoshow DLC"
   ],
   "added": "Acceleration Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 769,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10234,7 +10324,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_829.jpg"
  },
  {
   "year": 2022,
@@ -10246,8 +10337,8 @@
    "Autoshow"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 718,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10260,7 +10351,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_725.jpg"
  },
  {
   "year": 2022,
@@ -10273,8 +10365,8 @@
    "Seasonal"
   ],
   "added": "Series 21",
-  "pi": null,
-  "pi_class": null,
+  "pi": 718,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10287,7 +10379,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_708.jpg"
  },
  {
   "year": 1992,
@@ -10300,8 +10393,8 @@
    "Seasonal"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 538,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10314,7 +10407,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_718.jpg"
  },
  {
   "year": 1991,
@@ -10327,8 +10421,8 @@
    "Seasonal"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 548,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10341,7 +10435,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_717.jpg"
  },
  {
   "year": 1983,
@@ -10409,8 +10504,8 @@
    "Seasonal"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 936,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10423,7 +10518,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_797.jpg"
  },
  {
   "year": 1985,
@@ -10462,8 +10558,8 @@
    "Accolade"
   ],
   "added": "Horizon Realms",
-  "pi": null,
-  "pi_class": null,
+  "pi": 697,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10476,7 +10572,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_902.jpg"
  },
  {
   "year": 2021,
@@ -10489,7 +10586,7 @@
   ],
   "added": "Hot Wheel Expansion",
   "pi": 964,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 10.0,
    "handling": 9.6,
@@ -10515,8 +10612,8 @@
    "Accolade"
   ],
   "added": "Series 23",
-  "pi": null,
-  "pi_class": null,
+  "pi": 857,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10529,7 +10626,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_726.jpg"
  },
  {
   "year": 2019,
@@ -10571,7 +10669,7 @@
   ],
   "added": "Launch",
   "pi": 911,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 9.8,
    "handling": 7.4,
@@ -11283,7 +11381,7 @@
   ],
   "added": "Launch",
   "pi": 904,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.6,
    "handling": 6.5,
@@ -11422,7 +11520,7 @@
   ],
   "added": "Launch",
   "pi": 951,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 9.2,
    "handling": 6.7,
@@ -11450,7 +11548,7 @@
   ],
   "added": "Launch",
   "pi": 952,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.8,
    "handling": 6.6,
@@ -11561,7 +11659,7 @@
   ],
   "added": "Hot Wheels Expansion",
   "pi": 998,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 6.8,
    "handling": 10.0,
@@ -11698,8 +11796,8 @@
    "Seasonal"
   ],
   "added": "Series 23",
-  "pi": null,
-  "pi_class": null,
+  "pi": 894,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -11712,7 +11810,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_729.jpg"
  },
  {
   "year": 1969,
@@ -11894,8 +11993,8 @@
    "Seasonal"
   ],
   "added": "Series 35",
-  "pi": null,
-  "pi_class": null,
+  "pi": 756,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -11908,7 +12007,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_856.jpg"
  },
  {
   "year": 2022,
@@ -11920,8 +12020,8 @@
    "Seasonal"
   ],
   "added": "Series 30",
-  "pi": null,
-  "pi_class": null,
+  "pi": 686,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -11934,7 +12034,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_812.jpg"
  },
  {
   "year": 2022,
@@ -11946,8 +12047,8 @@
    "Seasonal"
   ],
   "added": "Series 30",
-  "pi": null,
-  "pi_class": null,
+  "pi": 684,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -11960,7 +12061,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_811.jpg"
  },
  {
   "year": 2022,
@@ -11973,8 +12075,8 @@
    "Seasonal"
   ],
   "added": "Series 34",
-  "pi": null,
-  "pi_class": null,
+  "pi": 799,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -11987,7 +12089,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_850.jpg"
  },
  {
   "year": 2021,
@@ -11999,8 +12102,8 @@
    "Seasonal"
   ],
   "added": "Series 33",
-  "pi": null,
-  "pi_class": null,
+  "pi": 800,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12013,7 +12116,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_847.jpg"
  },
  {
   "year": 2020,
@@ -12025,8 +12129,8 @@
    "Seasonal"
   ],
   "added": "Series 30",
-  "pi": null,
-  "pi_class": null,
+  "pi": 670,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12039,7 +12143,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_814.jpg"
  },
  {
   "year": 2019,
@@ -12135,8 +12240,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 809,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12149,7 +12254,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_753.jpg"
  },
  {
   "year": 2018,
@@ -12188,8 +12294,8 @@
    "Seasonal"
   ],
   "added": "Series 32",
-  "pi": null,
-  "pi_class": null,
+  "pi": 806,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12202,7 +12308,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_835.jpg"
  },
  {
   "year": 2019,
@@ -12214,8 +12321,8 @@
    "Autoshow DLC"
   ],
   "added": "European Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 830,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12228,7 +12335,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_819.jpg"
  },
  {
   "year": 2018,
@@ -12409,8 +12517,8 @@
    "Seasonal"
   ],
   "added": "Series 3",
-  "pi": null,
-  "pi_class": null,
+  "pi": 778,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12423,7 +12531,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_562.jpg"
  },
  {
   "year": 2012,
@@ -12712,8 +12821,8 @@
    "Autoshow"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 599,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12726,7 +12835,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_785.jpg"
  },
  {
   "year": 2020,
@@ -12961,8 +13071,8 @@
    "Seasonal"
   ],
   "added": "Series 35",
-  "pi": null,
-  "pi_class": null,
+  "pi": 719,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12975,7 +13085,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_859.jpg"
  },
  {
   "year": 2020,
@@ -12989,7 +13100,7 @@
   ],
   "added": "Launch",
   "pi": 971,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 10.0,
    "handling": 10.0,
@@ -13017,7 +13128,7 @@
   ],
   "added": "Launch",
   "pi": 980,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 10.0,
    "handling": 9.7,
@@ -13045,7 +13156,7 @@
   ],
   "added": "Launch",
   "pi": 966,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 9.1,
    "handling": 7.9,
@@ -13073,7 +13184,7 @@
   ],
   "added": "Launch",
   "pi": 983,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 10.0,
    "handling": 9.5,
@@ -13130,7 +13241,7 @@
   ],
   "added": "Launch",
   "pi": 965,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.8,
    "handling": 10.0,
@@ -13157,8 +13268,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 870,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13171,7 +13282,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_801.jpg"
  },
  {
   "year": 2002,
@@ -13211,8 +13323,8 @@
    "Autoshow DLC"
   ],
   "added": "Super Speed Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 931,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13225,7 +13337,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_770.jpg"
  },
  {
   "year": 2018,
@@ -13293,8 +13406,8 @@
    "Accolade"
   ],
   "added": "Horizon Realms",
-  "pi": null,
-  "pi_class": null,
+  "pi": 905,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13307,7 +13420,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "_kudos_id": 899
  },
  {
   "year": 2023,
@@ -13319,8 +13433,8 @@
    "Accolade"
   ],
   "added": "Horizon Realms",
-  "pi": null,
-  "pi_class": null,
+  "pi": 836,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13333,7 +13447,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_900.jpg"
  },
  {
   "year": 2023,
@@ -13345,8 +13460,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 850,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13359,7 +13474,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_748.jpg"
  },
  {
   "year": 2021,
@@ -13372,8 +13488,8 @@
    "Seasonal"
   ],
   "added": "Series 36",
-  "pi": null,
-  "pi_class": null,
+  "pi": 878,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13386,7 +13502,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_866.jpg"
  },
  {
   "year": 2021,
@@ -13398,8 +13515,8 @@
    "Seasonal"
   ],
   "added": "Series 34",
-  "pi": null,
-  "pi_class": null,
+  "pi": 865,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13412,7 +13529,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_851.jpg"
  },
  {
   "year": 2020,
@@ -13424,8 +13542,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 967,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13438,7 +13556,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_751.jpg"
  },
  {
   "year": 2020,
@@ -13505,8 +13624,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 884,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13519,7 +13638,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_752.jpg"
  },
  {
   "year": 2020,
@@ -13586,8 +13706,8 @@
    "Autoshow DLC"
   ],
   "added": "Italian Exotics Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 906,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13600,7 +13720,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_754.jpg"
  },
  {
   "year": 2018,
@@ -13754,7 +13875,7 @@
   ],
   "added": "Launch",
   "pi": 910,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.2,
    "handling": 9.4,
@@ -13893,7 +14014,7 @@
   ],
   "added": "Launch",
   "pi": 998,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 8.4,
    "handling": 10.0,
@@ -13921,7 +14042,7 @@
   ],
   "added": "Launch",
   "pi": 936,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.8,
    "handling": 10.0,
@@ -14167,8 +14288,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 602,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14181,7 +14302,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_738.jpg"
  },
  {
   "year": 1986,
@@ -14193,8 +14315,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 682,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14207,7 +14329,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_741.jpg"
  },
  {
   "year": 1982,
@@ -14220,8 +14343,8 @@
    "Seasonal"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 647,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14234,7 +14357,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_747.jpg"
  },
  {
   "year": 1974,
@@ -14246,8 +14370,8 @@
    "Autoshow"
   ],
   "added": "Series 24",
-  "pi": null,
-  "pi_class": null,
+  "pi": 590,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14260,7 +14384,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_739.jpg"
  },
  {
   "year": 1968,
@@ -14273,8 +14398,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 526,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14287,7 +14412,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_821.jpg"
  },
  {
   "year": 2020,
@@ -14494,8 +14620,8 @@
    "Autoshow DLC"
   ],
   "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 890,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14508,7 +14634,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_842.jpg"
  },
  {
   "year": 2020,
@@ -14632,8 +14759,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 381,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14646,7 +14773,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_779.jpg"
  },
  {
   "year": 2014,
@@ -14714,8 +14842,8 @@
    "Autoshow DLC"
   ],
   "added": "Horizon Racing Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 767,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14728,7 +14856,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_720.jpg"
  },
  {
   "year": 2020,
@@ -14741,7 +14870,7 @@
   ],
   "added": "Launch",
   "pi": 994,
-  "pi_class": "S2",
+  "pi_class": "",
   "stats": {
    "speed": 7.6,
    "handling": 7.9,
@@ -14767,8 +14896,8 @@
    "Accolade"
   ],
   "added": "Horizon Realms",
-  "pi": null,
-  "pi_class": null,
+  "pi": 833,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14781,7 +14910,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_901.jpg"
  },
  {
   "year": 2016,
@@ -14850,8 +14980,8 @@
    "Seasonal"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 799,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14864,7 +14994,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_793.jpg"
  },
  {
   "year": 2002,
@@ -14876,8 +15007,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 731,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14890,7 +15021,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_825.jpg"
  },
  {
   "year": 2000,
@@ -14902,8 +15034,8 @@
    "Seasonal"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 700,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14916,7 +15048,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_796.jpg"
  },
  {
   "year": 1999,
@@ -14984,8 +15117,8 @@
    "Seasonal"
   ],
   "added": "Series 34",
-  "pi": null,
-  "pi_class": null,
+  "pi": 538,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14998,7 +15131,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_853.jpg"
  },
  {
   "year": 1971,
@@ -15040,8 +15174,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 884,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15054,7 +15188,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_776.jpg"
  },
  {
   "year": 2022,
@@ -15066,8 +15201,8 @@
    "Seasonal"
   ],
   "added": "Series 30",
-  "pi": null,
-  "pi_class": null,
+  "pi": 637,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15080,7 +15215,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_813.jpg"
  },
  {
   "year": 2022,
@@ -15092,8 +15228,8 @@
    "Autoshow DLC"
   ],
   "added": "Chinese Lucky Stars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 622,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15106,7 +15242,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_807.jpg"
  },
  {
   "year": 2021,
@@ -15312,8 +15449,8 @@
    "Seasonal"
   ],
   "added": "Series 36",
-  "pi": null,
-  "pi_class": null,
+  "pi": 626,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15326,7 +15463,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_868.jpg"
  },
  {
   "year": 2016,
@@ -15590,8 +15728,8 @@
    "Seasonal"
   ],
   "added": "Series 32",
-  "pi": null,
-  "pi_class": null,
+  "pi": 860,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15604,7 +15742,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_832.jpg"
  },
  {
   "year": 2021,
@@ -15644,8 +15783,8 @@
    "Seasonal"
   ],
   "added": "Series 6",
-  "pi": null,
-  "pi_class": null,
+  "pi": 913,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15658,7 +15797,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_587.jpg"
  },
  {
   "year": 2021,
@@ -15670,8 +15810,8 @@
    "Autoshow DLC"
   ],
   "added": "Acceleration Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 887,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15684,7 +15824,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_828.jpg"
  },
  {
   "year": 2020,
@@ -15970,8 +16111,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 832,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15984,7 +16125,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_799.jpg"
  },
  {
   "year": 1997,
@@ -16053,8 +16195,8 @@
    "Seasonal"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 884,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16067,7 +16209,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_716.jpg"
  },
  {
   "year": 2021,
@@ -16108,8 +16251,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 789,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16122,7 +16265,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_824.jpg"
  },
  {
   "year": 2018,
@@ -16190,8 +16334,8 @@
    "Autoshow DLC"
   ],
   "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 890,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16204,7 +16348,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_841.jpg"
  },
  {
   "year": 2017,
@@ -16607,8 +16752,8 @@
    "Seasonal"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 800,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16621,7 +16766,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_719.jpg"
  },
  {
   "year": 2006,
@@ -16633,8 +16779,8 @@
    "Seasonal"
   ],
   "added": "Series 41",
-  "pi": null,
-  "pi_class": null,
+  "pi": 698,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16647,7 +16793,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_893.jpg"
  },
  {
   "year": 1998,
@@ -16716,8 +16863,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 616,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16730,7 +16877,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_826.jpg"
  },
  {
   "year": 1990,
@@ -16798,8 +16946,8 @@
    "Autoshow DLC"
   ],
   "added": "European Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 675,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16812,7 +16960,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_818.jpg"
  },
  {
   "year": 1967,
@@ -16825,8 +16974,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 478,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16839,7 +16988,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_804.jpg"
  },
  {
   "year": 1955,
@@ -16987,8 +17137,8 @@
    "Seasonal"
   ],
   "added": "Series 26",
-  "pi": null,
-  "pi_class": null,
+  "pi": 649,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17001,7 +17151,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_765.jpg"
  },
  {
   "year": 1971,
@@ -17070,8 +17221,8 @@
    "Autoshow DLC"
   ],
   "added": "Chinese Lucky Stars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 767,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17084,7 +17235,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_808.jpg"
  },
  {
   "year": 2022,
@@ -17096,8 +17248,8 @@
    "Seasonal"
   ],
   "added": "Series 30",
-  "pi": null,
-  "pi_class": null,
+  "pi": 636,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17110,7 +17262,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_815.jpg"
  },
  {
   "year": 2021,
@@ -17565,8 +17718,8 @@
    "Seasonal"
   ],
   "added": "Series 33",
-  "pi": null,
-  "pi_class": null,
+  "pi": 967,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17579,7 +17732,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_848.jpg"
  },
  {
   "year": 2004,
@@ -17648,8 +17802,8 @@
    "Seasonal"
   ],
   "added": "Series 39",
-  "pi": null,
-  "pi_class": null,
+  "pi": 585,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17662,7 +17816,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_884.jpg"
  },
  {
   "year": 1997,
@@ -17702,8 +17857,8 @@
    "Autoshow DLC"
   ],
   "added": "JDM Jewels Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 457,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17716,7 +17871,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_871.jpg"
  },
  {
   "year": 1995,
@@ -17757,8 +17913,8 @@
    "Seasonal"
   ],
   "added": "Series 38",
-  "pi": null,
-  "pi_class": null,
+  "pi": 632,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17771,7 +17927,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_879.jpg"
  },
  {
   "year": 1992,
@@ -17840,8 +17997,8 @@
    "Seasonal"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 784,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17854,7 +18011,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_794.jpg"
  },
  {
   "year": 2014,
@@ -18114,8 +18272,8 @@
    "Seasonal"
   ],
   "added": "Backstage, Series 41",
-  "pi": null,
-  "pi_class": null,
+  "pi": 765,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18128,7 +18286,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_891.jpg"
  },
  {
   "year": 2023,
@@ -18364,8 +18523,8 @@
    "Seasonal"
   ],
   "added": "Series 26",
-  "pi": null,
-  "pi_class": null,
+  "pi": 444,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18378,7 +18537,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_764.jpg"
  },
  {
   "year": 2004,
@@ -18390,8 +18550,8 @@
    "Accolade"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 733,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18404,7 +18564,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_712.jpg"
  },
  {
   "year": 2004,
@@ -18444,8 +18605,8 @@
    "Accolade"
   ],
   "added": "Series 22",
-  "pi": null,
-  "pi_class": null,
+  "pi": 792,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18458,7 +18619,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_711.jpg"
  },
  {
   "year": 2003,
@@ -18666,8 +18828,8 @@
    "Autoshow DLC"
   ],
   "added": "JDM Jewels Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 547,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18680,7 +18842,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_872.jpg"
  },
  {
   "year": 1995,
@@ -18860,8 +19023,8 @@
    "Autoshow DLC"
   ],
   "added": "Nissan Retro Rides Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 324,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18874,7 +19037,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_904.jpg"
  },
  {
   "year": 1990,
@@ -18914,8 +19078,8 @@
    "Autoshow DLC"
   ],
   "added": "Nissan Retro Rides Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 228,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18928,7 +19092,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_905.jpg"
  },
  {
   "year": 1989,
@@ -18940,8 +19105,8 @@
    "Autoshow DLC"
   ],
   "added": "Nissan Retro Rides Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 222,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18954,7 +19119,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_906.jpg"
  },
  {
   "year": 1987,
@@ -18966,8 +19132,8 @@
    "Autoshow DLC"
   ],
   "added": "Nissan Retro Rides Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 257,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -18980,7 +19146,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_903.jpg"
  },
  {
   "year": 1987,
@@ -19240,8 +19407,8 @@
    "Autoshow DLC"
   ],
   "added": "Horizon Racing Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 985,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19254,7 +19421,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_721.jpg"
  },
  {
   "year": 2016,
@@ -19325,8 +19493,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 900,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19339,7 +19507,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_803.jpg"
  },
  {
   "year": 2010,
@@ -19656,8 +19825,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 529,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19670,7 +19839,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_773.jpg"
  },
  {
   "year": 1958,
@@ -19875,8 +20045,8 @@
    "Seasonal"
   ],
   "added": "Series 23",
-  "pi": null,
-  "pi_class": null,
+  "pi": 551,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19889,7 +20059,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_731.jpg"
  },
  {
   "year": 1969,
@@ -19902,8 +20073,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 545,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19916,7 +20087,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_777.jpg"
  },
  {
   "year": 1968,
@@ -19928,8 +20100,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 533,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19942,7 +20114,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_775.jpg"
  },
  {
   "year": 1965,
@@ -19983,8 +20156,8 @@
    "Seasonal"
   ],
   "added": "Series 40",
-  "pi": null,
-  "pi_class": null,
+  "pi": 890,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19997,7 +20170,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_889.jpg"
  },
  {
   "year": 2023,
@@ -20010,8 +20184,8 @@
    "Seasonal"
   ],
   "added": "Series 40",
-  "pi": null,
-  "pi_class": null,
+  "pi": 867,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20025,7 +20199,7 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_433.jpg"
+  "image": "images/fh5_887.jpg"
  },
  {
   "year": 2023,
@@ -20038,34 +20212,8 @@
    "Seasonal"
   ],
   "added": "Series 40",
-  "pi": null,
-  "pi_class": null,
-  "stats": {
-   "speed": null,
-   "handling": null,
-   "acceleration": null,
-   "launch": null,
-   "braking": null,
-   "offroad": null
-  },
-  "drivetrain": null,
-  "power_hp": null,
-  "weight_lbs": null,
-  "top_speed_mph": null,
-  "price_cr": null
- },
- {
-  "year": 2023,
-  "make": "Porsche",
-  "model": "911 Turbo S",
-  "name_en": "2023 Porsche 911 Turbo S",
-  "category": "Modern Supercars",
-  "acquisition": [
-   "Seasonal"
-  ],
-  "added": "Series 40",
-  "pi": null,
-  "pi_class": null,
+  "pi": 800,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20079,7 +20227,34 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_422.jpg"
+  "image": "images/fh5_888.jpg"
+ },
+ {
+  "year": 2023,
+  "make": "Porsche",
+  "model": "911 Turbo S",
+  "name_en": "2023 Porsche 911 Turbo S",
+  "category": "Modern Supercars",
+  "acquisition": [
+   "Seasonal"
+  ],
+  "added": "Series 40",
+  "pi": 857,
+  "pi_class": "",
+  "stats": {
+   "speed": null,
+   "handling": null,
+   "acceleration": null,
+   "launch": null,
+   "braking": null,
+   "offroad": null
+  },
+  "drivetrain": null,
+  "power_hp": null,
+  "weight_lbs": null,
+  "top_speed_mph": null,
+  "price_cr": null,
+  "image": "images/fh5_890.jpg"
  },
  {
   "year": 2023,
@@ -20091,8 +20266,8 @@
    "Seasonal"
   ],
   "added": "Series 35",
-  "pi": null,
-  "pi_class": null,
+  "pi": 800,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20105,7 +20280,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_858.jpg"
  },
  {
   "year": 2022,
@@ -20117,8 +20293,8 @@
    "Autoshow DLC"
   ],
   "added": "Super Speed Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 850,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20131,7 +20307,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_769.jpg"
  },
  {
   "year": 2022,
@@ -20144,8 +20321,8 @@
    "Seasonal"
   ],
   "added": "Series 20",
-  "pi": null,
-  "pi_class": null,
+  "pi": 925,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20476,8 +20653,8 @@
    "Autoshow DLC"
   ],
   "added": "Apex Allstars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 890,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20490,7 +20667,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_844.jpg"
  },
  {
   "year": 2018,
@@ -20559,8 +20737,8 @@
    "Seasonal"
   ],
   "added": "Series 33",
-  "pi": null,
-  "pi_class": null,
+  "pi": 910,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20573,7 +20751,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_849.jpg"
  },
  {
   "year": 2017,
@@ -21281,8 +21460,8 @@
    "Autoshow"
   ],
   "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 732,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -21295,7 +21474,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_787.jpg"
  },
  {
   "year": 1964,
@@ -21392,8 +21572,8 @@
    "Seasonal"
   ],
   "added": "Series 26",
-  "pi": null,
-  "pi_class": null,
+  "pi": 243,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -21406,7 +21586,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_767.jpg"
  },
  {
   "year": 2015,
@@ -21641,8 +21822,8 @@
    "Seasonal"
   ],
   "added": "Series 16",
-  "pi": null,
-  "pi_class": null,
+  "pi": 657,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -21862,8 +22043,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 726,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -21876,7 +22057,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_756.jpg"
  },
  {
   "year": 2022,
@@ -21888,8 +22070,8 @@
    "Seasonal"
   ],
   "added": "Series 25",
-  "pi": null,
-  "pi_class": null,
+  "pi": 718,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -21902,7 +22084,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_755.jpg"
  },
  {
   "year": 2021,
@@ -21969,8 +22152,8 @@
    "Seasonal"
   ],
   "added": "Series 27",
-  "pi": null,
-  "pi_class": null,
+  "pi": 813,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -21983,7 +22166,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_778.jpg"
  },
  {
   "year": 2020,
@@ -21995,8 +22179,8 @@
    "Autoshow DLC"
   ],
   "added": "Horizon Racing Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 666,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22009,7 +22193,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_723.jpg"
  },
  {
   "year": 2018,
@@ -22049,8 +22234,8 @@
    "Autoshow DLC"
   ],
   "added": "American Auto Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 918,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22063,7 +22248,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_780.jpg"
  },
  {
   "year": 2004,
@@ -22130,8 +22316,8 @@
    "Autoshow DLC"
   ],
   "added": "Acceleration Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 577,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22144,7 +22330,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_831.jpg"
  },
  {
   "year": 1965,
@@ -22294,34 +22481,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
-  "stats": {
-   "speed": null,
-   "handling": null,
-   "acceleration": null,
-   "launch": null,
-   "braking": null,
-   "offroad": null
-  },
-  "drivetrain": null,
-  "power_hp": null,
-  "weight_lbs": null,
-  "top_speed_mph": null,
-  "price_cr": null
- },
- {
-  "year": 2022,
-  "make": "SUBARU",
-  "model": "BRZ",
-  "name_en": "2022 SUBARU BRZ",
-  "category": "Modern Sports Cars",
-  "acquisition": [
-   "Seasonal"
-  ],
-  "added": "Series 28",
-  "pi": null,
-  "pi_class": null,
+  "pi": 915,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22335,7 +22496,34 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_457.jpg"
+  "image": "images/fh5_805.jpg"
+ },
+ {
+  "year": 2022,
+  "make": "SUBARU",
+  "model": "BRZ",
+  "name_en": "2022 SUBARU BRZ",
+  "category": "Modern Sports Cars",
+  "acquisition": [
+   "Seasonal"
+  ],
+  "added": "Series 28",
+  "pi": 673,
+  "pi_class": "B",
+  "stats": {
+   "speed": null,
+   "handling": null,
+   "acceleration": null,
+   "launch": null,
+   "braking": null,
+   "offroad": null
+  },
+  "drivetrain": null,
+  "power_hp": null,
+  "weight_lbs": null,
+  "top_speed_mph": null,
+  "price_cr": null,
+  "image": "images/fh5_795.jpg"
  },
  {
   "year": 2022,
@@ -22347,8 +22535,8 @@
    "Seasonal"
   ],
   "added": "Series 38",
-  "pi": null,
-  "pi_class": null,
+  "pi": 663,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22361,7 +22549,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_880.jpg"
  },
  {
   "year": 2019,
@@ -22373,8 +22562,8 @@
    "Autoshow DLC"
   ],
   "added": "Car Pass",
-  "pi": null,
-  "pi_class": null,
+  "pi": 689,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22387,7 +22576,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_539.jpg"
  },
  {
   "year": 2018,
@@ -22622,8 +22812,8 @@
    "Seasonal"
   ],
   "added": "Series 39",
-  "pi": null,
-  "pi_class": null,
+  "pi": 574,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22636,7 +22826,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_886.jpg"
  },
  {
   "year": 1990,
@@ -22703,8 +22894,8 @@
    "Seasonal"
   ],
   "added": "Series 37",
-  "pi": null,
-  "pi_class": null,
+  "pi": 645,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22717,7 +22908,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_875.jpg"
  },
  {
   "year": 2022,
@@ -22730,8 +22922,8 @@
    "Seasonal"
   ],
   "added": "Series 23",
-  "pi": null,
-  "pi_class": null,
+  "pi": 676,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22744,7 +22936,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_730.jpg"
  },
  {
   "year": 2021,
@@ -22757,8 +22950,8 @@
    "Seasonal"
   ],
   "added": "Series 35",
-  "pi": null,
-  "pi_class": null,
+  "pi": 672,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22771,7 +22964,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_857.jpg"
  },
  {
   "year": 2020,
@@ -23056,8 +23250,8 @@
    "Seasonal"
   ],
   "added": "Series 39",
-  "pi": null,
-  "pi_class": null,
+  "pi": 601,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23070,7 +23264,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_883.jpg"
  },
  {
   "year": 1995,
@@ -23221,8 +23416,8 @@
    "Seasonal"
   ],
   "added": "Series 38",
-  "pi": null,
-  "pi_class": null,
+  "pi": 597,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23235,7 +23430,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_881.jpg"
  },
  {
   "year": 1991,
@@ -23247,8 +23443,8 @@
    "Autoshow DLC"
   ],
   "added": "JDM Jewels Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 447,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23261,7 +23457,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_873.jpg"
  },
  {
   "year": 1989,
@@ -23553,8 +23750,8 @@
    "Autoshow DLC"
   ],
   "added": "Universal Icons Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 344,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23567,7 +23764,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_860.jpg"
  },
  {
   "year": 1982,
@@ -23579,8 +23777,8 @@
    "Autoshow DLC"
   ],
   "added": "Universal Icons Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 743,
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23593,7 +23791,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_861.jpg"
  },
  {
   "year": 1981,
@@ -23605,8 +23804,8 @@
    "Autoshow DLC"
   ],
   "added": "Universal Icons Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 455,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23619,7 +23818,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_862.jpg"
  },
  {
   "year": 1981,
@@ -23631,8 +23831,8 @@
    "Autoshow DLC"
   ],
   "added": "Universal Icons Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 453,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23645,7 +23845,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_863.jpg"
  },
  {
   "year": 1981,
@@ -23657,8 +23858,8 @@
    "Autoshow DLC"
   ],
   "added": "Universal Icons Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 335,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23671,7 +23872,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_864.jpg"
  },
  {
   "year": 2016,
@@ -23767,8 +23969,8 @@
    "Autoshow DLC"
   ],
   "added": "Super Speed Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 672,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23782,7 +23984,7 @@
   "weight_lbs": null,
   "top_speed_mph": null,
   "price_cr": null,
-  "image": "images/fh5_574.jpg"
+  "image": "images/fh5_768.jpg"
  },
  {
   "year": 2021,
@@ -23821,8 +24023,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 527,
+  "pi_class": "C",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23835,7 +24037,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_822.jpg"
  },
  {
   "year": 2017,
@@ -23903,8 +24106,8 @@
    "Autoshow DLC"
   ],
   "added": "Chinese Lucky Stars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 340,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -23917,7 +24120,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_810.jpg"
  },
  {
   "year": 2011,
@@ -24180,8 +24384,8 @@
    "Seasonal"
   ],
   "added": "Series 36",
-  "pi": null,
-  "pi_class": null,
+  "pi": 252,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24194,7 +24398,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_867.jpg"
  },
  {
   "year": 1973,
@@ -24206,8 +24411,8 @@
    "Seasonal"
   ],
   "added": "Series 36",
-  "pi": null,
-  "pi_class": null,
+  "pi": 100,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24220,7 +24425,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_869.jpg"
  },
  {
   "year": 1970,
@@ -24289,8 +24495,8 @@
    "Seasonal"
   ],
   "added": "Series 31",
-  "pi": null,
-  "pi_class": null,
+  "pi": 100,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24303,7 +24509,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_827.jpg"
  },
  {
   "year": 1963,
@@ -24424,8 +24631,8 @@
    "Seasonal"
   ],
   "added": "Series 38",
-  "pi": null,
-  "pi_class": null,
+  "pi": 626,
+  "pi_class": "B",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24438,7 +24645,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_882.jpg"
  },
  {
   "year": 1997,
@@ -24535,8 +24743,8 @@
    "Seasonal"
   ],
   "added": "Series 29",
-  "pi": null,
-  "pi_class": null,
+  "pi": 877,
+  "pi_class": "",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24549,7 +24757,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_802.jpg"
  },
  {
   "year": 1945,
@@ -24589,8 +24798,8 @@
    "Autoshow DLC"
   ],
   "added": "Chinese Lucky Stars Car Pack",
-  "pi": null,
-  "pi_class": null,
+  "pi": 136,
+  "pi_class": "D",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24603,7 +24812,8 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null
+  "price_cr": null,
+  "image": "images/fh5_809.jpg"
  },
  {
   "year": 2013,
