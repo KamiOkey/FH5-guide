@@ -326,3 +326,109 @@ tbody tr:last-child td{border-bottom:none}
   .content{padding:14px}
   .rec-toolbar{flex-direction:column;align-items:stretch}
 }
+
+/* ============ 平板 ============ */
+@media(max-width:760px){
+  .topbar{padding:10px 14px;flex-wrap:wrap;gap:8px}
+  .brand-mark{width:38px;height:38px;font-size:21px}
+  .topbar h1{font-size:16px}
+  .subtitle{display:none}
+  .tabs{padding:0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tab{padding:11px 14px;font-size:13px;white-space:nowrap}
+  .rec-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+}
+
+/* ============ 手机 ============ */
+@media(max-width:640px){
+  body{font-size:13px}
+  /* 顶栏：品牌一行，切换按钮一行 */
+  .topbar{padding:10px 12px;flex-direction:column;align-items:stretch;gap:10px}
+  .topbar-right{justify-content:space-between;margin:0}
+  .game-switch{margin-right:0;flex:1}
+  .game-switch button{flex:1;padding:8px 10px;font-size:13px}
+  .badge{font-size:11px;padding:5px 10px;white-space:nowrap}
+
+  #tab-garage{flex-direction:column;min-height:auto}
+  /* 筛选栏变成可折叠面板 */
+  .filters{
+    width:auto;flex-shrink:1;border-right:none;
+    border-bottom:1px solid var(--border);
+    padding:0;max-height:0;overflow:hidden;
+    transition:max-height .25s ease,padding .25s ease;
+  }
+  .filters.open{max-height:80vh;overflow-y:auto;padding:14px 16px}
+  .filter-head{margin-bottom:12px}
+  .check-list,.check-list.scroll-md,.check-list.scroll-sm{max-height:none;overflow:visible}
+  .content{padding:12px}
+
+  /* 移动端筛选开关 */
+  .mobile-filter-toggle{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    width:100%;padding:10px;margin-bottom:12px;
+    background:var(--surface);border:1px solid var(--border);border-radius:8px;
+    color:var(--text);font-weight:600;font-size:13px;cursor:pointer;
+  }
+  .mobile-filter-toggle.active{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+
+  .result-bar{gap:8px}
+  .result-count{font-size:13px;flex:1 1 100%}
+  .result-actions{width:100%;justify-content:space-between;gap:8px}
+  .result-actions label{font-size:12px}
+  .result-actions select{font-size:12px;padding:5px 6px}
+  .btn-small{font-size:11px;padding:6px 9px}
+
+  /* 表格横向滚动，首列固定 */
+  .table-wrap{max-height:none;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:8px}
+  table{min-width:720px}
+  thead th,tbody td{padding:8px 10px;font-size:12px}
+  thead th:first-child,tbody td:first-child{
+    position:sticky;left:0;background:var(--surface);z-index:1;
+    box-shadow:1px 0 0 var(--border);
+    min-width:150px;max-width:150px;
+  }
+  thead th:first-child{background:var(--surface-2);z-index:3}
+  tbody tr:hover td:first-child{background:var(--surface-2)}
+  .car-name{font-size:12px;line-height:1.35}
+  .car-zh{font-size:10px}
+
+  /* 弹窗：接近全屏 */
+  .modal{padding:0;align-items:flex-end}
+  .modal-card{
+    width:100%;max-width:100%;max-height:94vh;border-radius:14px 14px 0 0;
+    overflow-y:auto;
+  }
+  .mc-title{font-size:19px}
+  .mc-img{height:200px}
+  .mc-img-placeholder{height:200px}
+  .mc-info{padding:0 14px 18px}
+  .mc-stats{gap:6px}
+  .mc-stat{padding:6px}
+  .mc-stat .v{font-size:14px}
+
+  /* 推荐页 */
+  #tab-recommend{padding:16px 12px}
+  .rec-intro h2{font-size:17px}
+  .rec-intro p{font-size:12px}
+  .rec-legend{gap:10px;font-size:11px}
+  .legend-note{margin-left:0;flex-basis:100%}
+  .rec-toolbar{gap:8px}
+  .rec-toolbar label{font-size:12px;flex-wrap:wrap}
+  .rec-toolbar select,.rec-toolbar input{font-size:12px;padding:6px 8px}
+  .rec-toolbar input{min-width:0;flex:1}
+  .rec-grid{grid-template-columns:1fr}
+  .rec-cell{padding:12px 14px}
+  .cat-header{padding:10px 12px}
+  .cat-header h3{font-size:13px}
+  .cat-header .cat-en{display:none}
+
+  /* 说明页 */
+  .about-box{margin:12px;padding:18px 16px}
+  .about-box h2{font-size:15px}
+  .mini-table{display:block;overflow-x:auto}
+  .mini-table td,.mini-table th{padding:6px 10px;font-size:12px;white-space:nowrap}
+}
+
+/* 桌面端隐藏移动筛选按钮 */
+@media(min-width:641px){
+  .mobile-filter-toggle{display:none}
+}

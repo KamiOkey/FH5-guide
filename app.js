@@ -533,5 +533,15 @@ $('#vehicleBody').addEventListener('click',e=>{
 /* ---------- 游戏切换绑定 ---------- */
 $$('.game-switch button').forEach(b=>b.addEventListener('click',()=>switchGame(b.dataset.game)));
 
+/* ---------- 移动端筛选面板折叠 ---------- */
+const filterToggle=$('#mobileFilterToggle'), filterPanel=$('#filterPanel');
+if(filterToggle&&filterPanel){
+  filterToggle.addEventListener('click',()=>{
+    const open=filterPanel.classList.toggle('open');
+    filterToggle.classList.toggle('active',open);
+    filterToggle.textContent=open?'✕ 收起筛选':'☰ 筛选与搜索';
+  });
+}
+
 /* ---------- 启动 ---------- */
 loadData();
