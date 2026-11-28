@@ -37,9 +37,10 @@
   "code_source": "电玩帮-《极限竞速地平线5》特技点神车推荐",
   "code_url": "https://vgover.com/news/112993",
   "verification": "已验证",
-  "acquisition": "车展/抽奖/拍卖场",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "泥地抓地力强，拉力赛怪物定位，适合泥地特技。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Rally Monsters",
@@ -65,9 +66,10 @@
   "code_source": "小黑盒-黛笔成花《B至S2拉力公路车调校推荐》",
   "code_url": "https://www.jiaochengzhijia.com/tool/146385.html",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "B级拉力meta车，动力操控均衡。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Hypercars",
@@ -79,9 +81,10 @@
   "code_source": "360游戏大厅-S13冬季赛车辆推荐（极限竞速马拉松每周挑战）",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=635a17b0155831a4d37d4609",
   "verification": "已验证",
-  "acquisition": "赛季奖励/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "X级调校，专用于跑危险标志飞跃。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Hypercars",
@@ -107,9 +110,10 @@
   "code_source": "游戏观察-《极限竞速地平线5》车辆推荐及调教代码",
   "code_url": "https://www.youxiguancha.com/game/100987.html",
   "verification": "已验证",
-  "acquisition": "车辆后台兑换",
+  "acquisition": "后台商店 / 抽奖转盘 / 赛季奖励",
   "rationale": "无风火轮DLC时的S2首选，四驱综合强。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Hypercars",
@@ -121,9 +125,10 @@
   "code_source": "233乐园-AMG GT Black Series涂装分享及S2级调校代码大全",
   "code_url": "https://233leyuan.com/post-detail/2065076482243645440",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "赛季奖励",
   "rationale": "S2高速调校，给个坡就起飞，适合刷测速。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Hypercars",
@@ -135,9 +140,10 @@
   "code_source": "游侠网-S19夏季赛车辆推荐（EVENTLAB 1 S1顶级超跑）",
   "code_url": "https://www.brvinc.com/gl/html/1038293.html",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "S1顶级超跑组别推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Hypercars",
@@ -163,9 +169,10 @@
   "code_source": "233乐园-车辆点数兑换攻略（5辆必换神车附调校代码）",
   "code_url": "https://233leyuan.com/post-detail/2059653371997265920",
   "verification": "待验证",
-  "acquisition": "车辆点数兑换",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级公路调校；该码与科尔维特427拉力调校相同，等级归类待验证。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Super GT",
@@ -177,9 +184,10 @@
   "code_source": "233乐园-6月11日季节赛车辆调校代码汇总（拉力冒险DLC）",
   "code_url": "https://233leyuan.com/post-detail/2065256920179773440",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "S2无限制调校，GT赛车底子跑拉力DLC。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Super GT",
@@ -247,9 +255,10 @@
   "code_source": "电玩帮-S65赛季秋季赛完全体指南（季节公开特技赛B级1990年代德国）",
   "code_url": "https://www.vgover.com/zh-tw/news/240926",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "B级1990年代德国车组别推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Modern Supercars",
@@ -261,9 +270,10 @@
   "code_source": "游民星空-寂寞沙洲冷8《新手开荒车辆推荐》（S1级）",
   "code_url": "https://www.gamersky.com/Item/1437136.aspx",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "适合萌新练手，颜值高可敞篷。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Modern Supercars",
@@ -275,9 +285,10 @@
   "code_source": "233乐园-6月11日季节赛车辆调校代码汇总（S1 2020年代现代超级跑车）",
   "code_url": "https://233leyuan.com/post-detail/2065256920179773440",
   "verification": "已验证",
-  "acquisition": "抽奖/车展购买",
+  "acquisition": "车展购买",
   "rationale": "S1现代超级跑车组别推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Modern Supercars",
@@ -291,7 +302,8 @@
   "verification": "已验证",
   "acquisition": "车展购买",
   "rationale": "A级公路用车，上宽体颜值操控兼顾。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Retro Supercars",
@@ -303,9 +315,10 @@
   "code_source": "电玩帮-S65赛季秋季赛完全体指南（EVENTLAB一 复古超级跑车）",
   "code_url": "https://www.vgover.com/zh-tw/news/240926",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级复古超跑，注意车头别蹭墙。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Retro Supercars",
@@ -317,9 +330,10 @@
   "code_source": "游侠网-1月13日季前赛调校推荐（A级测速照相）",
   "code_url": "https://3g.ali213.net/gl/html/769835.html",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级后驱调校，马力不小却相对容易控制。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Retro Supercars",
@@ -359,9 +373,10 @@
   "code_source": "电玩帮-S65赛季秋季赛完全体指南（蛇头·拉力猫）",
   "code_url": "https://www.vgover.com/zh-tw/news/240926",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级1990年代拉力赛车，注意车轻跑拉力会跳。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Classic Rally",
@@ -387,9 +402,10 @@
   "code_source": "游侠网-A级拉力车调校分享（agame01转载）",
   "code_url": "https://agame01.com/article/925124/",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "操控神车，加速好、极速偏低，适合直线少的拉力赛。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Retro Rally",
@@ -401,9 +417,10 @@
   "code_source": "游侠网-1月13日季前赛调校推荐（B级游乐场·复古拉力赛车）",
   "code_url": "https://3g.ali213.net/gl/html/769835.html",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "很好开且稳，灵活操控适合游乐场。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Modern Rally",
@@ -429,9 +446,10 @@
   "code_source": "233乐园-6月11日季节赛车辆调校代码汇总（Eventlab 2 B拉力）",
   "code_url": "https://233leyuan.com/post-detail/2065256920179773440",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "B级现代拉力赛车组别推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Modern Rally",
@@ -471,9 +489,10 @@
   "code_source": "电玩帮-《极限竞速:地平线5》部分车辆及调校（C级推荐，仅标注寻找调校师ROAD）",
   "code_url": "https://vgover.com/news/122114",
   "verification": "无调校码",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "C级Meta车，来源仅给调校师名未给具体码。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Modern Muscle",
@@ -513,9 +532,10 @@
   "code_source": "360游戏大厅-S13冬季赛车辆推荐（季节锦标赛·澳洲规则）",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=635a17b0155831a4d37d4609",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "澳洲规则复古肌肉车推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Sports Utility Heroes",
@@ -527,9 +547,10 @@
   "code_source": "3楼猫-S2冬季赛车调校分享（季节赛3 A800越野）",
   "code_url": "https://game.3loumao.org/17692",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级越野SUV，稳得一批且速度不慢。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Sports Utility Heroes",
@@ -541,9 +562,10 @@
   "code_source": "游侠网-S19夏季赛车辆推荐（季节锦标赛·闪亮汽车之夜）",
   "code_url": "https://www.brvinc.com/gl/html/1038293.html",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "高性能SUV，街车组别推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Pickups & 4x4s",
@@ -555,9 +577,10 @@
   "code_source": "电玩帮-S39赛季冬季赛不完全指北（四驱猛兽·皮卡和四轮驱动车）",
   "code_url": "https://vgover.com/news/128017",
   "verification": "已验证",
-  "acquisition": "赛季奖励",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "B级皮卡四驱组别推荐用车。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Pickups & 4x4s",
@@ -583,9 +606,10 @@
   "code_source": "233乐园-6月11日季节赛车辆调校代码汇总（C拉力·皮卡车和四轮驱动车）",
   "code_url": "https://233leyuan.com/post-detail/2065256920179773440",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "C级皮卡四驱调校，底盘高通过性好。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Pickups & 4x4s",
@@ -597,9 +621,10 @@
   "code_source": "360游戏大厅-S13冬季赛车辆推荐",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=635a17b0155831a4d37d4609",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "S1级皮卡，高底盘适合越野与飞跃。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Unlimited Buggies",
@@ -625,9 +650,10 @@
   "code_source": "233乐园-S2春季赛完全攻略（马拉松赛事用车）",
   "code_url": "https://www.233leyuan.com/post-detail/2077918748574515200",
   "verification": "已验证",
-  "acquisition": "完成本赛季锦标赛'S1,赢了吗?'获得",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级越野车，可通过赛季锦标赛获得。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Extreme Track Toys",
@@ -653,9 +679,10 @@
   "code_source": "233乐园-S2春季赛完全攻略（危险标志挑战）",
   "code_url": "https://www.233leyuan.com/post-detail/2077918748574515200",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "S2极限赛道玩具，飞跃表现优秀。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Track Toys",
@@ -667,9 +694,10 @@
   "code_source": "电玩帮-S65赛季秋季赛完全体指南（EVENTLAB三 S1赛道玩具）",
   "code_url": "https://www.vgover.com/zh-tw/news/240926",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "S1赛道玩具，刹车体验突出、出弯加速强。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Track Toys",
@@ -681,9 +709,10 @@
   "code_source": "233乐园-6月11日季节赛车辆调校代码汇总（拉力冒险DLC·A级英国车）",
   "code_url": "https://233leyuan.com/post-detail/2065256920179773440",
   "verification": "已验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级英国车，轻量化赛道操控好。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Drag Cars",
@@ -751,9 +780,10 @@
   "code_source": "游民星空-寂寞沙洲冷8《新手开荒车辆推荐》（漂移车辆）",
   "code_url": "https://www.gamersky.com/Item/1437136.aspx",
   "verification": "已验证",
-  "acquisition": "车展购买3.5万CR",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "价格便宜，适合各种漂移赛道。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Street Race",
@@ -765,9 +795,10 @@
   "code_source": "电玩帮-S65赛季秋季赛完全体指南（EVENTLAB二 现代跑车）",
   "code_url": "https://www.vgover.com/zh-tw/news/240926",
   "verification": "待验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "A级现代跑车，街头赛操控灵活；类别归类待验证。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Super Saloons",
@@ -779,9 +810,10 @@
   "code_source": "233乐园-6月11日季节赛车辆调校代码汇总（领克03+车辆任务）",
   "code_url": "https://233leyuan.com/post-detail/2065256920179773440",
   "verification": "已验证",
-  "acquisition": "车辆任务奖励",
+  "acquisition": "车展购买",
   "rationale": "A级高性能轿车，前驱钢炮操控好。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Super Saloons",
@@ -793,9 +825,10 @@
   "code_source": "游侠网-S19夏季赛车辆推荐（季节锦标赛·一见钟情之夜）",
   "code_url": "https://www.brvinc.com/gl/html/1038293.html",
   "verification": "待验证",
-  "acquisition": "车展购买",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "B级高性能钢炮，四驱稳定；性能等级待验证。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Hot Hatch",
@@ -821,9 +854,10 @@
   "code_source": "游侠网-1月13日季前赛调校推荐（B级高性能掀背车）",
   "code_url": "https://3g.ali213.net/gl/html/769835.html",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "换本田发动机后推重比高，前驱过弯需注意。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Retro Hot Hatch",
@@ -835,9 +869,10 @@
   "code_source": "360游戏大厅-S13冬季赛车辆推荐（危险标志·飞跃之蛙）",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=635a17b0155831a4d37d4609",
   "verification": "已验证",
-  "acquisition": "车展购买/拍卖",
+  "acquisition": "Autoshow DLC",
   "rationale": "B级复古小钢炮，四驱拉力底子。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Classic Racers",
@@ -877,9 +912,10 @@
   "code_source": "360游戏大厅-S13冬季赛车辆推荐（澳洲规则）",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=635a17b0155831a4d37d4609",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
+  "acquisition": "车展购买 / 抽奖转盘",
   "rationale": "复古澳洲房车，调校需安装两次才能生效。",
-  "game": "fh5"
+  "game": "fh5",
+  "acquisition_source": "vehicles"
  },
  {
   "category": "Formula Drift",
@@ -920,8 +956,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》S2夏季赛指南（调校作者Rocklxd）",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2336563",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买约15万CR/赞赏奖励",
-  "rationale": "A800改装与自定义车辆组别测速区间用车。一代神车，落地稳定、抓地强，跳完接漂移无顿挫，线上线下都好开。"
+  "acquisition": "车展购买",
+  "rationale": "A800改装与自定义车辆组别测速区间用车。一代神车，落地稳定、抓地强，跳完接漂移无顿挫，线上线下都好开。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -948,8 +985,9 @@
   "code_source": "steamXO-《极限竞速地平线5》S12秋季赛车辆推荐",
   "code_url": "https://www.steamxo.com/2022/09/22/2614675",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节锦标赛越野耐力赛用车，改装与自定义组别的热门底子，造型拉风、越野性能扎实。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛越野耐力赛用车，改装与自定义组别的热门底子，造型拉风、越野性能扎实。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -962,8 +1000,9 @@
   "code_source": "233乐园-《极限竞速地平线5》系列赛41冬季赛攻略",
   "code_url": "https://233leyuan.com/post-detail/2066586180023435264",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "寻宝赛指定的UTV车型，起步不错、泥地操控强，开起来很舒服，弱组别 na 组也能用。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "寻宝赛指定的UTV车型，起步不错、泥地操控强，开起来很舒服，弱组别 na 组也能用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -976,8 +1015,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》S2秋季赛指南（调校作者Gawaine Guo）",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2344931",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买约50万CR/抽奖",
-  "rationale": "每周挑战指定UTV，A800调校可轻松拿下两场越野环道赛，也能在危险标志拿三星。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "每周挑战指定UTV，A800调校可轻松拿下两场越野环道赛，也能在危险标志拿三星。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -990,8 +1030,9 @@
   "code_source": "233乐园-《极限竞速地平线5》4月2日秋季季节赛攻略",
   "code_url": "https://233leyuan.com/post-detail/1961771382921165481",
   "verification": "已验证",
-  "acquisition": "完成季节锦标赛「赛道玩具总动员」获得",
-  "rationale": "寻宝赛「沙丘越野车」指定车型，驾驶任意沙滩车赢一场越野赛即可，原厂或该调校都能完成。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "寻宝赛「沙丘越野车」指定车型，驾驶任意沙滩车赢一场越野赛即可，原厂或该调校都能完成。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1004,8 +1045,9 @@
   "code_source": "steamXO-《极限竞速地平线5》S12秋季赛车辆推荐",
   "code_url": "https://www.steamxo.com/2022/09/22/2614675",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节锦标赛「巨人对决」推荐用车，轻型Buggy，沙地和碎石路灵活性好。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛「巨人对决」推荐用车，轻型Buggy，沙地和碎石路灵活性好。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1018,8 +1060,9 @@
   "code_source": "233乐园-《极限竞速地平线5》6月18日夏季赛季攻略",
   "code_url": "https://233leyuan.com/post-detail/2067885429016399872",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "B级80年代车款直线加速、测速区间、拓荒者门通用调校，小车身轻、四驱底子， usefulness 高。"
+  "acquisition": "赛季奖励",
+  "rationale": "B级80年代车款直线加速、测速区间、拓荒者门通用调校，小车身轻、四驱底子， usefulness 高。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1032,8 +1075,9 @@
   "code_source": "九游-《极限竞速地平线5》春季赛任务指南（来源游侠网）",
   "code_url": "https://a.9game.cn/jxjsdpx5/6701247.html",
   "verification": "已验证",
-  "acquisition": "车展购买/赛季奖励",
-  "rationale": "「假期将至」货卡A级公路赛整活推荐，油门到底快乐就完了；低速弯前 bias 四驱抓地好，但高速易翻。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "「假期将至」货卡A级公路赛整活推荐，油门到底快乐就完了；低速弯前 bias 四驱抓地好，但高速易翻。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1046,8 +1090,9 @@
   "code_source": "ForzaLabs-《Best Vans & Utility by Offroad in Forza Horizon 5》",
   "code_url": "https://forza.labsgg.com/es-MX-mx/forza-horizon-5/top-lists/top-5-best-vans-and-utility-by-offroad",
   "verification": "待验证",
-  "acquisition": "车展购买约25,000 CR",
-  "rationale": "Vans & Utility 组别原厂越野评级最高（6.7）的车型，价格便宜，适合该组别的越野赛季赛打底。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "Vans & Utility 组别原厂越野评级最高（6.7）的车型，价格便宜，适合该组别的越野赛季赛打底。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1060,8 +1105,9 @@
   "code_source": "ForzaLabs-《Best Vans & Utility by Offroad in Forza Horizon 5》",
   "code_url": "https://forza.labsgg.com/es-MX-mx/forza-horizon-5/top-lists/top-5-best-vans-and-utility-by-offroad",
   "verification": "待验证",
-  "acquisition": "车展购买约25,000 CR",
-  "rationale": "Vans & Utility 组别越野评级6.6，综合表现均衡，价格便宜，是低级别厢式货车赛事的省心选择。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "Vans & Utility 组别越野评级6.6，综合表现均衡，价格便宜，是低级别厢式货车赛事的省心选择。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1074,8 +1120,9 @@
   "code_source": "游民星空-《极限竞速地平线5》S1春季赛车辆调校推荐（巴萨球迷保护协会）",
   "code_url": "https://www.gamersky.com/handbook/202112/1443014.shtml",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "经典跑车组少有的「阳间」车，起步别撞就能跑第一。略有推头但低速弯不会四轮冒白烟。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "经典跑车组少有的「阳间」车，起步别撞就能跑第一。略有推头但低速弯不会四轮冒白烟。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1088,8 +1135,9 @@
   "code_source": "233乐园-《极限竞速地平线5》系列赛41冬季赛攻略",
   "code_url": "https://233leyuan.com/post-detail/2066586180023435264",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节锦标赛「节日塞车」推荐用车，经典日系跑车底子，操控灵活、价格便宜。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛「节日塞车」推荐用车，经典日系跑车底子，操控灵活、价格便宜。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1102,8 +1150,9 @@
   "code_source": "233乐园-《极限竞速地平线5》系列赛41冬季赛攻略",
   "code_url": "https://233leyuan.com/post-detail/2066586180023435264",
   "verification": "已验证",
-  "acquisition": "车展购买/拍卖场",
-  "rationale": "公开特技赛荒野DLC推荐用车，经典轻量跑车，重心低、操控灵敏，适合技术型路段。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "公开特技赛荒野DLC推荐用车，经典轻量跑车，重心低、操控灵敏，适合技术型路段。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1116,8 +1165,9 @@
   "code_source": "小黑盒-《地平线5》A级/S1级拉力车调校推荐（经3楼猫/B站转载，link_id=79727541）",
   "code_url": "https://game.3loumao.org/81544",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买约130万CR/抽奖",
-  "rationale": "Vintage Racers 类别的战前开放式座舱赛车。这套A级拉力调校被称为「A级拉力神车」，加速、转向、操控全面。"
+  "acquisition": "赛季奖励",
+  "rationale": "Vintage Racers 类别的战前开放式座舱赛车。这套A级拉力调校被称为「A级拉力神车」，加速、转向、操控全面。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1130,8 +1180,9 @@
   "code_source": "Forza Wiki-KudosPrime FH5 车辆数据库（Vintage Racers 类别）",
   "code_url": "https://www.kudosprime.com/fh5/carlist.php?class=B&id=355&picker=y&start=0",
   "verification": "待验证",
-  "acquisition": "车展购买约150万CR/Forza Shop",
-  "rationale": "Vintage Racers 组别代表车，战前英国纪录车。原始B级，动力尚可，适合该冷门组别的季节赛与收藏。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "Vintage Racers 组别代表车，战前英国纪录车。原始B级，动力尚可，适合该冷门组别的季节赛与收藏。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1144,8 +1195,9 @@
   "code_source": "游民星空-《极限竞速地平线5》S1春季赛车辆调校推荐（巴萨球迷保护协会）",
   "code_url": "https://www.gamersky.com/handbook/202112/1443014.shtml",
   "verification": "已验证",
-  "acquisition": "车展购买/拍卖场",
-  "rationale": "季节赛「复古轿车」B700泥地组别推荐。起步小拉，但中段加速不错，泥地操控稳。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节赛「复古轿车」B700泥地组别推荐。起步小拉，但中段加速不错，泥地操控稳。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1158,8 +1210,9 @@
   "code_source": "九游-《极限竞速地平线5》春季赛任务指南（来源游侠网）",
   "code_url": "https://a.9game.cn/jxjsdpx5/6701247.html",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "「正午时分」复古轿车B级拉力赛推荐用车，后驱操控灵活，便宜好养。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "「正午时分」复古轿车B级拉力赛推荐用车，后驱操控灵活，便宜好养。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1172,8 +1225,9 @@
   "code_source": "233乐园-《极限竞速地平线5》系列赛41冬季赛攻略",
   "code_url": "https://233leyuan.com/post-detail/2066586180023435264",
   "verification": "已验证",
-  "acquisition": "车展购买约24万CR/抽奖",
-  "rationale": "风火轮DLC季节锦标赛推荐用车，干湿地都能打，性价比高，S1级综合体验好。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "风火轮DLC季节锦标赛推荐用车，干湿地都能打，性价比高，S1级综合体验好。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1186,8 +1240,9 @@
   "code_source": "娱乐计程车-《极限竞速 地平线5 S1春季赛车车辆调校推荐》",
   "code_url": "https://www.entertainment14.net/blog?p=110976084",
   "verification": "已验证",
-  "acquisition": "车展购买/赛季奖励",
-  "rationale": "「货卡」组别A级公路推荐，两千多匹马力的超级大马力后驱卡车，键盘不开TCR也能玩。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "「货卡」组别A级公路推荐，两千多匹马力的超级大马力后驱卡车，键盘不开TCR也能玩。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1200,8 +1255,9 @@
   "code_source": "游戏狂-《极限竞速地平线5》冬季赛调校推荐",
   "code_url": "https://gamemad.com/guide/149947",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "蛇头「收藏家系列赛」无限制级别X级调校。塞纳在5代比4代强很多，轻松上S2 400，冲刺图优秀。"
+  "acquisition": "车展购买",
+  "rationale": "蛇头「收藏家系列赛」无限制级别X级调校。塞纳在5代比4代强很多，轻松上S2 400，冲刺图优秀。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1214,8 +1270,9 @@
   "code_source": "游戏狂-《极限竞速地平线5》冬季赛调校推荐",
   "code_url": "https://gamemad.com/guide/149947",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节赛「一掷千金」S1街头推荐，含金量拉满的S1轨道车，开起来有独特的漂移蹭点手感。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节赛「一掷千金」S1街头推荐，含金量拉满的S1轨道车，开起来有独特的漂移蹭点手感。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1228,8 +1285,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》20220113秋季赛攻略",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2378654",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买约32万CR/抽奖",
-  "rationale": "S2 998街头赛推荐。后驱神车，四驱版也快且容错极高，普通版调校应付一般图完全够用。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "S2 998街头赛推荐。后驱神车，四驱版也快且容错极高，普通版调校应付一般图完全够用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1242,8 +1300,9 @@
   "code_source": "游民星空-《极限竞速地平线5》S1春季赛车辆调校推荐（巴萨球迷保护协会）",
   "code_url": "https://www.gamersky.com/handbook/202112/1443014.shtml",
   "verification": "已验证",
-  "acquisition": "车展购买/拍卖场",
-  "rationale": "从FH4强到FH5的究极神车，S1最强四驱公路车。全天气版湿地也稳，键盘党最后的希望。"
+  "acquisition": "后台商店 / 抽奖转盘 / 赛季奖励",
+  "rationale": "从FH4强到FH5的究极神车，S1最强四驱公路车。全天气版湿地也稳，键盘党最后的希望。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1256,8 +1315,9 @@
   "code_source": "九游-《极限竞速地平线5》春季赛任务指南（来源游侠网）",
   "code_url": "https://a.9game.cn/jxjsdpx5/6701247.html",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "「烫手山芋」S1街头赛复古超跑推荐用车，经典GT1赛车底子，直线和操控都强；雨天注意路滑。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "「烫手山芋」S1街头赛复古超跑推荐用车，经典GT1赛车底子，直线和操控都强；雨天注意路滑。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1270,8 +1330,9 @@
   "code_source": "游戏狂-《极限竞速地平线5》冬季赛调校推荐",
   "code_url": "https://gamemad.com/guide/149947",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节赛「超高性能掀背车」A800街头推荐，宽体轨道车，四驱抓地强，窄街技术弯很灵活。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节赛「超高性能掀背车」A800街头推荐，宽体轨道车，四驱抓地强，窄街技术弯很灵活。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1284,8 +1345,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》20220113秋季赛攻略",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2378654",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "B700泥地高性能掀背车组别推荐，这个组别强车不多，凑合开就能过关。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "B700泥地高性能掀背车组别推荐，这个组别强车不多，凑合开就能过关。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1298,8 +1360,9 @@
   "code_source": "233乐园-《地平线5》系列赛2秋季赛速通攻略",
   "code_url": "https://233leyuan.com/post-detail/2070246086743777280",
   "verification": "已验证",
-  "acquisition": "车展购买/拍卖场",
-  "rationale": "C级90年代复古拉力赛车推荐，四驱涡轮小钢炮，起步稳、操控灵活，便宜好用。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "C级90年代复古拉力赛车推荐，四驱涡轮小钢炮，起步稳、操控灵活，便宜好用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1326,8 +1389,9 @@
   "code_source": "233乐园-《地平线5》系列赛2秋季赛速通攻略",
   "code_url": "https://233leyuan.com/post-detail/2070246086743777280",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "B级90年代复古肌肉车推荐，也是拓荒者门用车，动力足、后驱可控。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "B级90年代复古肌肉车推荐，也是拓荒者门用车，动力足、后驱可控。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1340,8 +1404,9 @@
   "code_source": "233乐园-《地平线5》系列赛2秋季赛速通攻略",
   "code_url": "https://233leyuan.com/post-detail/2070246086743777280",
   "verification": "已验证",
-  "acquisition": "车房宝物（免费获得）",
-  "rationale": "B级90年代复古肌肉车推荐，车房宝物零门槛获取，测速照相从坡上冲下去轻松320+。"
+  "acquisition": "谷仓发现",
+  "rationale": "B级90年代复古肌肉车推荐，车房宝物零门槛获取，测速照相从坡上冲下去轻松320+。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1354,8 +1419,9 @@
   "code_source": "233乐园-《地平线5》系列赛2秋季赛速通攻略",
   "code_url": "https://233leyuan.com/post-detail/2070246086743777280",
   "verification": "已验证",
-  "acquisition": "车房宝物（免费获得）",
-  "rationale": "A级90年代复古超跑终极考验推荐，车房宝物免费拿，大马力后驱，操控需要适应。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "A级90年代复古超跑终极考验推荐，车房宝物免费拿，大马力后驱，操控需要适应。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1368,8 +1434,9 @@
   "code_source": "233乐园-《地平线5》系列赛2秋季赛速通攻略",
   "code_url": "https://233leyuan.com/post-detail/2070246086743777280",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "A级90年代复古超跑终极考验首选，极速高、综合强，是90年代超跑里的速度担当。"
+  "acquisition": "抽奖转盘 / 赛季奖励",
+  "rationale": "A级90年代复古超跑终极考验首选，极速高、综合强，是90年代超跑里的速度担当。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1382,8 +1449,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》20220113秋季赛攻略",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2378654",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "危险标志B700三菱组别推荐，宽体帅、带警灯，含金量拉满；泥地操控顶级。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "危险标志B700三菱组别推荐，宽体帅、带警灯，含金量拉满；泥地操控顶级。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1396,8 +1464,9 @@
   "code_source": "360游戏大厅-《极限竞速地平线5》S12春季赛车辆推荐（蚊子-L）",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=634146d324950d147081b25c",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "荒野DLC季节锦标赛「换挡」推荐用车，拉力赛底子，泥地表现稳定。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "荒野DLC季节锦标赛「换挡」推荐用车，拉力赛底子，泥地表现稳定。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1410,8 +1479,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》20220113秋季赛攻略",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2378654",
   "verification": "小黑盒攻略",
-  "acquisition": "车展购买/赛季奖励",
-  "rationale": "A800越野季节赛推荐，大马力两门吉普，爬坡烂路都稳，蛇头也能用但轴距短易翻。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "A800越野季节赛推荐，大马力两门吉普，爬坡烂路都稳，蛇头也能用但轴距短易翻。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1424,8 +1494,9 @@
   "code_source": "steamXO-《极限竞速地平线5》S12秋季赛车辆推荐",
   "code_url": "https://www.steamxo.com/2022/09/22/2614675",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节锦标赛「越野奥德赛」推荐用车，奔驰皮卡底盘稳、直线快，适合短道冲刺式越野。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛「越野奥德赛」推荐用车，奔驰皮卡底盘稳、直线快，适合短道冲刺式越野。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1438,8 +1509,9 @@
   "code_source": "steamXO-《极限竞速地平线5》S12秋季赛车辆推荐",
   "code_url": "https://www.steamxo.com/2022/09/22/2614675",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节锦标赛「橙色警报」推荐2，高性能SUV，雪地危险环道表现稳，适合撞墙跑法。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛「橙色警报」推荐2，高性能SUV，雪地危险环道表现稳，适合撞墙跑法。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1452,8 +1524,9 @@
   "code_source": "360游戏大厅-《极限竞速地平线5》S12秋季赛车辆推荐",
   "code_url": "https://v5.360game.360.cn/gknow_article/content?id=632bf4a1a85525eb716529ce",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "季节锦标赛「橙色警报」推荐用车，豪华高性能SUV，操控稳、极速可观。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛「橙色警报」推荐用车，豪华高性能SUV，操控稳、极速可观。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1466,8 +1539,9 @@
   "code_source": "233乐园-《极限竞速地平线5》4月2日秋季季节赛攻略",
   "code_url": "https://233leyuan.com/post-detail/1961771382921165481",
   "verification": "已验证",
-  "acquisition": "车展购买/季节奖励",
-  "rationale": "季节锦标赛「巨人对决」推荐，轻量越野车，加速操控均衡、便宜好用。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节锦标赛「巨人对决」推荐，轻量越野车，加速操控均衡、便宜好用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1480,8 +1554,9 @@
   "code_source": "233乐园-《极限竞速地平线5》6月18日夏季赛季攻略",
   "code_url": "https://233leyuan.com/post-detail/2067885429016399872",
   "verification": "已验证",
-  "acquisition": "车房宝物（免费获得）",
-  "rationale": "Touge Showdown B级公路推荐，经典野马快背，后驱可控、情怀满分。"
+  "acquisition": "谷仓发现",
+  "rationale": "Touge Showdown B级公路推荐，经典野马快背，后驱可控、情怀满分。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1494,8 +1569,9 @@
   "code_source": "233乐园-《极限竞速地平线5》6月18日夏季赛季攻略",
   "code_url": "https://233leyuan.com/post-detail/2067885429016399872",
   "verification": "已验证",
-  "acquisition": "车展购买/拍卖场",
-  "rationale": "Touge Showdown B级公路推荐，经典肌肉车，低转扭矩充沛，出弯加速猛。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "Touge Showdown B级公路推荐，经典肌肉车，低转扭矩充沛，出弯加速猛。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1508,8 +1584,9 @@
   "code_source": "233乐园-《地平线5》系列赛2秋季赛速通攻略",
   "code_url": "https://233leyuan.com/post-detail/2070246086743777280",
   "verification": "已验证",
-  "acquisition": "车展购买/抽奖",
-  "rationale": "每周挑战必选车辆，A级性能皮卡，加速快、四驱稳，短程冲刺很猛。"
+  "acquisition": "后台商店 / 赛季奖励",
+  "rationale": "每周挑战必选车辆，A级性能皮卡，加速快、四驱稳，短程冲刺很猛。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1522,8 +1599,9 @@
   "code_source": "小黑盒-《极限竞速:地平线5》S2夏季赛指南（调校作者CNLchh）",
   "code_url": "https://api.xiaoheihe.cn/maxnews/app/share/detail/2336563",
   "verification": "小黑盒攻略",
-  "acquisition": "抽奖/赞赏奖励/车展约15万CR",
-  "rationale": "季节赛Eventlab用车，标致207 Super 2000拉力底子，操控灵活，公路和拉力都能跑。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "季节赛Eventlab用车，标致207 Super 2000拉力底子，操控灵活，公路和拉力都能跑。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1564,8 +1642,9 @@
   "code_source": "GamerJournalist-James Blake《Best Cars For Road Racing in Each Class》",
   "code_url": "https://gamerjournalist.com/?p=45105",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买",
-  "rationale": "D级公路赛推荐。轻量化、过弯灵活，适合新手练车；同平台也是很多玩家做漂移调校的热门底子。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "D级公路赛推荐。轻量化、过弯灵活，适合新手练车；同平台也是很多玩家做漂移调校的热门底子。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1578,8 +1657,9 @@
   "code_source": "GINX TV-Ashleigh Klein《The best cars in each class》",
   "code_url": "https://www.ginx.tv/en/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买，约70,000 CR",
-  "rationale": "D级越野/烂路首选，越野评级8.1、起步强。注意这是地形向推荐，铺装路面并不比Mini快。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "D级越野/烂路首选，越野评级8.1、起步强。注意这是地形向推荐，铺装路面并不比Mini快。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1606,8 +1686,9 @@
   "code_source": "CarCody-《Forza Horizon 5: The Best Cars In Each Class》",
   "code_url": "https://carcody.com/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/抽奖（约98,000 CR）",
-  "rationale": "车尾活跃、出弯快，适合短赛道。原文提醒别把宝贵的PI浪费在只服务一小段直道的动力上。"
+  "acquisition": "车展购买",
+  "rationale": "车尾活跃、出弯快，适合短赛道。原文提醒别把宝贵的PI浪费在只服务一小段直道的动力上。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1620,8 +1701,9 @@
   "code_source": "GINX TV-Ashleigh Klein《The best cars in each class》",
   "code_url": "https://www.ginx.tv/en/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买，约103,000 CR；也可抽奖/拍卖场",
-  "rationale": "C级街道、直线、轻度越野都能跑的多面手，还是成就「Long Gone」的关联车（用它跑歌利亚）。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "C级街道、直线、轻度越野都能跑的多面手，还是成就「Long Gone」的关联车（用它跑歌利亚）。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1648,8 +1730,9 @@
   "code_source": "CarCody-《Forza Horizon 5: The Best Cars In Each Class》",
   "code_url": "https://carcody.com/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买，整车约25,000 CR，改满约85,500 CR",
-  "rationale": "2026年B700公路赛的头号推荐：换1.6L VVT发动机加机械增压、宽体和赛用减重后刚好700 PI，便宜又能打。缺点是高速冲刺极速不足。"
+  "acquisition": "车展购买",
+  "rationale": "2026年B700公路赛的头号推荐：换1.6L VVT发动机加机械增压、宽体和赛用减重后刚好700 PI，便宜又能打。缺点是高速冲刺极速不足。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1662,8 +1745,9 @@
   "code_source": "ForzaFire-Best B Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-b-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买；含改装约64,100 CR",
-  "rationale": "ForzaFire B级公路榜第1。前驱、改装便宜，Turbo动力让它在B组里很能跑。"
+  "acquisition": "车展购买",
+  "rationale": "ForzaFire B级公路榜第1。前驱、改装便宜，Turbo动力让它在B组里很能跑。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1676,8 +1760,9 @@
   "code_source": "CarCody-《Forza Horizon 5: The Best Cars In Each Class》",
   "code_url": "https://carcody.com/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/车展；B级改满约386,850 CR",
-  "rationale": "直线专家，加速非常猛；同一台车也能压到A级用。后驱，油门给太贪会打滑，适合直道多的图。"
+  "acquisition": "谷仓发现",
+  "rationale": "直线专家，加速非常猛；同一台车也能压到A级用。后驱，油门给太贪会打滑，适合直道多的图。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1690,8 +1775,9 @@
   "code_source": "ForzaFire-Best B Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-b-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买；含改装约88,000 CR",
-  "rationale": "B级泥地榜第3。短轴距四驱，速度上来后比Scout更稳，适合想兼顾加速与可控的玩家。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "B级泥地榜第3。短轴距四驱，速度上来后比Scout更稳，适合想兼顾加速与可控的玩家。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1704,8 +1790,9 @@
   "code_source": "CarCody-《Forza Horizon 5: The Best Cars In Each Class》",
   "code_url": "https://carcody.com/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买；含改装约115,100 CR",
-  "rationale": "被称为B级「跨界撞击工具」：块头大、能硬扛地形，适合人多车杂的越野局。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "被称为B级「跨界撞击工具」：块头大、能硬扛地形，适合人多车杂的越野局。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1718,8 +1805,9 @@
   "code_source": "Steam 社区指南-《Forza Horizon 5 Car Guide》",
   "code_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3513284320",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/赛季奖励",
-  "rationale": "B级泥地推荐，轻巧灵活，早期拿到就能用；游戏开场 showcase 活动附近就能接触到的入门拉力车。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "B级泥地推荐，轻巧灵活，早期拿到就能用；游戏开场 showcase 活动附近就能接触到的入门拉力车。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1732,8 +1820,9 @@
   "code_source": "ForzaFire-Best A Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-a-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/车展；含改装约149,350 CR",
-  "rationale": "ForzaFire A级公路榜第1。国内俗称「GTR」，四驱稳、上手门槛低，改到800 PI后综合性能很强。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "ForzaFire A级公路榜第1。国内俗称「GTR」，四驱稳、上手门槛低，改到800 PI后综合性能很强。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1746,8 +1835,9 @@
   "code_source": "IGN-《Best A Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_A_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买约37,000 CR；拍卖场/抽奖",
-  "rationale": "IGN与GINX共同推荐的A级全能车。GTR经典外观、价格不贵，装对升级后能压过同级大多数车，预算党首选。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "IGN与GINX共同推荐的A级全能车。GTR经典外观、价格不贵，装对升级后能压过同级大多数车，预算党首选。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1760,8 +1850,9 @@
   "code_source": "ForzaFire-Best A Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-a-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/后台；含改装约113,300 CR",
-  "rationale": "A级公路榜第4，澳洲性能轿车。动力足、底子稳，属于比较冷门但数据很强的选择。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "A级公路榜第4，澳洲性能轿车。动力足、底子稳，属于比较冷门但数据很强的选择。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1774,8 +1865,9 @@
   "code_source": "ForzaFire-Best A Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-a-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/拍卖场；含改装约126,900 CR",
-  "rationale": "A级公路榜第6。极轻、转向精准，典型赛道玩具；技术型小图比堆马力的车更快。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "A级公路榜第6。极轻、转向精准，典型赛道玩具；技术型小图比堆马力的车更快。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1788,8 +1880,9 @@
   "code_source": "ForzaFire-Best A Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-a-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车房宝物（免费获得）；含改装约136,700 CR",
-  "rationale": "A级公路榜第7，居然是台老SUV。车房宝物免费拿，改完在短程跨界和公路都能用。"
+  "acquisition": "谷仓发现",
+  "rationale": "A级公路榜第7，居然是台老SUV。车房宝物免费拿，改完在短程跨界和公路都能用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1830,8 +1923,9 @@
   "code_source": "CarCody-《Forza Horizon 5: The Best Cars In Each Class》",
   "code_url": "https://carcody.com/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "游戏开局赠送",
-  "rationale": "开局就送，是很好的A级跨界底子；社区调校一装就能打AI，新手不用先攒钱。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "开局就送，是很好的A级跨界底子；社区调校一装就能打AI，新手不用先攒钱。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1844,8 +1938,9 @@
   "code_source": "Steam 社区指南-《Forza Horizon 5 Car Guide》",
   "code_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3513284320",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买",
-  "rationale": "经典的四驱拉力底子，A级泥地稳定又宽容，价格便宜，A和S1都能调。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "经典的四驱拉力底子，A级泥地稳定又宽容，价格便宜，A和S1都能调。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1872,8 +1967,9 @@
   "code_source": "ForzaFire-Best A Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-a-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/拍卖场；含改装约133,950 CR",
-  "rationale": "A级泥地榜第3。松散路面操控好、过弯保速能力强，是B/A级拉力局里最稳的一档。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "A级泥地榜第3。松散路面操控好、过弯保速能力强，是B/A级拉力局里最稳的一档。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1886,8 +1982,9 @@
   "code_source": "Gamepur-Jarren Kerr《Best Rally Cars in Forza Horizon 5》",
   "code_url": "https://www.gamepur.com/guides/best-rally-cars-in-forza-horizon-5",
   "verification": "外网攻略/待验证",
-  "acquisition": "欢迎包内含；拍卖场约50,000 CR",
-  "rationale": "欢迎包送的EVO X，便宜又全面的入门拉力车，各项都不突出但绝不会掉链子，还能继续改。"
+  "acquisition": "Autoshow DLC",
+  "rationale": "欢迎包送的EVO X，便宜又全面的入门拉力车，各项都不突出但绝不会掉链子，还能继续改。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1900,8 +1997,9 @@
   "code_source": "IGN-《Best S1 Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_S1_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车房宝物（免费获得）",
-  "rationale": "车房宝物免费拿的V12怪兽，大图少弯的S1歌利亚几乎无敌，极速能上400+；缺点是起步慢、挡位顿挫大。"
+  "acquisition": "谷仓发现",
+  "rationale": "车房宝物免费拿的V12怪兽，大图少弯的S1歌利亚几乎无敌，极速能上400+；缺点是起步慢、挡位顿挫大。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1914,8 +2012,9 @@
   "code_source": "IGN-《Best S1 Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_S1_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/车展",
-  "rationale": "轻量化+赛车底子，技术型短赛道几乎无敌；直道不快，但弯多的图很难输。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "轻量化+赛车底子，技术型短赛道几乎无敌；直道不快，但弯多的图很难输。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1928,8 +2027,9 @@
   "code_source": "IGN-《Best S1 Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_S1_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场高价/抽奖，车展买不到",
-  "rationale": "IGN称它是最接近「S1最强」的全能车，后驱四驱都能玩；缺点是不在车展，只能拍卖场蹲或抽奖。"
+  "acquisition": "赛季奖励",
+  "rationale": "IGN称它是最接近「S1最强」的全能车，后驱四驱都能玩；缺点是不在车展，只能拍卖场蹲或抽奖。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1942,8 +2042,9 @@
   "code_source": "ForzaFire-Best S1 Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-s1-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场；含改装约933,050 CR",
-  "rationale": "S1泥地榜第6。老派Can-Am赛车，轻、动力猛，泥地榜单里少见的高性能选择。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "S1泥地榜第6。老派Can-Am赛车，轻、动力猛，泥地榜单里少见的高性能选择。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1956,8 +2057,9 @@
   "code_source": "ForzaFire-Best S1 Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-s1-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/拍卖场；含改装约452,700 CR",
-  "rationale": "S1泥地榜第2，很出人意料的柯尼塞格。老款超跑轻、机械感强，调成泥地车效果很好。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "S1泥地榜第2，很出人意料的柯尼塞格。老款超跑轻、机械感强，调成泥地车效果很好。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1970,8 +2072,9 @@
   "code_source": "ForzaFire-Best S1 Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-s1-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/拍卖场；含改装约533,250 CR",
-  "rationale": "S1泥地榜第4。暴力后驱GT，动力过剩，适合喜欢大马力滑着走的玩家。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "S1泥地榜第4。暴力后驱GT，动力过剩，适合喜欢大马力滑着走的玩家。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -1998,8 +2101,9 @@
   "code_source": "StopShop-《Best Cars for Each Class in Forza Horizon 5》(2026)",
   "code_url": "https://stopshop.gg/?p=11825",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买/拍卖场",
-  "rationale": "单座卡丁车式操控，短而技术型的街道赛非常强；长直道吃亏。"
+  "acquisition": "Accolade / 抽奖转盘",
+  "rationale": "单座卡丁车式操控，短而技术型的街道赛非常强；长直道吃亏。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2012,8 +2116,9 @@
   "code_source": "StopShop-《Best Cars for Each Class in Forza Horizon 5》(2026)",
   "code_url": "https://stopshop.gg/?p=11825",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/后台",
-  "rationale": "S1泥地霸主。刚上手比较难控，调好之后在松散路面就是怪物。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "S1泥地霸主。刚上手比较难控，调好之后在松散路面就是怪物。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2026,8 +2131,9 @@
   "code_source": "StopShop-《Best Cars for Each Class in Forza Horizon 5》(2026)",
   "code_url": "https://stopshop.gg/?p=11825",
   "verification": "外网攻略/待验证",
-  "acquisition": "需要 Car Pass DLC",
-  "rationale": "S1跨界赛的第一梯队皮卡，底盘高、抗造；需要Car Pass才能拿到。"
+  "acquisition": "Autoshow DLC",
+  "rationale": "S1跨界赛的第一梯队皮卡，底盘高、抗造；需要Car Pass才能拿到。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2054,8 +2160,9 @@
   "code_source": "IGN-《Best S1 Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_S1_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "购买欢迎包DLC即获得，约185,000 CR",
-  "rationale": "电动车扭矩随叫随到，原厂极速约268mph，起步就有的S1车；不算赛道最强，但上手就能用。"
+  "acquisition": "Autoshow DLC",
+  "rationale": "电动车扭矩随叫随到，原厂极速约268mph，起步就有的S1车；不算赛道最强，但上手就能用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2068,8 +2175,9 @@
   "code_source": "ForzaFire-Best S2 Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-s2-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/车展；含改装约2,082,900 CR",
-  "rationale": "ForzaFire S2公路榜第1。赛道化F40，极速和操控都拉满，是S2公路赛的数据王者。"
+  "acquisition": "谷仓发现",
+  "rationale": "ForzaFire S2公路榜第1。赛道化F40，极速和操控都拉满，是S2公路赛的数据王者。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2082,8 +2190,9 @@
   "code_source": "ForzaFire-Best S2 Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-s2-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场；含改装约2,036,100 CR",
-  "rationale": "S2公路榜第4。赛车版F50，比公路版更极端，下压力和极速都强，适合高速大图。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "S2公路榜第4。赛车版F50，比公路版更极端，下压力和极速都强，适合高速大图。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2096,8 +2205,9 @@
   "code_source": "ForzaFire-Best S2 Cars 排行榜",
   "code_url": "https://www.forzafire.com/best-fh5-s2-cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "可通过 Diablo SV 的车辆精通免费解锁；含改装约1,101,950 CR",
-  "rationale": "S2公路榜第5。大马力后驱赛道牛，可通过车辆精通白嫖，是性价比很高的S2入门。"
+  "acquisition": "Car Mastery / 赛季奖励",
+  "rationale": "S2公路榜第5。大马力后驱赛道牛，可通过车辆精通白嫖，是性价比很高的S2入门。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2124,8 +2234,9 @@
   "code_source": "GINX TV-Ashleigh Klein《The best cars in each class》",
   "code_url": "https://www.ginx.tv/en/forza-horizon-5-the-best-cars-in-each-class",
   "verification": "外网攻略/待验证",
-  "acquisition": "欢迎包免费获得；车展约1,500,000 CR；也可抽奖/拍卖场",
-  "rationale": "操控10、刹车10，抓地极强，调好后高速弯几乎不用减速；欢迎包直接送，省下一大笔CR。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "操控10、刹车10，抓地极强，调好后高速弯几乎不用减速；欢迎包直接送，省下一大笔CR。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2138,8 +2249,9 @@
   "code_source": "IGN-《Best S2 Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_S2_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "车展购买约320,000 CR",
-  "rationale": "AWD、约1400马力，号称全路面都能跑的S2车；同时也是游戏里最强的漂移车之一，一车两用。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "AWD、约1400马力，号称全路面都能跑的S2车；同时也是游戏里最强的漂移车之一，一车两用。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2152,8 +2264,9 @@
   "code_source": "IGN-《Best S2 Class Cars》（Travis Northup 等）",
   "code_url": "https://www.ign.com/wikis/forza-horizon-5/Best_S2_Class_Cars",
   "verification": "外网攻略/待验证",
-  "acquisition": "抽奖/拍卖场（Forza Edition）",
-  "rationale": "SUV黑马，适合弯多的技术型赛道；直线不占优，但开改装SUV跑赢超跑很有节目效果。"
+  "acquisition": "Autoshow DLC",
+  "rationale": "SUV黑马，适合弯多的技术型赛道；直线不占优，但开改装SUV跑赢超跑很有节目效果。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2166,8 +2279,9 @@
   "code_source": "GamerJournalist-James Blake（调校作者 Shadow Racing）",
   "code_url": "https://gamerjournalist.com/?p=45105",
   "verification": "外网攻略/待验证",
-  "acquisition": "拍卖场/车展购买",
-  "rationale": "加速、过弯、极速都出色的S2公路车，操控9.6、刹车10；配Shadow Racing调校码更好开。"
+  "acquisition": "车展购买 / 抽奖转盘",
+  "rationale": "加速、过弯、极速都出色的S2公路车，操控9.6、刹车10；配Shadow Racing调校码更好开。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",
@@ -2194,8 +2308,9 @@
   "code_source": "GamerJournalist-James Blake（调校作者 Don Joewon Song）",
   "code_url": "https://gamerjournalist.com/?p=45105",
   "verification": "外网攻略/待验证",
-  "acquisition": "抽奖/拍卖场（Forza Edition，价格昂贵）",
-  "rationale": "X级基准车，除极速和越野外各项都是10。碳纤维轻量化+FE加成，弯道和Rivals刷圈神器；转向刹车别太猛。"
+  "acquisition": "抽奖转盘 / 赛季奖励",
+  "rationale": "X级基准车，除极速和越野外各项都是10。碳纤维轻量化+FE加成，弯道和Rivals刷圈神器；转向刹车别太猛。",
+  "acquisition_source": "vehicles"
  },
  {
   "game": "fh5",

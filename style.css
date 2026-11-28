@@ -209,6 +209,8 @@ tbody tr:last-child td{border-bottom:none}
 .rec-cell.empty{background:var(--surface-2);display:flex;align-items:center;justify-content:center;color:var(--text-3);font-size:12px}
 .rec-class{display:inline-block;padding:2px 9px;border-radius:5px;color:#fff;font-weight:700;font-size:11px;margin-bottom:8px}
 .rec-car{font-weight:700;font-size:14px;margin-bottom:2px}
+.rec-car.clickable{cursor:pointer;display:inline-block}
+.rec-car.clickable:hover{color:var(--accent);text-decoration:underline}
 .rec-car-zh{color:var(--text-3);font-size:11px;margin-bottom:9px}
 .rec-code-row{display:flex;align-items:center;gap:6px;margin-bottom:7px}
 .code-box{

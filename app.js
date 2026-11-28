@@ -382,14 +382,16 @@ function renderRecs(){
         const codeHtml=hasCode
           ? `<div class="rec-code-row"><span class="code-box" data-code="${esc(r.tuning_code)}" title="点击复制">${esc(r.tuning_code)}</span><button class="copy-btn" data-code="${esc(r.tuning_code)}">复制</button></div>`
           : `<div class="rec-code-row"><span class="code-box empty-code">暂无调校码</span></div>`;
+        const matched=matchVehicle(r.vehicle);
+        const acqText=matched?matched.acquisition.map(acqZh).join(' / '):(r.acquisition||'—');
         return `<div class="rec-cell">
           <span class="rec-class" style="background:${lvColor(lv)}">${lv}</span>
-          <div class="rec-car">${esc(r.vehicle)}</div>
+          <div class="rec-car${matched?' clickable':''}" ${matched?`data-car="${esc(matched.name_en)}"`:''} title="${matched?'点击查看车辆详情':''}">${esc(r.vehicle)}</div>
           <div class="rec-car-zh">${esc(r.vehicle_zh||'')}</div>
           ${codeHtml}
           <div class="rec-meta">
             <span class="verif ${vCls}">${esc(r.verification)}</span>
-            <span>🎯 ${esc(r.acquisition||'—')}</span>
+            <span>🎯 ${esc(acqText)}</span>
             ${r.code_url?`<a href="${esc(r.code_url)}" target="_blank" rel="noopener">来源</a>`:''}
           </div>
           ${r.code_source?`<div class="rec-rationale">来源：${esc(r.code_source)}</div>`:''}
@@ -405,6 +407,9 @@ function renderRecs(){
 
   $('#recMatrix').innerHTML=html;
   $('#recMatrix').onclick=e=>{
+    // 先判断是不是点了车辆名（打开详情弹窗）
+    const carEl=e.target.closest('[data-car]');
+    if(carEl){ openCarModal(carEl.dataset.car); return; }
     const el=e.target.closest('[data-code]'); if(!el)return;
     const code=el.dataset.code;
     navigator.clipboard.writeText(code).then(()=>toast('✓ 调校码已复制: '+code))
@@ -414,6 +419,37 @@ function renderRecs(){
       });
   };
 }
+/* ---------- 推荐车名 → 车辆库记录匹配 ---------- */
+function normName(s){
+  return (s||'').toLowerCase()
+    .replace(/[éèê]/g,'e').replace(/[áà]/g,'a').replace(/[íì]/g,'i')
+    .replace(/[óò]/g,'o').replace(/[úù]/g,'u').replace(/ü/g,'u')
+    .replace(/[^a-z0-9\s]/g,'').replace(/\s+/g,' ').trim();
+}
+function matchVehicle(name){
+  if(!name)return null;
+  const vs=STATE.vehicles;
+  const exact=vs.find(v=>v.name_en===name);
+  if(exact)return exact;
+  const n=normName(name);
+  // 1) 标准化全名匹配
+  let hit=vs.find(v=>normName(v.name_en)===n);
+  if(hit)return hit;
+  // 2) 年份 + 车型 都包含
+  const ym=name.match(/(\d{4})/);
+  if(ym){
+    const year=ym[1];
+    hit=vs.find(v=>String(v.year)===year && n.includes(normName(v.model)));
+    if(hit)return hit;
+  }
+  // 3) 车型名互相包含（较长的一方）
+  hit=vs.find(v=>{
+    const m=normName(v.model);
+    return m.length>4 && (n.includes(m)||m.includes(n));
+  });
+  return hit||null;
+}
+
 function lvColor(lv){
   return {D:'#8a94a3',C:'#5a9e5f',B:'#3b82c4',A:'#8e5fc7',S1:'#e0a02a',S2:'#e8452c',X:'#7a3fd0',R:'#c0392b'}[lv]||'#5b6472';
 }

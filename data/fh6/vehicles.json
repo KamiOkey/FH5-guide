@@ -24,7 +24,8 @@
   "power_hp": 28,
   "weight_lbs": 1257,
   "top_speed_mph": 73.9,
-  "price_cr": 25000
+  "price_cr": 25000,
+  "image": "images/fh5_732.jpg"
  },
  {
   "year": 1980,
@@ -51,7 +52,8 @@
   "power_hp": 140,
   "weight_lbs": 2161,
   "top_speed_mph": 120.0,
-  "price_cr": 125000
+  "price_cr": 125000,
+  "image": "images/fh5_744.jpg"
  },
  {
   "year": 2016,
@@ -78,7 +80,8 @@
   "power_hp": 186,
   "weight_lbs": 2198,
   "top_speed_mph": 138.7,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_742.jpg"
  },
  {
   "year": 2017,
@@ -104,7 +107,8 @@
   "power_hp": 165,
   "weight_lbs": 2477,
   "top_speed_mph": 143.0,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_746.jpg"
  },
  {
   "year": 2001,
@@ -242,7 +246,8 @@
   "power_hp": 115,
   "weight_lbs": 1676,
   "top_speed_mph": 114.2,
-  "price_cr": 343000
+  "price_cr": 343000,
+  "image": "images/fh5_736.jpg"
  },
  {
   "year": 1965,
@@ -270,7 +275,8 @@
   "power_hp": 168,
   "weight_lbs": 1367,
   "top_speed_mph": null,
-  "price_cr": 1200000
+  "price_cr": 1200000,
+  "image": "images/fh5_735.jpg"
  },
  {
   "year": 1968,
@@ -297,7 +303,8 @@
   "power_hp": 245,
   "weight_lbs": 1543,
   "top_speed_mph": null,
-  "price_cr": 3500000
+  "price_cr": 3500000,
+  "image": "images/fh5_734.jpg"
  },
  {
   "year": 1968,
@@ -376,7 +383,8 @@
   "power_hp": 187,
   "weight_lbs": 3186,
   "top_speed_mph": 135.1,
-  "price_cr": 30000
+  "price_cr": 30000,
+  "image": "images/fh5_740.jpg"
  },
  {
   "year": 2007,
@@ -403,7 +411,8 @@
   "power_hp": 450,
   "weight_lbs": 3495,
   "top_speed_mph": 193.4,
-  "price_cr": 312000
+  "price_cr": 312000,
+  "image": "images/fh5_745.jpg"
  },
  {
   "year": 2011,
@@ -456,7 +465,8 @@
   "power_hp": 240,
   "weight_lbs": 2072,
   "top_speed_mph": null,
-  "price_cr": 73000
+  "price_cr": 73000,
+  "image": "images/fh5_743.jpg"
  },
  {
   "year": 2017,
@@ -483,7 +493,8 @@
   "power_hp": 506,
   "weight_lbs": 3749,
   "top_speed_mph": 198.8,
-  "price_cr": 45000
+  "price_cr": 45000,
+  "image": "images/fh5_733.jpg"
  },
  {
   "year": 2021,
@@ -648,8 +659,7 @@
   "power_hp": 780,
   "weight_lbs": 2756,
   "top_speed_mph": null,
-  "price_cr": 3200000,
-  "image": "images/fh5_009.jpg"
+  "price_cr": 3200000
  },
  {
   "year": 2013,
@@ -979,7 +989,8 @@
   "power_hp": 1000,
   "weight_lbs": 2370,
   "top_speed_mph": 215.0,
-  "price_cr": 4200000
+  "price_cr": 4200000,
+  "image": "images/fh5_816.jpg"
  },
  {
   "year": 2023,
@@ -1006,7 +1017,8 @@
   "power_hp": 1140,
   "weight_lbs": 2976,
   "top_speed_mph": null,
-  "price_cr": 2750000
+  "price_cr": 2750000,
+  "image": "images/fh5_798.jpg"
  },
  {
   "year": 1983,
@@ -1228,7 +1240,8 @@
   "power_hp": 335,
   "weight_lbs": 3294,
   "top_speed_mph": null,
-  "price_cr": 35000
+  "price_cr": 35000,
+  "image": "images/fh5_027.jpg"
  },
  {
   "year": 2011,
@@ -1563,7 +1576,7 @@
   "weight_lbs": 4575,
   "top_speed_mph": null,
   "price_cr": 83000,
-  "image": "images/fh5_703.jpg"
+  "image": "images/fh5_649.jpg"
  },
  {
   "year": 2021,
@@ -1699,7 +1712,8 @@
   "power_hp": 63,
   "weight_lbs": 1587,
   "top_speed_mph": 117.5,
-  "price_cr": 38000
+  "price_cr": 38000,
+  "image": "images/fh5_870.jpg"
  },
  {
   "year": 2014,
@@ -1782,7 +1796,8 @@
   "power_hp": 626,
   "weight_lbs": 5322,
   "top_speed_mph": 210.6,
-  "price_cr": 170000
+  "price_cr": 170000,
+  "image": "images/fh5_817.jpg"
  },
  {
   "year": 2025,
@@ -1919,8 +1934,7 @@
   "power_hp": 192,
   "weight_lbs": 2762,
   "top_speed_mph": 155.5,
-  "price_cr": 250000,
-  "image": "images/fh5_054.jpg"
+  "price_cr": 250000
  },
  {
   "year": 1988,
@@ -1975,7 +1989,8 @@
   "power_hp": 372,
   "weight_lbs": 4240,
   "top_speed_mph": null,
-  "price_cr": 135000
+  "price_cr": 135000,
+  "image": "images/fh5_757.jpg"
  },
  {
   "year": 1995,
@@ -2199,7 +2214,8 @@
   "power_hp": 444,
   "weight_lbs": 3408,
   "top_speed_mph": 199.2,
-  "price_cr": 198000
+  "price_cr": 198000,
+  "image": "images/fh5_643.jpg"
  },
  {
   "year": 2011,
@@ -2505,7 +2521,8 @@
   "power_hp": 516,
   "weight_lbs": 5534,
   "top_speed_mph": 124.7,
-  "price_cr": 37000
+  "price_cr": 37000,
+  "image": "images/fh5_759.jpg"
  },
  {
   "year": 2022,
@@ -2532,7 +2549,8 @@
   "power_hp": 626,
   "weight_lbs": 4023,
   "top_speed_mph": null,
-  "price_cr": 150000
+  "price_cr": 150000,
+  "image": "images/fh5_894.jpg"
  },
  {
   "year": 2023,
@@ -2559,7 +2577,8 @@
   "power_hp": 453,
   "weight_lbs": 3748,
   "top_speed_mph": null,
-  "price_cr": 67000
+  "price_cr": 67000,
+  "image": "images/fh5_760.jpg"
  },
  {
   "year": 2023,
@@ -3224,7 +3243,8 @@
   "power_hp": 175,
   "weight_lbs": 3936,
   "top_speed_mph": null,
-  "price_cr": 49000
+  "price_cr": 49000,
+  "image": "images/fh5_707.jpg"
  },
  {
   "year": 1979,
@@ -3586,7 +3606,8 @@
   "power_hp": 420,
   "weight_lbs": 5100,
   "top_speed_mph": null,
-  "price_cr": 43000
+  "price_cr": 43000,
+  "image": "images/fh5_782.jpg"
  },
  {
   "year": 2023,
@@ -3614,7 +3635,7 @@
   "weight_lbs": 3557,
   "top_speed_mph": 194.0,
   "price_cr": 155000,
-  "image": "images/fh5_096.jpg"
+  "image": "images/fh5_772.jpg"
  },
  {
   "year": 2024,
@@ -3640,8 +3661,7 @@
   "power_hp": 650,
   "weight_lbs": 3907,
   "top_speed_mph": 185.6,
-  "price_cr": 250000,
-  "image": "images/fh5_098.jpg"
+  "price_cr": 250000
  },
  {
   "year": 2024,
@@ -3668,7 +3688,8 @@
   "power_hp": 645,
   "weight_lbs": 3890,
   "top_speed_mph": 200.3,
-  "price_cr": 114000
+  "price_cr": 114000,
+  "image": "images/fh5_762.jpg"
  },
  {
   "year": 1970,
@@ -3908,8 +3929,7 @@
   "power_hp": 707,
   "weight_lbs": 4650,
   "top_speed_mph": null,
-  "price_cr": 150000,
-  "image": "images/fh5_104.jpg"
+  "price_cr": 150000
  },
  {
   "year": 2018,
@@ -3962,7 +3982,8 @@
   "power_hp": 850,
   "weight_lbs": 7740,
   "top_speed_mph": null,
-  "price_cr": 275000
+  "price_cr": 275000,
+  "image": "images/fh5_705.jpg"
  },
  {
   "year": 2019,
@@ -4406,7 +4427,8 @@
   "power_hp": 710,
   "weight_lbs": 5534,
   "top_speed_mph": null,
-  "price_cr": 73000
+  "price_cr": 73000,
+  "image": "images/fh5_877.jpg"
  },
  {
   "year": 2022,
@@ -4433,7 +4455,8 @@
   "power_hp": 807,
   "weight_lbs": 4441,
   "top_speed_mph": null,
-  "price_cr": 87000
+  "price_cr": 87000,
+  "image": "images/fh5_897.jpg"
  },
  {
   "year": 2023,
@@ -4676,7 +4699,8 @@
   "power_hp": 542,
   "weight_lbs": 2090,
   "top_speed_mph": null,
-  "price_cr": 3600000
+  "price_cr": 3600000,
+  "image": "images/fh5_786.jpg"
  },
  {
   "year": 1984,
@@ -4759,7 +4783,8 @@
   "power_hp": 691,
   "weight_lbs": 2315,
   "top_speed_mph": 233.9,
-  "price_cr": 3200000
+  "price_cr": 3200000,
+  "image": "images/fh5_523.jpg"
  },
  {
   "year": 1992,
@@ -5452,7 +5477,8 @@
   "power_hp": 611,
   "weight_lbs": 3627,
   "top_speed_mph": 203.7,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_750.jpg"
  },
  {
   "year": 2020,
@@ -5506,7 +5532,8 @@
   "power_hp": 818,
   "weight_lbs": 3472,
   "top_speed_mph": 223.3,
-  "price_cr": 380000
+  "price_cr": 380000,
+  "image": "images/fh5_749.jpg"
  },
  {
   "year": 2024,
@@ -5834,7 +5861,8 @@
   "power_hp": 300,
   "weight_lbs": 3047,
   "top_speed_mph": null,
-  "price_cr": 218000
+  "price_cr": 218000,
+  "image": "images/fh5_728.jpg"
  },
  {
   "year": 1977,
@@ -5918,7 +5946,8 @@
   "power_hp": 185,
   "weight_lbs": 3805,
   "top_speed_mph": null,
-  "price_cr": 45000
+  "price_cr": 45000,
+  "image": "images/fh5_706.jpg"
  },
  {
   "year": 1986,
@@ -6331,8 +6360,7 @@
   "power_hp": 662,
   "weight_lbs": 3898,
   "top_speed_mph": null,
-  "price_cr": 60000,
-  "image": "images/fh5_196.jpg"
+  "price_cr": 60000
  },
  {
   "year": 2014,
@@ -6750,7 +6778,8 @@
   "power_hp": 418,
   "weight_lbs": 5733,
   "top_speed_mph": null,
-  "price_cr": 50000
+  "price_cr": 50000,
+  "image": "images/fh5_766.jpg"
  },
  {
   "year": 2022,
@@ -6803,7 +6832,8 @@
   "power_hp": 276,
   "weight_lbs": 3168,
   "top_speed_mph": null,
-  "price_cr": 34000
+  "price_cr": 34000,
+  "image": "images/fh5_874.jpg"
  },
  {
   "year": 2022,
@@ -6829,7 +6859,8 @@
   "power_hp": 1878,
   "weight_lbs": 4385,
   "top_speed_mph": null,
-  "price_cr": 2000000
+  "price_cr": 2000000,
+  "image": "images/fh5_830.jpg"
  },
  {
   "year": 2023,
@@ -6856,7 +6887,8 @@
   "power_hp": 700,
   "weight_lbs": 6077,
   "top_speed_mph": 170.6,
-  "price_cr": 110000
+  "price_cr": 110000,
+  "image": "images/fh5_837.jpg"
  },
  {
   "year": 2023,
@@ -6910,7 +6942,7 @@
   "weight_lbs": 2657,
   "top_speed_mph": null,
   "price_cr": 26000,
-  "image": "images/fh5_179.jpg"
+  "image": "images/fh5_876.jpg"
  },
  {
   "year": 2024,
@@ -6938,7 +6970,8 @@
   "power_hp": 500,
   "weight_lbs": 3949,
   "top_speed_mph": 184.5,
-  "price_cr": 59000
+  "price_cr": 59000,
+  "image": "images/fh5_855.jpg"
  },
  {
   "year": 2024,
@@ -6966,7 +6999,7 @@
   "weight_lbs": 3827,
   "top_speed_mph": 183.1,
   "price_cr": 45000,
-  "image": "images/fh5_192.jpg"
+  "image": "images/fh5_836.jpg"
  },
  {
   "year": 2025,
@@ -7354,7 +7387,8 @@
   "power_hp": 1300,
   "weight_lbs": 3100,
   "top_speed_mph": null,
-  "price_cr": 200000
+  "price_cr": 200000,
+  "image": "images/fh5_715.jpg"
  },
  {
   "year": 2018,
@@ -7464,7 +7498,8 @@
   "power_hp": 280,
   "weight_lbs": 3613,
   "top_speed_mph": 147.9,
-  "price_cr": 46000
+  "price_cr": 46000,
+  "image": "images/fh5_717.jpg"
  },
  {
   "year": 1992,
@@ -7491,7 +7526,8 @@
   "power_hp": 280,
   "weight_lbs": 3800,
   "top_speed_mph": null,
-  "price_cr": 38000
+  "price_cr": 38000,
+  "image": "images/fh5_718.jpg"
  },
  {
   "year": 2022,
@@ -7518,7 +7554,8 @@
   "power_hp": 1026,
   "weight_lbs": 9063,
   "top_speed_mph": null,
-  "price_cr": 95000
+  "price_cr": 95000,
+  "image": "images/fh5_708.jpg"
  },
  {
   "year": 2020,
@@ -8384,8 +8421,7 @@
   "power_hp": 218,
   "weight_lbs": 2800,
   "top_speed_mph": 158.4,
-  "price_cr": 20000,
-  "image": "images/fh5_538.jpg"
+  "price_cr": 20000
  },
  {
   "year": 2015,
@@ -8413,8 +8449,7 @@
   "power_hp": 306,
   "weight_lbs": 3047,
   "top_speed_mph": 178.3,
-  "price_cr": 30000,
-  "image": "images/fh5_538.jpg"
+  "price_cr": 30000
  },
  {
   "year": 2015,
@@ -8552,8 +8587,7 @@
   "power_hp": 315,
   "weight_lbs": 3188,
   "top_speed_mph": 188.0,
-  "price_cr": 43000,
-  "image": "images/fh5_538.jpg"
+  "price_cr": 43000
  },
  {
   "year": 2014,
@@ -8718,7 +8752,8 @@
   "power_hp": 671,
   "weight_lbs": 5450,
   "top_speed_mph": 155.3,
-  "price_cr": 325000
+  "price_cr": 325000,
+  "image": "images/fh5_850.jpg"
  },
  {
   "year": 2023,
@@ -8745,7 +8780,8 @@
   "power_hp": 641,
   "weight_lbs": 4881,
   "top_speed_mph": null,
-  "price_cr": 22000
+  "price_cr": 22000,
+  "image": "images/fh5_856.jpg"
  },
  {
   "year": 1956,
@@ -9020,7 +9056,8 @@
   "power_hp": 542,
   "weight_lbs": 3977,
   "top_speed_mph": 193.1,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_562.jpg"
  },
  {
   "year": 2012,
@@ -9571,7 +9608,8 @@
   "power_hp": 661,
   "weight_lbs": 3794,
   "top_speed_mph": 214.6,
-  "price_cr": 1000000
+  "price_cr": 1000000,
+  "image": "images/fh5_283.jpg"
  },
  {
   "year": 2011,
@@ -9821,7 +9859,8 @@
   "power_hp": 818,
   "weight_lbs": 3190,
   "top_speed_mph": null,
-  "price_cr": 1500000
+  "price_cr": 1500000,
+  "image": "images/fh5_751.jpg"
  },
  {
   "year": 2020,
@@ -9933,7 +9972,8 @@
   "power_hp": 770,
   "weight_lbs": 3858,
   "top_speed_mph": 203.0,
-  "price_cr": 800000
+  "price_cr": 800000,
+  "image": "images/fh5_866.jpg"
  },
  {
   "year": 2021,
@@ -9960,7 +10000,8 @@
   "power_hp": 808,
   "weight_lbs": 4116,
   "top_speed_mph": null,
-  "price_cr": 2100000
+  "price_cr": 2100000,
+  "image": "images/fh5_851.jpg"
  },
  {
   "year": 2022,
@@ -10040,7 +10081,8 @@
   "power_hp": 602,
   "weight_lbs": 3593,
   "top_speed_mph": null,
-  "price_cr": 325000
+  "price_cr": 325000,
+  "image": "images/fh5_900.jpg"
  },
  {
   "year": 2024,
@@ -10120,7 +10162,8 @@
   "power_hp": 190,
   "weight_lbs": 2161,
   "top_speed_mph": 145.3,
-  "price_cr": 680000
+  "price_cr": 680000,
+  "image": "images/fh5_739.jpg"
  },
  {
   "year": 1982,
@@ -10146,7 +10189,8 @@
   "power_hp": 202,
   "weight_lbs": 2540,
   "top_speed_mph": 156.3,
-  "price_cr": 600000
+  "price_cr": 600000,
+  "image": "images/fh5_747.jpg"
  },
  {
   "year": 1986,
@@ -10173,7 +10217,8 @@
   "power_hp": 247,
   "weight_lbs": 2646,
   "top_speed_mph": 140.5,
-  "price_cr": 55000
+  "price_cr": 55000,
+  "image": "images/fh5_741.jpg"
  },
  {
   "year": 1992,
@@ -10200,7 +10245,8 @@
   "power_hp": 210,
   "weight_lbs": 2866,
   "top_speed_mph": 136.2,
-  "price_cr": 110000
+  "price_cr": 110000,
+  "image": "images/fh5_738.jpg"
  },
  {
   "year": 2015,
@@ -10393,7 +10439,8 @@
   "power_hp": 300,
   "weight_lbs": 4929,
   "top_speed_mph": 141.6,
-  "price_cr": 65000
+  "price_cr": 65000,
+  "image": "images/fh5_779.jpg"
  },
  {
   "year": 1997,
@@ -10475,7 +10522,8 @@
   "power_hp": 350,
   "weight_lbs": 2851,
   "top_speed_mph": 185.2,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_825.jpg"
  },
  {
   "year": 2018,
@@ -10502,7 +10550,8 @@
   "power_hp": 430,
   "weight_lbs": 2410,
   "top_speed_mph": 188.3,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_901.jpg"
  },
  {
   "year": 2018,
@@ -10609,7 +10658,8 @@
   "power_hp": 400,
   "weight_lbs": 3097,
   "top_speed_mph": 178.5,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_720.jpg"
  },
  {
   "year": 2024,
@@ -11236,7 +11286,8 @@
   "power_hp": 181,
   "weight_lbs": 2452,
   "top_speed_mph": null,
-  "price_cr": 29000
+  "price_cr": 29000,
+  "image": "images/fh5_868.jpg"
  },
  {
   "year": 1993,
@@ -11319,7 +11370,8 @@
   "power_hp": 592,
   "weight_lbs": 3161,
   "top_speed_mph": null,
-  "price_cr": 105000
+  "price_cr": 105000,
+  "image": "images/fh5_799.jpg"
  },
  {
   "year": 2013,
@@ -11402,7 +11454,8 @@
   "power_hp": 562,
   "weight_lbs": 3201,
   "top_speed_mph": null,
-  "price_cr": 130000
+  "price_cr": 130000,
+  "image": "images/fh5_325.jpg"
  },
  {
   "year": 2018,
@@ -11429,7 +11482,8 @@
   "power_hp": 591,
   "weight_lbs": 2989,
   "top_speed_mph": null,
-  "price_cr": 260000
+  "price_cr": 260000,
+  "image": "images/fh5_328.jpg"
  },
  {
   "year": 2019,
@@ -11511,7 +11565,8 @@
   "power_hp": 755,
   "weight_lbs": 2952,
   "top_speed_mph": 218.7,
-  "price_cr": 358000
+  "price_cr": 358000,
+  "image": "images/fh5_587.jpg"
  },
  {
   "year": 2021,
@@ -11537,7 +11592,8 @@
   "power_hp": 824,
   "weight_lbs": 3258,
   "top_speed_mph": 209.1,
-  "price_cr": 3400000
+  "price_cr": 3400000,
+  "image": "images/fh5_828.jpg"
  },
  {
   "year": 2023,
@@ -11564,7 +11620,8 @@
   "power_hp": 670,
   "weight_lbs": 3384,
   "top_speed_mph": null,
-  "price_cr": 220000
+  "price_cr": 220000,
+  "image": "images/fh5_832.jpg"
  },
  {
   "year": 2025,
@@ -11645,7 +11702,8 @@
   "power_hp": 503,
   "weight_lbs": 3968,
   "top_speed_mph": null,
-  "price_cr": 34000
+  "price_cr": 34000,
+  "image": "images/fh5_332.jpg"
  },
  {
   "year": 2017,
@@ -11726,7 +11784,8 @@
   "power_hp": 630,
   "weight_lbs": 4508,
   "top_speed_mph": null,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_334.jpg"
  },
  {
   "year": 2020,
@@ -11807,7 +11866,8 @@
   "power_hp": 720,
   "weight_lbs": 3616,
   "top_speed_mph": 202.4,
-  "price_cr": 440000
+  "price_cr": 440000,
+  "image": "images/fh5_716.jpg"
  },
  {
   "year": 2021,
@@ -11861,7 +11921,8 @@
   "power_hp": 577,
   "weight_lbs": 4305,
   "top_speed_mph": 203.4,
-  "price_cr": 120000
+  "price_cr": 120000,
+  "image": "images/fh5_824.jpg"
  },
  {
   "year": 2024,
@@ -12081,7 +12142,8 @@
   "power_hp": 661,
   "weight_lbs": 4215,
   "top_speed_mph": null,
-  "price_cr": 360000
+  "price_cr": 360000,
+  "image": "images/fh5_719.jpg"
  },
  {
   "year": 2012,
@@ -12608,7 +12670,8 @@
   "power_hp": 267,
   "weight_lbs": 2778,
   "top_speed_mph": 157.0,
-  "price_cr": 29000
+  "price_cr": 29000,
+  "image": "images/fh5_879.jpg"
  },
  {
   "year": 1995,
@@ -12690,7 +12753,8 @@
   "power_hp": 276,
   "weight_lbs": 4387,
   "top_speed_mph": 126.5,
-  "price_cr": 50000
+  "price_cr": 50000,
+  "image": "images/fh5_871.jpg"
  },
  {
   "year": 2001,
@@ -12798,7 +12862,8 @@
   "power_hp": 949,
   "weight_lbs": 2770,
   "top_speed_mph": 182.8,
-  "price_cr": 90000
+  "price_cr": 90000,
+  "image": "images/fh5_848.jpg"
  },
  {
   "year": 2006,
@@ -13094,7 +13159,8 @@
   "power_hp": 51,
   "weight_lbs": 1543,
   "top_speed_mph": 86.4,
-  "price_cr": 23000
+  "price_cr": 23000,
+  "image": "images/fh5_903.jpg"
  },
  {
   "year": 1987,
@@ -13147,7 +13213,8 @@
   "power_hp": 51,
   "weight_lbs": 1676,
   "top_speed_mph": 84.8,
-  "price_cr": 12000
+  "price_cr": 12000,
+  "image": "images/fh5_905.jpg"
  },
  {
   "year": 1989,
@@ -13174,7 +13241,8 @@
   "power_hp": 72,
   "weight_lbs": 2094,
   "top_speed_mph": 86.2,
-  "price_cr": 19000
+  "price_cr": 19000,
+  "image": "images/fh5_906.jpg"
  },
  {
   "year": 1989,
@@ -13229,8 +13297,7 @@
   "power_hp": 173,
   "weight_lbs": 2513,
   "top_speed_mph": null,
-  "price_cr": 40000,
-  "image": "images/fh5_382.jpg"
+  "price_cr": 40000
  },
  {
   "year": 1990,
@@ -13310,7 +13377,8 @@
   "power_hp": 75,
   "weight_lbs": 1786,
   "top_speed_mph": 96.7,
-  "price_cr": 40000
+  "price_cr": 40000,
+  "image": "images/fh5_904.jpg"
  },
  {
   "year": 1992,
@@ -13716,8 +13784,7 @@
   "power_hp": 281,
   "weight_lbs": 3439,
   "top_speed_mph": null,
-  "price_cr": 200000,
-  "image": "images/fh5_388.jpg"
+  "price_cr": 200000
  },
  {
   "year": 2002,
@@ -13744,8 +13811,7 @@
   "power_hp": 250,
   "weight_lbs": 2734,
   "top_speed_mph": 173.9,
-  "price_cr": 44000,
-  "image": "images/fh5_387.jpg"
+  "price_cr": 44000
  },
  {
   "year": 2003,
@@ -13994,7 +14060,8 @@
   "power_hp": 420,
   "weight_lbs": 3704,
   "top_speed_mph": null,
-  "price_cr": 60000
+  "price_cr": 60000,
+  "image": "images/fh5_891.jpg"
  },
  {
   "year": 2010,
@@ -14077,8 +14144,7 @@
   "power_hp": 739,
   "weight_lbs": 2536,
   "top_speed_mph": null,
-  "price_cr": 4750000,
-  "image": "images/fh5_397.jpg"
+  "price_cr": 4750000
  },
  {
   "year": 2010,
@@ -14105,8 +14171,7 @@
   "power_hp": 678,
   "weight_lbs": 2858,
   "top_speed_mph": null,
-  "price_cr": 4000000,
-  "image": "images/fh5_396.jpg"
+  "price_cr": 4000000
  },
  {
   "year": 2016,
@@ -14160,7 +14225,8 @@
   "power_hp": 838,
   "weight_lbs": 2447,
   "top_speed_mph": 236.1,
-  "price_cr": 2750000
+  "price_cr": 2750000,
+  "image": "images/fh5_721.jpg"
  },
  {
   "year": 1962,
@@ -15326,7 +15392,8 @@
   "power_hp": 493,
   "weight_lbs": 3120,
   "top_speed_mph": 209.4,
-  "price_cr": 190000
+  "price_cr": 190000,
+  "image": "images/fh5_769.jpg"
  },
  {
   "year": 2022,
@@ -15383,7 +15450,7 @@
   "weight_lbs": 3197,
   "top_speed_mph": null,
   "price_cr": 424000,
-  "image": "images/fh5_433.jpg"
+  "image": "images/fh5_887.jpg"
  },
  {
   "year": 2023,
@@ -15409,7 +15476,8 @@
   "power_hp": 473,
   "weight_lbs": 3552,
   "top_speed_mph": 193.3,
-  "price_cr": 390000
+  "price_cr": 390000,
+  "image": "images/fh5_888.jpg"
  },
  {
   "year": 2023,
@@ -15437,7 +15505,7 @@
   "weight_lbs": 3450,
   "top_speed_mph": null,
   "price_cr": 275000,
-  "image": "images/fh5_422.jpg"
+  "image": "images/fh5_890.jpg"
  },
  {
   "year": 2025,
@@ -15683,7 +15751,8 @@
   "power_hp": 227,
   "weight_lbs": 2712,
   "top_speed_mph": 151.2,
-  "price_cr": 58000
+  "price_cr": 58000,
+  "image": "images/fh5_442.jpg"
  },
  {
   "year": 2010,
@@ -15902,7 +15971,8 @@
   "power_hp": 1000,
   "weight_lbs": 2950,
   "top_speed_mph": 243.3,
-  "price_cr": 1000000
+  "price_cr": 1000000,
+  "image": "images/fh5_780.jpg"
  },
  {
   "year": 1993,
@@ -16233,7 +16303,8 @@
   "power_hp": 230,
   "weight_lbs": 3580,
   "top_speed_mph": null,
-  "price_cr": 13000
+  "price_cr": 13000,
+  "image": "images/fh5_886.jpg"
  },
  {
   "year": 1998,
@@ -16510,7 +16581,8 @@
   "power_hp": 341,
   "weight_lbs": 3485,
   "top_speed_mph": 164.9,
-  "price_cr": 250000
+  "price_cr": 250000,
+  "image": "images/fh5_539.jpg"
  },
  {
   "year": 2022,
@@ -16538,7 +16610,7 @@
   "weight_lbs": 2835,
   "top_speed_mph": null,
   "price_cr": 28000,
-  "image": "images/fh5_457.jpg"
+  "image": "images/fh5_795.jpg"
  },
  {
   "year": 2022,
@@ -16593,7 +16665,8 @@
   "power_hp": 271,
   "weight_lbs": 3297,
   "top_speed_mph": null,
-  "price_cr": 25000
+  "price_cr": 25000,
+  "image": "images/fh5_880.jpg"
  },
  {
   "year": 1965,
@@ -16864,7 +16937,8 @@
   "power_hp": 276,
   "weight_lbs": 3395,
   "top_speed_mph": null,
-  "price_cr": 20000
+  "price_cr": 20000,
+  "image": "images/fh5_881.jpg"
  },
  {
   "year": 1991,
@@ -16891,7 +16965,8 @@
   "power_hp": 108,
   "weight_lbs": 2050,
   "top_speed_mph": 119.6,
-  "price_cr": 11000
+  "price_cr": 11000,
+  "image": "images/fh5_873.jpg"
  },
  {
   "year": 1992,
@@ -17136,7 +17211,8 @@
   "power_hp": 276,
   "weight_lbs": 3461,
   "top_speed_mph": 168.6,
-  "price_cr": 18000
+  "price_cr": 18000,
+  "image": "images/fh5_883.jpg"
  },
  {
   "year": 1998,
@@ -17491,7 +17567,8 @@
   "power_hp": 257,
   "weight_lbs": 2888,
   "top_speed_mph": null,
-  "price_cr": 54000
+  "price_cr": 54000,
+  "image": "images/fh5_857.jpg"
  },
  {
   "year": 2022,
@@ -17518,7 +17595,8 @@
   "power_hp": 228,
   "weight_lbs": 2811,
   "top_speed_mph": null,
-  "price_cr": 28000
+  "price_cr": 28000,
+  "image": "images/fh5_730.jpg"
  },
  {
   "year": 2023,
@@ -17545,7 +17623,8 @@
   "power_hp": 301,
   "weight_lbs": 3575,
   "top_speed_mph": 167.6,
-  "price_cr": 31000
+  "price_cr": 31000,
+  "image": "images/fh5_875.jpg"
  },
  {
   "year": 2023,
@@ -18153,7 +18232,7 @@
   "weight_lbs": 3417,
   "top_speed_mph": 166.9,
   "price_cr": 35000,
-  "image": "images/fh5_574.jpg"
+  "image": "images/fh5_768.jpg"
  },
  {
   "year": 2025,

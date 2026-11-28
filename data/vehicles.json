@@ -1592,7 +1592,8 @@
   "power_hp": 542,
   "weight_lbs": 3681.7,
   "top_speed_mph": 202.3,
-  "price_cr": 290000
+  "price_cr": 290000,
+  "image": "images/fh5_032.jpg"
  },
  {
   "year": 2013,
@@ -13420,8 +13421,7 @@
   "power_hp": null,
   "weight_lbs": null,
   "top_speed_mph": null,
-  "price_cr": null,
-  "_kudos_id": 899
+  "price_cr": null
  },
  {
   "year": 2023,
@@ -14083,7 +14083,8 @@
   "power_hp": 661,
   "weight_lbs": 3792.0,
   "top_speed_mph": 214.6,
-  "price_cr": 500000
+  "price_cr": 500000,
+  "image": "images/fh5_283.jpg"
  },
  {
   "year": 2008,
@@ -14109,7 +14110,8 @@
   "power_hp": 641,
   "weight_lbs": 4014.6,
   "top_speed_mph": 218.9,
-  "price_cr": 1375000
+  "price_cr": 1375000,
+  "image": "images/fh5_282.jpg"
  },
  {
   "year": 1999,
@@ -15935,7 +15937,8 @@
   "power_hp": 591,
   "weight_lbs": 2987.3,
   "top_speed_mph": 201.9,
-  "price_cr": 260000
+  "price_cr": 260000,
+  "image": "images/fh5_328.jpg"
  },
  {
   "year": 2018,
@@ -15961,7 +15964,8 @@
   "power_hp": 710,
   "weight_lbs": 3126.2,
   "top_speed_mph": 225.7,
-  "price_cr": 340000
+  "price_cr": 340000,
+  "image": "images/fh5_326.jpg"
  },
  {
   "year": 2018,
@@ -16015,7 +16019,8 @@
   "power_hp": 562,
   "weight_lbs": 3198.9,
   "top_speed_mph": 201.7,
-  "price_cr": 224000
+  "price_cr": 224000,
+  "image": "images/fh5_325.jpg"
  },
  {
   "year": 2015,
@@ -16042,7 +16047,8 @@
   "power_hp": 641,
   "weight_lbs": 3146.0,
   "top_speed_mph": 211.6,
-  "price_cr": 420000
+  "price_cr": 420000,
+  "image": "images/fh5_324.jpg"
  },
  {
   "year": 2014,
@@ -16322,7 +16328,8 @@
   "power_hp": 630,
   "weight_lbs": 4506.2,
   "top_speed_mph": 217.5,
-  "price_cr": 175000
+  "price_cr": 175000,
+  "image": "images/fh5_334.jpg"
  },
  {
   "year": 2018,
@@ -16404,7 +16411,8 @@
   "power_hp": 503,
   "weight_lbs": 3966.1,
   "top_speed_mph": 191.6,
-  "price_cr": 90000
+  "price_cr": 90000,
+  "image": "images/fh5_332.jpg"
  },
  {
   "year": 2015,
@@ -16683,7 +16691,8 @@
   "power_hp": 510,
   "weight_lbs": 3853.7,
   "top_speed_mph": 206.7,
-  "price_cr": 150000
+  "price_cr": 150000,
+  "image": "images/fh5_345.jpg"
  },
  {
   "year": 2012,
@@ -17043,7 +17052,8 @@
   "power_hp": 241,
   "weight_lbs": 2958.6,
   "top_speed_mph": 144.3,
-  "price_cr": 1200000
+  "price_cr": 1200000,
+  "image": "images/fh5_339.jpg"
  },
  {
   "year": 1939,
