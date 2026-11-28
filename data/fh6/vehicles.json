@@ -5273,7 +5273,7 @@
   ],
   "added": "Launch",
   "pi": 957,
-  "pi_class": null,
+  "pi_class": "R",
   "stats": {
    "speed": 8.4,
    "handling": 9.5,

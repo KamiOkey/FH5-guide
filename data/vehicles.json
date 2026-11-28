@@ -638,7 +638,7 @@
   ],
   "added": "Welcome Pack",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.6,
    "handling": 10.0,
@@ -666,7 +666,7 @@
   ],
   "added": "Launch",
   "pi": 963,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.4,
    "handling": 10.0,
@@ -722,7 +722,7 @@
   ],
   "added": "Launch",
   "pi": 924,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 6.3,
    "handling": 8.8,
@@ -776,7 +776,7 @@
   ],
   "added": "Series 28",
   "pi": 978,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -804,7 +804,7 @@
   ],
   "added": "Series 31",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -887,7 +887,7 @@
   ],
   "added": "Launch",
   "pi": 959,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.5,
    "handling": 9.2,
@@ -971,7 +971,7 @@
   ],
   "added": "Series 36",
   "pi": 803,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -999,7 +999,7 @@
   ],
   "added": "Launch",
   "pi": 953,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.7,
    "handling": 9.6,
@@ -1026,7 +1026,7 @@
   ],
   "added": "Launch",
   "pi": 829,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -1995,7 +1995,7 @@
   ],
   "added": "European Auto Car Pack",
   "pi": 928,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2355,7 +2355,7 @@
   ],
   "added": "Series 41",
   "pi": 827,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2493,7 +2493,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 910,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -2799,7 +2799,7 @@
   ],
   "added": "VIP",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.0,
    "handling": 10.0,
@@ -3299,7 +3299,7 @@
   ],
   "added": "Hot Wheels Expansion",
   "pi": 974,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.3,
    "handling": 10.0,
@@ -3327,7 +3327,7 @@
   ],
   "added": "Launch",
   "pi": 958,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 9.6,
    "handling": 9.9,
@@ -3355,7 +3355,7 @@
   ],
   "added": "Launch",
   "pi": 927,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 10.0,
    "handling": 7.9,
@@ -3382,7 +3382,7 @@
   ],
   "added": "Launch",
   "pi": 913,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 9.9,
    "handling": 7.9,
@@ -3632,7 +3632,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 890,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3798,7 +3798,7 @@
   ],
   "added": "Launch",
   "pi": 834,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3826,7 +3826,7 @@
   ],
   "added": "Series 27",
   "pi": 855,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -3853,7 +3853,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 910,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4128,7 +4128,7 @@
   ],
   "added": "Series 33",
   "pi": 919,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -4903,7 +4903,7 @@
   ],
   "added": "American Auto Car Pack",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5070,7 +5070,7 @@
   ],
   "added": "Series 23",
   "pi": 824,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5126,7 +5126,7 @@
   ],
   "added": "Series 41",
   "pi": 802,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5207,7 +5207,7 @@
   ],
   "added": "Series 43",
   "pi": 802,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -5785,7 +5785,7 @@
   ],
   "added": "Super Speed Car Pack",
   "pi": 867,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6138,7 +6138,7 @@
   ],
   "added": "Fast X Car Pack",
   "pi": 831,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6165,7 +6165,7 @@
   ],
   "added": "Fast X Car Pack",
   "pi": 815,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6192,7 +6192,7 @@
   ],
   "added": "Fast X Car Pack",
   "pi": 838,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6219,7 +6219,7 @@
   ],
   "added": "Fast X Car Pack",
   "pi": 855,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6246,7 +6246,7 @@
   ],
   "added": "Fast X Car Pack",
   "pi": 836,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6273,7 +6273,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 892,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6300,7 +6300,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 830,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6327,7 +6327,7 @@
   ],
   "added": "Series 7",
   "pi": 915,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.8,
    "handling": 8.1,
@@ -6382,7 +6382,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 910,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6409,7 +6409,7 @@
   ],
   "added": "Series 7",
   "pi": 891,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6463,7 +6463,7 @@
   ],
   "added": "Car Pass",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.1,
    "handling": 10.0,
@@ -6518,7 +6518,7 @@
   ],
   "added": "Car Pass",
   "pi": 911,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.5,
    "handling": 9.2,
@@ -6711,7 +6711,7 @@
   ],
   "added": "Launch",
   "pi": 979,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.1,
    "handling": 10.0,
@@ -6767,7 +6767,7 @@
   ],
   "added": "Launch",
   "pi": 934,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 9.4,
    "handling": 9.0,
@@ -6795,7 +6795,7 @@
   ],
   "added": "Launch",
   "pi": 952,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -6850,7 +6850,7 @@
   ],
   "added": "Series 13",
   "pi": 924,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.3,
    "handling": 8.9,
@@ -6934,7 +6934,7 @@
   ],
   "added": "Launch",
   "pi": 956,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.4,
    "handling": 10.0,
@@ -7046,7 +7046,7 @@
   ],
   "added": "Launch",
   "pi": 976,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.1,
    "handling": 10.0,
@@ -7157,7 +7157,7 @@
   ],
   "added": "Launch",
   "pi": 947,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7240,7 +7240,7 @@
   ],
   "added": "Series 28",
   "pi": 861,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -7708,7 +7708,7 @@
   ],
   "added": "Acceleration Car Pack",
   "pi": 953,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8235,7 +8235,7 @@
   ],
   "added": "Series 33",
   "pi": 910,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -8847,7 +8847,7 @@
   ],
   "added": "Series 22",
   "pi": 900,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -9708,7 +9708,7 @@
   ],
   "added": "Promo code",
   "pi": 800,
-  "pi_class": "A",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -9735,7 +9735,7 @@
   ],
   "added": "Series 22",
   "pi": 854,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10093,7 +10093,7 @@
   ],
   "added": "Series 22",
   "pi": 822,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10175,7 +10175,7 @@
   ],
   "added": "Horizon Racing Car Pack",
   "pi": 881,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10505,7 +10505,7 @@
   ],
   "added": "Series 28",
   "pi": 936,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10586,7 +10586,7 @@
   ],
   "added": "Hot Wheel Expansion",
   "pi": 964,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 10.0,
    "handling": 9.6,
@@ -10613,7 +10613,7 @@
   ],
   "added": "Series 23",
   "pi": 857,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -10669,7 +10669,7 @@
   ],
   "added": "Launch",
   "pi": 911,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 9.8,
    "handling": 7.4,
@@ -11381,7 +11381,7 @@
   ],
   "added": "Launch",
   "pi": 904,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.6,
    "handling": 6.5,
@@ -11520,7 +11520,7 @@
   ],
   "added": "Launch",
   "pi": 951,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 9.2,
    "handling": 6.7,
@@ -11548,7 +11548,7 @@
   ],
   "added": "Launch",
   "pi": 952,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.8,
    "handling": 6.6,
@@ -11659,7 +11659,7 @@
   ],
   "added": "Hot Wheels Expansion",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 6.8,
    "handling": 10.0,
@@ -11797,7 +11797,7 @@
   ],
   "added": "Series 23",
   "pi": 894,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12103,7 +12103,7 @@
   ],
   "added": "Series 33",
   "pi": 800,
-  "pi_class": "A",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12241,7 +12241,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 809,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12295,7 +12295,7 @@
   ],
   "added": "Series 32",
   "pi": 806,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -12322,7 +12322,7 @@
   ],
   "added": "European Auto Car Pack",
   "pi": 830,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13100,7 +13100,7 @@
   ],
   "added": "Launch",
   "pi": 971,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 10.0,
    "handling": 10.0,
@@ -13128,7 +13128,7 @@
   ],
   "added": "Launch",
   "pi": 980,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 10.0,
    "handling": 9.7,
@@ -13156,7 +13156,7 @@
   ],
   "added": "Launch",
   "pi": 966,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 9.1,
    "handling": 7.9,
@@ -13184,7 +13184,7 @@
   ],
   "added": "Launch",
   "pi": 983,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 10.0,
    "handling": 9.5,
@@ -13241,7 +13241,7 @@
   ],
   "added": "Launch",
   "pi": 965,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.8,
    "handling": 10.0,
@@ -13269,7 +13269,7 @@
   ],
   "added": "Series 29",
   "pi": 870,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13324,7 +13324,7 @@
   ],
   "added": "Super Speed Car Pack",
   "pi": 931,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13407,7 +13407,7 @@
   ],
   "added": "Horizon Realms",
   "pi": 905,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13434,7 +13434,7 @@
   ],
   "added": "Horizon Realms",
   "pi": 836,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13461,7 +13461,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 850,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13489,7 +13489,7 @@
   ],
   "added": "Series 36",
   "pi": 878,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13516,7 +13516,7 @@
   ],
   "added": "Series 34",
   "pi": 865,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13543,7 +13543,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 967,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13625,7 +13625,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 884,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13707,7 +13707,7 @@
   ],
   "added": "Italian Exotics Car Pack",
   "pi": 906,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -13875,7 +13875,7 @@
   ],
   "added": "Launch",
   "pi": 910,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.2,
    "handling": 9.4,
@@ -14014,7 +14014,7 @@
   ],
   "added": "Launch",
   "pi": 998,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 8.4,
    "handling": 10.0,
@@ -14042,7 +14042,7 @@
   ],
   "added": "Launch",
   "pi": 936,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.8,
    "handling": 10.0,
@@ -14621,7 +14621,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 890,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -14870,7 +14870,7 @@
   ],
   "added": "Launch",
   "pi": 994,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": 7.6,
    "handling": 7.9,
@@ -14897,7 +14897,7 @@
   ],
   "added": "Horizon Realms",
   "pi": 833,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15035,7 +15035,7 @@
   ],
   "added": "Series 28",
   "pi": 700,
-  "pi_class": "B",
+  "pi_class": "A",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15175,7 +15175,7 @@
   ],
   "added": "Series 27",
   "pi": 884,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15729,7 +15729,7 @@
   ],
   "added": "Series 32",
   "pi": 860,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15784,7 +15784,7 @@
   ],
   "added": "Series 6",
   "pi": 913,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -15811,7 +15811,7 @@
   ],
   "added": "Acceleration Car Pack",
   "pi": 887,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16112,7 +16112,7 @@
   ],
   "added": "Series 29",
   "pi": 832,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16196,7 +16196,7 @@
   ],
   "added": "Series 22",
   "pi": 884,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16335,7 +16335,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 890,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -16753,7 +16753,7 @@
   ],
   "added": "Series 22",
   "pi": 800,
-  "pi_class": "A",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -17719,7 +17719,7 @@
   ],
   "added": "Series 33",
   "pi": 967,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19408,7 +19408,7 @@
   ],
   "added": "Horizon Racing Car Pack",
   "pi": 985,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -19494,7 +19494,7 @@
   ],
   "added": "Series 29",
   "pi": 900,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20157,7 +20157,7 @@
   ],
   "added": "Series 40",
   "pi": 890,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20185,7 +20185,7 @@
   ],
   "added": "Series 40",
   "pi": 867,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20213,7 +20213,7 @@
   ],
   "added": "Series 40",
   "pi": 800,
-  "pi_class": "A",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20240,7 +20240,7 @@
   ],
   "added": "Series 40",
   "pi": 857,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20267,7 +20267,7 @@
   ],
   "added": "Series 35",
   "pi": 800,
-  "pi_class": "A",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20294,7 +20294,7 @@
   ],
   "added": "Super Speed Car Pack",
   "pi": 850,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20322,7 +20322,7 @@
   ],
   "added": "Series 20",
   "pi": 925,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20654,7 +20654,7 @@
   ],
   "added": "Apex Allstars Car Pack",
   "pi": 890,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -20738,7 +20738,7 @@
   ],
   "added": "Series 33",
   "pi": 910,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22153,7 +22153,7 @@
   ],
   "added": "Series 27",
   "pi": 813,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22235,7 +22235,7 @@
   ],
   "added": "American Auto Car Pack",
   "pi": 918,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -22482,7 +22482,7 @@
   ],
   "added": "Series 29",
   "pi": 915,
-  "pi_class": "",
+  "pi_class": "S2",
   "stats": {
    "speed": null,
    "handling": null,
@@ -24744,7 +24744,7 @@
   ],
   "added": "Series 29",
   "pi": 877,
-  "pi_class": "",
+  "pi_class": "S1",
   "stats": {
    "speed": null,
    "handling": null,

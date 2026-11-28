@@ -115,6 +115,21 @@ function toast(msg){
   const t=$('#toast'); t.textContent=msg; t.classList.add('show');
   clearTimeout(t._timer); t._timer=setTimeout(()=>t.classList.remove('show'),1800);
 }
+/* 按 PI 推导等级（兜底用，防止数据缺 pi_class 时显示 ?） */
+function deriveClass(pi){
+  if(pi==null) return null;
+  if(STATE.game==='fh6'){
+    if(pi>=901)return 'R'; if(pi>=801)return 'S2'; if(pi>=701)return 'S1';
+    if(pi>=601)return 'A'; if(pi>=501)return 'B'; if(pi>=401)return 'C'; return 'D';
+  }
+  if(pi>=999)return 'X'; if(pi>=900)return 'S2'; if(pi>=800)return 'S1';
+  if(pi>=700)return 'A'; if(pi>=600)return 'B'; if(pi>=500)return 'C'; return 'D';
+}
+/* 取车辆的有效等级：优先 pi_class，缺失则按 PI 推导 */
+function effClass(v){
+  if(v.pi_class && CLASS_ORDER.includes((v.pi_class||'').toUpperCase())) return v.pi_class.toUpperCase();
+  return deriveClass(v.pi) || '';
+}
 function lvlBadge(c){
   const k=(c||'').toUpperCase();
   const cls = CLASS_ORDER.includes(k)?k.toLowerCase():'d';
@@ -173,7 +188,7 @@ function initFilters(){
   const vs=STATE.vehicles;
   // 性能等级
   const classes={};
-  vs.forEach(v=>{if(v.pi_class)classes[v.pi_class]=(classes[v.pi_class]||0)+1});
+  vs.forEach(v=>{const c=effClass(v);if(c)classes[c]=(classes[c]||0)+1});
   $('#classFilters').innerHTML=CLASS_ORDER.filter(c=>classes[c]).map(c=>
     `<button class="chip" data-class="${c}">${c} <span style="opacity:.65">${classes[c]}</span></button>`
   ).join('');
@@ -231,7 +246,7 @@ function resetFilters(){
 function applyFilters(){
   const f=STATE.filters;
   let list=STATE.vehicles.filter(v=>{
-    if(f.classes.size && !f.classes.has(v.pi_class))return false;
+    if(f.classes.size && !f.classes.has(effClass(v)))return false;
     if(f.categories.size && !f.categories.has(v.category))return false;
     if(f.makes.size && !f.makes.has(v.make))return false;
     if(f.acqs.size && !v.acquisition.some(a=>f.acqs.has(a)))return false;
@@ -298,7 +313,7 @@ function renderTable(){
     return `<tr>
       <td><div class="car-name clickable" data-car="${esc(v.name_en)}" title="点击查看车辆详情">${esc(v.name_en)}</div><div class="car-zh">${esc(makeZh(v.make))} · ${v.year}</div></td>
       <td><span class="cat-tag">${esc(catZh(v.category))}</span></td>
-      <td class="center">${lvlBadge(v.pi_class)}<span class="pi-val">${v.pi??'—'}</span></td>
+      <td class="center">${lvlBadge(effClass(v))}<span class="pi-val">${v.pi??'—'}</span></td>
       <td class="center">${statBar(v.stats?.speed)}</td>
       <td class="center">${statBar(v.stats?.handling)}</td>
       <td class="center">${statBar(v.stats?.acceleration)}</td>
@@ -432,7 +447,7 @@ $('#exportBtn').addEventListener('click',()=>{
   const list=STATE.filtered||STATE.vehicles;
   const head=['年份','车厂','车型','类别','等级','PI','速度','操控','加速','起步','制动','越野','驱动','马力','重量lbs','获取方式','DLC来源'];
   const rows=list.map(v=>[
-    v.year,v.make,v.model,catZh(v.category),v.pi_class||'',v.pi||'',
+    v.year,v.make,v.model,catZh(v.category),effClass(v)||'',v.pi||'',
     v.stats?.speed??'',v.stats?.handling??'',v.stats?.acceleration??'',v.stats?.launch??'',
     v.stats?.braking??'',v.stats?.offroad??'',v.drivetrain||'',v.power_hp||'',v.weight_lbs||'',
     v.acquisition.map(acqZh).join('/'),v.added||''
@@ -487,7 +502,7 @@ function openCarModal(name){
     <div class="mc-info">
       <div class="mc-bar">
         <div class="mc-drive">${driveSVG(v.drivetrain)}</div>
-        <div class="mc-class">${lvlBadge(v.pi_class)}<span class="mc-pi">${v.pi||'—'}</span></div>
+        <div class="mc-class">${lvlBadge(effClass(v))}<span class="mc-pi">${v.pi||'—'}</span></div>
       </div>
       <div class="mc-rarity ${rcls}"><span>${rzh}</span><span class="mc-download">⇩</span></div>
       <div class="mc-stats">
