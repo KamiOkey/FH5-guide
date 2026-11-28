@@ -276,11 +276,11 @@ tbody tr:last-child td{border-bottom:none}
 .mc-make{font-size:14px;font-weight:600;color:var(--text-2);margin-top:2px;letter-spacing:1px}
 .mc-year{font-size:11px;color:var(--text-3);margin-top:3px}
 .mc-img{
-  width:100%;height:210px;object-fit:contain;background:#fff;display:block;
-  padding:6px 14px;
+  width:100%;height:260px;object-fit:contain;background:#fff;display:block;
+  padding:8px 12px;
 }
 .mc-img-placeholder{
-  width:100%;height:210px;display:flex;align-items:center;justify-content:center;
+  width:100%;height:260px;display:flex;align-items:center;justify-content:center;
   color:var(--text-3);font-size:13px;background:var(--surface-2);
 }
 .mc-info{padding:0 16px 16px}
