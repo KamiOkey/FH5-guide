@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FH5 查攻略助手 · 车辆库与推荐用车</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">H</span>
+    <div>
+      <h1>极限竞速：地平线 5 <span>查攻略助手</span></h1>
+      <p class="subtitle">车辆原厂数据 · 多维筛选 · 分类推荐 · 调校码</p>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <span id="dataBadge" class="badge">数据加载中…</span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-tab="garage">🚗 车辆图鉴</button>
+  <button class="tab" data-tab="recommend">🏆 推荐用车</button>
+  <button class="tab" data-tab="about">ℹ️ 使用说明</button>
+</nav>
+
+<!-- ==================== 车辆图鉴 ==================== -->
+<section id="tab-garage" class="tab-content active">
+  <aside class="filters">
+    <div class="filter-head">
+      <h3>筛选条件</h3>
+      <button id="resetBtn" class="link-btn">重置</button>
+    </div>
+
+    <div class="filter-group">
+      <label>🔍 搜索车名 / 车厂</label>
+      <input type="text" id="searchInput" placeholder="如：911、GTR、奥迪…" autocomplete="off">
+    </div>
+
+    <div class="filter-group">
+      <label>性能等级</label>
+      <div id="classFilters" class="chip-row"></div>
+    </div>
+
+    <div class="filter-group">
+      <label>车辆类别</label>
+      <div id="categoryFilters" class="check-list scroll-sm"></div>
+    </div>
+
+    <div class="filter-group">
+      <label>车厂</label>
+      <div id="makeFilters" class="check-list scroll-md"></div>
+    </div>
+
+    <div class="filter-group">
+      <label>获取方式</label>
+      <div id="acqFilters" class="check-list"></div>
+    </div>
+
+    <div class="filter-group">
+      <label class="toggle-row"><input type="checkbox" id="onlyWithPI"> 仅显示有原厂数据的车</label>
+    </div>
+  </aside>
+
+  <main class="content">
+    <div class="result-bar">
+      <div id="resultCount" class="result-count">—</div>
+      <div class="result-actions">
+        <label>排序：
+          <select id="sortSelect">
+            <option value="pi_desc">PI 从高到低</option>
+            <option value="pi_asc">PI 从低到高</option>
+            <option value="name_asc">车名 A→Z</option>
+            <option value="year_desc">年份 新→旧</option>
+            <option value="speed_desc">速度 高→低</option>
+          </select>
+        </label>
+        <button id="exportBtn" class="btn-small">导出当前结果 CSV</button>
+      </div>
+    </div>
+    <div id="activeChips" class="active-chips"></div>
+    <div class="table-wrap">
+      <table id="vehicleTable">
+        <thead>
+          <tr>
+            <th>车辆</th>
+            <th>类别</th>
+            <th class="center">等级 / PI</th>
+            <th class="center">速度</th>
+            <th class="center">操控</th>
+            <th class="center">加速</th>
+            <th class="center">制动</th>
+            <th class="center">驱动</th>
+            <th>获取方式</th>
+          </tr>
+        </thead>
+        <tbody id="vehicleBody"></tbody>
+      </table>
+    </div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+</section>
+
+<!-- ==================== 推荐用车 ==================== -->
+<section id="tab-recommend" class="tab-content">
+  <div class="rec-intro">
+    <h2>分类 × 性能等级 推荐矩阵</h2>
+    <p>比赛常限制车辆类别与性能等级。下面按类别和等级整理推荐用车，点击调校码即可复制。原厂车 PI 最高到 S2（998），<b>X 级（999+）需升级改装</b>才能达到。</p>
+    <div class="rec-legend">
+      <span><i class="dot ok"></i>已验证</span>
+      <span><i class="dot warn"></i>待验证</span>
+      <span><i class="dot none"></i>无调校码</span>
+      <span class="legend-note">来源以中文社区为主，调校码可能随游戏版本更新失效</span>
+    </div>
+  </div>
+
+  <div class="rec-toolbar">
+    <label>筛选类别：
+      <select id="recCategorySelect"><option value="">全部类别</option></select>
+    </label>
+    <label>筛选等级：
+      <select id="recClassSelect"><option value="">全部等级</option></select>
+    </label>
+    <label>🔍 <input type="text" id="recSearch" placeholder="搜车型 / 调校码…"></label>
+  </div>
+
+  <div id="recMatrix" class="rec-matrix"></div>
+</section>
+
+<!-- ==================== 使用说明 ==================== -->
+<section id="tab-about" class="tab-content">
+  <div class="about-box">
+    <h2>关于这个程序</h2>
+    <ul>
+      <li><b>完全离线</b>：所有数据内置在本地，启动后无需联网。</li>
+      <li><b>车辆图鉴</b>：收录 902 辆车，可按车厂、类别、性能等级、获取方式多维筛选，支持搜索和排序。</li>
+      <li><b>推荐用车</b>：按类别 × 性能等级整理推荐，附调校码与来源链接，点击即可复制。</li>
+      <li><b>更新数据</b>：数据文件在 <code>data/vehicles_raw.json</code> 和 <code>data/recommendations_raw.json</code>，用文本编辑器修改后重启程序即可生效。</li>
+    </ul>
+    <h2>性能等级说明（PI）</h2>
+    <table class="mini-table">
+      <tr><th>等级</th><th>PI 区间</th><th>说明</th></tr>
+      <tr><td><span class="lvl d">D</span></td><td>0–499</td><td>入门级</td></tr>
+      <tr><td><span class="lvl c">C</span></td><td>500–599</td><td>初级</td></tr>
+      <tr><td><span class="lvl b">B</span></td><td>600–699</td><td>中级</td></tr>
+      <tr><td><span class="lvl a">A</span></td><td>700–799</td><td>高级</td></tr>
+      <tr><td><span class="lvl s1">S1</span></td><td>800–899</td><td> supercar 级</td></tr>
+      <tr><td><span class="lvl s2">S2</span></td><td>900–998</td><td>顶级超跑</td></tr>
+      <tr><td><span class="lvl x">X</span></td><td>999+</td><td>需重度改装，原厂不可达</td></tr>
+    </table>
+    <h2>数据来源</h2>
+    <p>车辆基础数据来自公开 FH5 车辆数据集（GitHub Gist），性能数值补全自 Kudos Prime；推荐与调校码搜集自中文社区公开攻略。详情见 <code>data/collection_report.md</code> 和 <code>data/recommendation_report.md</code>。</p>
+    <p class="disclaimer">⚠️ 调校码可能随游戏版本更新而失效；「待验证」条目请自行确认。本程序为玩家个人工具，非官方产品。</p>
+  </div>
+</section>
+
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

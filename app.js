@@ -1,0 +1,382 @@
+/* ============================================================
+   FH5 查攻略助手 - 前端逻辑
+   ============================================================ */
+
+const STATE = {
+  vehicles: [],
+  recs: [],
+  filters: { classes:new Set(), categories:new Set(), makes:new Set(), acqs:new Set(), search:'', onlyPI:false },
+  page: 1,
+  pageSize: 50,
+  sort: 'pi_desc',
+};
+
+/* ---------- 中英映射 ---------- */
+const CLASS_ZH = {D:'D 级',C:'C 级',B:'B 级',A:'A 级',S1:'S1 级',S2:'S2 级',X:'X 级'};
+const CLASS_ORDER = ['D','C','B','A','S1','S2','X'];
+
+const CAT_ZH = {
+  'Backstage, Super Saloons':'后台·超级轿车','Buggies':'沙丘车','Classic Muscle':'经典肌肉车',
+  'Classic Racers':'经典赛车','Classic Rally':'经典拉力','Classic Sports Cars':'经典跑车',
+  'Cult Cars':'邪典名车','Drift Cars':'漂移车','Extreme Track Toys':'极限赛道玩具',
+  'GT Cars':'GT 赛车','Hot Hatch':'小钢炮','Hypercars':'顶级超跑',
+  'Modern Muscle':'现代肌肉车','Modern Rally':'现代拉力','Modern Sports Cars':'现代跑车',
+  'Modern Supercars':'现代超跑','Offroad':'越野车','Pickups & 4x4s':'皮卡与四驱',
+  'Rally Monsters':'拉力赛怪物','Rare Classics':'珍稀经典车','Retro Hot Hatch':'复古小钢炮',
+  'Retro Muscle':'复古肌肉车','Retro Rally':'复古拉力','Retro Saloons':'复古轿车',
+  'Retro Sports Cars':'复古跑车','Retro Supercars':'复古超跑','Rods and Customs':'改装老爷车',
+  'Sports Utility Heroes':'运动型 SUV','Super GT':'超级 GT','Super Hot Hatch':'超级小钢炮',
+  'Super Saloons':'超级轿车','Track Toys':'赛道玩具','Trucks':'卡车',
+  "UTV's":'全地形车 UTV','Unlimited Buggies':'无限沙丘车','Unlimited Offroad':'无限越野',
+  'Vans & Utility':'厢式工具车','Vintage Racers':'古董赛车',
+  // 推荐数据特有的类别（中文社区常用分类）
+  'Drag Cars':'直线加速车','Formula Drift':'漂移方程式','Muscle Cars':'肌肉车',
+  'Street Race':'街道赛','Vintage Stock Cars':'古董房车',
+};
+
+const MAKE_ZH = {
+  'AMC':'AMC','AMG Transport Dynamics':'AMG 运输','ATS':'ATS','Abarth':'阿巴斯','Acura':'讴歌',
+  'Alfa':'阿尔法·罗密欧','Alpine':'Alpine','Alumicraft':'阿鲁米克拉夫特','Apollo':'阿波罗',
+  'Ariel':'阿里尔','Ascari':'阿斯卡里','Aston Martin':'阿斯顿·马丁','Audi':'奥迪',
+  'Austin-Healey':'奥斯汀·希利','Auto':'奥特','Automobili':'汽车联盟','Autozam':'Autozam',
+  'BAC':'BAC','BMW':'宝马','Bentley':'宾利','Brabham':'布拉汉姆','Bugatti':'布加迪',
+  'Buick':'别克','CUPRA':'CUPRA','Cadillac':'凯迪拉克','Can-Am':'Can-Am',
+  'Casey Currie Motorsports':'凯西·柯里','Caterham':'卡特汉姆','Chevrolet':'雪佛兰',
+  'Citroën':'雪铁龙','Czinger':'Czinger','DS Automobiles':'DS','Datsun':'达特桑',
+  'DeBerti':'DeBerti','DeLorean':'德罗宁','Dodge':'道奇','Donkervoort':'Donkervoort',
+  'Eagle':'Eagle','Elemental':'Elemental','Exomotive':'Exomotive','Extreme':'Extreme',
+  'FIAT':'菲亚特','Fast and Furious':'速度与激情','Ferrari':'法拉利','Ford':'福特',
+  'Formula Drift':'Formula Drift','Forsberg Racing':'福斯伯格','Funco Motorsports':'Funco',
+  'GMC':'GMC','Ginetta':'Ginetta','Gordon Murray Automotive':'戈登·默里','HDT':'HDT',
+  'HSV':'HSV','HUMMER':'悍马','Hennessey':'轩尼诗','Holden':'霍尔顿','Honda':'本田',
+  'Hoonigan':'Hoonigan','Hot':'风火轮','Hyundai':'现代','Infiniti':'英菲尼迪',
+  'International':'万国','Italdesign':'意大设计','Jaguar':'捷豹','Jeep':'吉普',
+  'Jimco':'Jimco','KIA':'起亚','KTM':'KTM','Koenigsegg':'科尼赛克','Lamborghini':'兰博基尼',
+  'Lancia':'蓝旗亚','Land Rover':'路虎','Lexus':'雷克萨斯','Lincoln':'林肯',
+  'Local Motors':'Local Motors','Lola':'洛拉','Lotus':'莲花','Lucid':'Lucid',
+  'Lynk & Co':'领克','MG':'名爵','MINI':'MINI','Maserati':'玛莎拉蒂','Mazda':'马自达',
+  'McLaren':'迈凯伦','Mercedes-AMG':'奔驰 AMG','Mercedes-Benz':'奔驰','Mercury':'水星',
+  'Meyers':'Meyers','Mitsubishi':'三菱','Morgan':'摩根','Morris':'莫里斯','Mosler':'Mosler',
+  'NIO':'蔚来','Napier':'Napier','Nissan':'日产','Noble':'Noble','Oldsmobile':'奥兹莫比尔',
+  'Opel':'欧宝','Pagani':'帕加尼','Peel':'Peel','Penhall':'Penhall','Peugeot':'标致',
+  'Plymouth':'普利茅斯','Polaris':'北极星','Pontiac':'庞蒂亚克','Porsche':'保时捷',
+  'RAESR':'RAESR','RJ Anderson':'RJ Anderson','Radical':'Radical','Ram':'Ram',
+  'Reliant':'Reliant','Renault':'雷诺','Rimac':'Rimac','Rivian':'Rivian','Rossion':'Rossion',
+  'SIERRA Cars':'SIERRA','SUBARU':'斯巴鲁','Saleen':'Saleen','Schuppan':'Schuppan',
+  'Shelby':'谢尔比','Spania GTA':'Spania GTA','TVR':'TVR','Toyota':'丰田',
+  'Ultima':'Ultima','Universal Studios':'环球影业','VUHL':'VUHL','Vauxhall':'沃克斯豪尔',
+  'Volkswagen':'大众','Volvo':'沃尔沃','W Motors':'W Motors','Willys':'威利斯',
+  'Wuling':'五菱','Xpeng':'小鹏','Zenvo':'Zenvo',
+};
+
+const ACQ_ZH = {
+  'Autoshow':'车展购买','Autoshow DLC':'车展(DLC)','Wheelspin':'抽奖转盘',
+  'Seasonal':'赛季奖励','Backstage':'后台商店','Accolade':'成就奖励',
+  'Barn Find':'谷仓发现','Car Collection':'收藏奖励','Car Mastery':'精通奖励',
+  'Promotional DLC':'促销 DLC','Store':'商店','Other':'其他',
+};
+const ACQ_HOT = new Set(['Wheelspin','Seasonal','Backstage','Barn Find','Promotional DLC']);
+
+/* ---------- 工具函数 ---------- */
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const catZh = c => CAT_ZH[c] || c;
+const makeZh = m => MAKE_ZH[m] || m;
+const acqZh = a => ACQ_ZH[a] || a;
+const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function toast(msg){
+  const t=$('#toast'); t.textContent=msg; t.classList.add('show');
+  clearTimeout(t._timer); t._timer=setTimeout(()=>t.classList.remove('show'),1800);
+}
+function lvlBadge(c){
+  const k=(c||'').toUpperCase();
+  const cls = CLASS_ORDER.includes(k)?k.toLowerCase():'d';
+  return `<span class="lvl ${cls}">${esc(c||'?')}</span>`;
+}
+function statBar(v){
+  if(v==null) return '<span class="na">—</span>';
+  return `${v}<span class="stat-bar"><i style="width:${Math.min(100,v*10)}%"></i></span>`;
+}
+
+/* ---------- 数据加载 ---------- */
+async function loadData(){
+  const badge=$('#dataBadge');
+  try{
+    const [vr,rr]=await Promise.all([
+      fetch('data/vehicles_raw.json').then(r=>{if(!r.ok)throw 0;return r.json()}),
+      fetch('data/recommendations_raw.json').then(r=>{if(!r.ok)throw 0;return r.json()}),
+    ]);
+    STATE.vehicles=vr; STATE.recs=rr;
+    badge.textContent=`✓ ${vr.length} 辆车 · ${rr.length} 条推荐`;
+    badge.className='badge';
+    initFilters();
+    renderTable();
+    initRecPage();
+  }catch(e){
+    badge.textContent='数据加载失败'; badge.className='badge error';
+  }
+}
+
+/* ---------- 筛选器初始化 ---------- */
+function initFilters(){
+  const vs=STATE.vehicles;
+  // 性能等级
+  const classes={};
+  vs.forEach(v=>{if(v.pi_class)classes[v.pi_class]=(classes[v.pi_class]||0)+1});
+  $('#classFilters').innerHTML=CLASS_ORDER.filter(c=>classes[c]).map(c=>
+    `<button class="chip" data-class="${c}">${c} <span style="opacity:.65">${classes[c]}</span></button>`
+  ).join('');
+  // 类别
+  const cats={}; vs.forEach(v=>cats[v.category]=(cats[v.category]||0)+1);
+  $('#categoryFilters').innerHTML=Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,n])=>
+    `<label class="check-item"><input type="checkbox" data-cat="${esc(c)}"><span>${esc(catZh(c))}</span><span class="count">${n}</span></label>`
+  ).join('');
+  // 车厂
+  const makes={}; vs.forEach(v=>makes[v.make]=(makes[v.make]||0)+1);
+  $('#makeFilters').innerHTML=Object.entries(makes).sort((a,b)=>b[1]-a[1]).map(([m,n])=>
+    `<label class="check-item"><input type="checkbox" data-make="${esc(m)}"><span>${esc(makeZh(m))}</span><span class="count">${n}</span></label>`
+  ).join('');
+  // 获取方式
+  const acqs={};
+  vs.forEach(v=>v.acquisition.forEach(a=>acqs[a]=(acqs[a]||0)+1));
+  $('#acqFilters').innerHTML=Object.entries(acqs).sort((a,b)=>b[1]-a[1]).map(([a,n])=>
+    `<label class="check-item"><input type="checkbox" data-acq="${esc(a)}"><span>${esc(acqZh(a))}</span><span class="count">${n}</span></label>`
+  ).join('');
+
+  // 事件绑定
+  $('#classFilters').addEventListener('click',e=>{
+    const b=e.target.closest('[data-class]'); if(!b)return;
+    const c=b.dataset.class;
+    STATE.filters.classes.has(c)?STATE.filters.classes.delete(c):STATE.filters.classes.add(c);
+    b.classList.toggle('active'); applyFilters();
+  });
+  ['cat','make','acq'].forEach(key=>{
+    const sel={cat:'categories',make:'makes',acq:'acqs'}[key];
+    $(`#${key==='cat'?'category':key==='make'?'make':'acq'}Filters`).addEventListener('change',e=>{
+      const cb=e.target.closest(`[data-${key}]`); if(!cb)return;
+      cb.checked?STATE.filters[sel].add(cb.dataset[key]):STATE.filters[sel].delete(cb.dataset[key]);
+      applyFilters();
+    });
+  });
+  let deb;
+  $('#searchInput').addEventListener('input',e=>{
+    clearTimeout(deb); deb=setTimeout(()=>{STATE.filters.search=e.target.value.trim().toLowerCase();STATE.page=1;applyFilters()},180);
+  });
+  $('#onlyWithPI').addEventListener('change',e=>{STATE.filters.onlyPI=e.target.checked;applyFilters()});
+  $('#sortSelect').addEventListener('change',e=>{STATE.sort=e.target.value;applyFilters()});
+  $('#resetBtn').addEventListener('click',resetFilters);
+}
+
+function resetFilters(){
+  STATE.filters={classes:new Set(),categories:new Set(),makes:new Set(),acqs:new Set(),search:'',onlyPI:false};
+  STATE.page=1;
+  $$('.chip').forEach(c=>c.classList.remove('active'));
+  $$('.check-item input').forEach(c=>c.checked=false);
+  $('#searchInput').value=''; $('#onlyWithPI').checked=false;
+  applyFilters();
+}
+
+/* ---------- 筛选与排序 ---------- */
+function applyFilters(){
+  const f=STATE.filters;
+  let list=STATE.vehicles.filter(v=>{
+    if(f.classes.size && !f.classes.has(v.pi_class))return false;
+    if(f.categories.size && !f.categories.has(v.category))return false;
+    if(f.makes.size && !f.makes.has(v.make))return false;
+    if(f.acqs.size && !v.acquisition.some(a=>f.acqs.has(a)))return false;
+    if(f.onlyPI && !v.pi)return false;
+    if(f.search){
+      const hay=(v.name_en+' '+v.make+' '+v.model+' '+makeZh(v.make)+' '+catZh(v.category)).toLowerCase();
+      if(!hay.includes(f.search))return false;
+    }
+    return true;
+  });
+  const nullLast=(a,b)=>(a==null?1e9:a)-(b==null?1e9:b);
+  list.sort((a,b)=>{
+    switch(STATE.sort){
+      case 'pi_desc': return nullLast(b.pi,a.pi);
+      case 'pi_asc':  return nullLast(a.pi,b.pi);
+      case 'name_asc':return a.name_en.localeCompare(b.name_en);
+      case 'year_desc':return b.year-a.year;
+      case 'speed_desc':return nullLast(b.stats?.speed,a.stats?.speed);
+      default:return 0;
+    }
+  });
+  STATE.filtered=list;
+  renderActiveChips();
+  renderTable();
+}
+
+function renderActiveChips(){
+  const f=STATE.filters, chips=[];
+  f.classes.forEach(c=>chips.push(['class',c,CLASS_ZH[c]]));
+  f.categories.forEach(c=>chips.push(['cat',c,catZh(c)]));
+  f.makes.forEach(m=>chips.push(['make',m,makeZh(m)]));
+  f.acqs.forEach(a=>chips.push(['acq',a,acqZh(a)]));
+  if(f.search)chips.push(['search','',`搜索: ${f.search}`]);
+  if(f.onlyPI)chips.push(['pi','','仅有原厂数据']);
+  const box=$('#activeChips');
+  box.innerHTML=chips.map(([k,v,label])=>`<span class="active-chip">${esc(label)} <span data-k="${k}" data-v="${esc(v)}">×</span></span>`).join('');
+  box.onclick=e=>{
+    const s=e.target.closest('[data-k]'); if(!s)return;
+    const {k,v}=s.dataset;
+    if(k==='search'){STATE.filters.search='';$('#searchInput').value=''}
+    else if(k==='pi'){STATE.filters.onlyPI=false;$('#onlyWithPI').checked=false}
+    else{
+      const set={cat:'categories',make:'makes',acq:'acqs',class:'classes'}[k];
+      STATE.filters[set].delete(v);
+      const sel=document.querySelector(`[data-${k==='class'?'class':k}]`);
+      if(sel){if(k==='class')sel.classList.remove('active');else sel.checked=false}
+    }
+    applyFilters();
+  };
+}
+
+/* ---------- 表格渲染 ---------- */
+function renderTable(){
+  const list=STATE.filtered||STATE.vehicles;
+  const total=list.length, ps=STATE.pageSize;
+  const pages=Math.max(1,Math.ceil(total/ps));
+  if(STATE.page>pages)STATE.page=pages;
+  const slice=list.slice((STATE.page-1)*ps,STATE.page*ps);
+
+  $('#resultCount').innerHTML=`共 <b>${total}</b> 辆车`+(total!==STATE.vehicles.length?` / 全部 ${STATE.vehicles.length}`:'');
+  $('#vehicleBody').innerHTML=slice.map(v=>{
+    const acq=v.acquisition.map(a=>`<span class="acq-tag ${ACQ_HOT.has(a)?'hot':''}">${esc(acqZh(a))}</span>`).join('');
+    const dlc=v.added && v.added!=='Launch'?`<span class="acq-tag" style="background:#f0ecff;color:#6b46a8">${esc(v.added)}</span>`:'';
+    return `<tr>
+      <td><div class="car-name">${esc(v.name_en)}</div><div class="car-zh">${esc(makeZh(v.make))} · ${v.year}</div></td>
+      <td><span class="cat-tag">${esc(catZh(v.category))}</span></td>
+      <td class="center">${lvlBadge(v.pi_class)}<span class="pi-val">${v.pi??'—'}</span></td>
+      <td class="center">${statBar(v.stats?.speed)}</td>
+      <td class="center">${statBar(v.stats?.handling)}</td>
+      <td class="center">${statBar(v.stats?.acceleration)}</td>
+      <td class="center">${statBar(v.stats?.braking)}</td>
+      <td class="center"><span class="drive-tag">${esc((v.drivetrain||'—').toUpperCase())}</span></td>
+      <td>${acq}${dlc}</td>
+    </tr>`;
+  }).join('')||'<tr><td colspan="9" style="text-align:center;padding:40px;color:var(--text-3)">没有符合条件的车辆，试试放宽筛选</td></tr>';
+
+  // 分页
+  const pag=$('#pagination');
+  if(pages>1){
+    let html=`<button ${STATE.page===1?'disabled':''} data-p="${STATE.page-1}">上一页</button>`;
+    const around=[];
+    for(let p=1;p<=pages;p++){
+      if(p===1||p===pages||Math.abs(p-STATE.page)<=2)around.push(p);
+    }
+    let prev=0;
+    around.forEach(p=>{
+      if(prev&&p-prev>1)html+='<span class="page-info">…</span>';
+      html+=`<button class="${p===STATE.page?'cur':''}" data-p="${p}" ${p===STATE.page?'disabled':''}>${p}</button>`;
+      prev=p;
+    });
+    html+=`<button ${STATE.page===pages?'disabled':''} data-p="${STATE.page+1}">下一页</button>`;
+    html+=`<span class="page-info">第 ${STATE.page} / ${pages} 页</span>`;
+    pag.innerHTML=html;
+    pag.onclick=e=>{
+      const b=e.target.closest('[data-p]'); if(!b)return;
+      STATE.page=+b.dataset.p; renderTable(); $('.table-wrap').scrollTop=0;
+    };
+  }else pag.innerHTML='';
+}
+
+/* ---------- 推荐用车 ---------- */
+function initRecPage(){
+  const cats=[...new Set(STATE.recs.map(r=>r.category))].sort();
+  const classes=[...new Set(STATE.recs.map(r=>r.pi_class))].sort((a,b)=>CLASS_ORDER.indexOf(a)-CLASS_ORDER.indexOf(b));
+  $('#recCategorySelect').innerHTML='<option value="">全部类别</option>'+cats.map(c=>`<option value="${esc(c)}">${esc(catZh(c))}</option>`).join('');
+  $('#recClassSelect').innerHTML='<option value="">全部等级</option>'+classes.map(c=>`<option value="${esc(c)}">${CLASS_ZH[c]||c}</option>`).join('');
+  ['recCategorySelect','recClassSelect'].forEach(id=>$('#'+id).addEventListener('change',renderRecs));
+  let deb; $('#recSearch').addEventListener('input',e=>{clearTimeout(deb);deb=setTimeout(renderRecs,180)});
+  renderRecs();
+}
+
+function renderRecs(){
+  const cat=$('#recCategorySelect').value, cls=$('#recClassSelect').value;
+  const q=$('#recSearch').value.trim().toLowerCase();
+  let recs=STATE.recs.filter(r=>
+    (!cat||r.category===cat)&&(!cls||r.pi_class===cls)&&
+    (!q||(r.vehicle+' '+(r.vehicle_zh||'')+' '+r.tuning_code+' '+r.code_source).toLowerCase().includes(q))
+  );
+  // 按类别分组，组内按等级排序
+  const groups={};
+  recs.forEach(r=>{(groups[r.category]=groups[r.category]||[]).push(r)});
+  const allClasses=CLASS_ORDER.filter(c=>recs.some(r=>r.pi_class===c));
+
+  const html=Object.entries(groups).sort((a,b)=>a[0].localeCompare(b[0])).map(([c,items])=>{
+    const zh=catZh(c);
+    const covered=new Set(items.map(r=>r.pi_class)).size;
+    const cells=allClasses.map(lv=>{
+      const list=items.filter(r=>r.pi_class===lv);
+      if(!list.length)return `<div class="rec-cell empty">${lv} 级 · 暂无推荐</div>`;
+      return list.map(r=>{
+        const hasCode=!!r.tuning_code;
+        const vCls=r.verification==='已验证'?'ok':r.verification==='待验证'?'warn':'none';
+        const codeHtml=hasCode
+          ? `<div class="rec-code-row"><span class="code-box" data-code="${esc(r.tuning_code)}" title="点击复制">${esc(r.tuning_code)}</span><button class="copy-btn" data-code="${esc(r.tuning_code)}">复制</button></div>`
+          : `<div class="rec-code-row"><span class="code-box empty-code">暂无调校码</span></div>`;
+        return `<div class="rec-cell">
+          <span class="rec-class" style="background:${lvColor(lv)}">${lv}</span>
+          <div class="rec-car">${esc(r.vehicle)}</div>
+          <div class="rec-car-zh">${esc(r.vehicle_zh||'')}</div>
+          ${codeHtml}
+          <div class="rec-meta">
+            <span class="verif ${vCls}">${esc(r.verification)}</span>
+            <span>🎯 ${esc(r.acquisition||'—')}</span>
+            ${r.code_url?`<a href="${esc(r.code_url)}" target="_blank" rel="noopener">来源</a>`:''}
+          </div>
+          ${r.code_source?`<div class="rec-rationale">来源：${esc(r.code_source)}</div>`:''}
+          ${r.rationale?`<div class="rec-rationale">${esc(r.rationale)}</div>`:''}
+        </div>`;
+      }).join('');
+    }).join('');
+    return `<div class="cat-block">
+      <div class="cat-header"><h3>${esc(zh)}<span class="cat-en">${esc(c)}</span></h3><span class="coverage">覆盖 ${covered} 个等级</span></div>
+      <div class="rec-grid">${cells}</div>
+    </div>`;
+  }).join('')||'<div style="text-align:center;padding:60px;color:var(--text-3)">没有匹配的推荐</div>';
+
+  $('#recMatrix').innerHTML=html;
+  $('#recMatrix').onclick=e=>{
+    const el=e.target.closest('[data-code]'); if(!el)return;
+    const code=el.dataset.code;
+    navigator.clipboard.writeText(code).then(()=>toast('✓ 调校码已复制: '+code))
+      .catch(()=>{
+        const ta=document.createElement('textarea');ta.value=code;document.body.appendChild(ta);
+        ta.select();document.execCommand('copy');ta.remove();toast('✓ 调校码已复制: '+code);
+      });
+  };
+}
+function lvColor(lv){
+  return {D:'#8a94a3',C:'#5a9e5f',B:'#3b82c4',A:'#8e5fc7',S1:'#e0a02a',S2:'#e8452c',X:'#7a3fd0'}[lv]||'#5b6472';
+}
+
+/* ---------- 标签切换 ---------- */
+$$('.tab').forEach(t=>t.addEventListener('click',()=>{
+  $$('.tab').forEach(x=>x.classList.remove('active'));
+  $$('.tab-content').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');
+  $('#tab-'+t.dataset.tab).classList.add('active');
+}));
+
+/* ---------- CSV 导出 ---------- */
+$('#exportBtn').addEventListener('click',()=>{
+  const list=STATE.filtered||STATE.vehicles;
+  const head=['年份','车厂','车型','类别','等级','PI','速度','操控','加速','起步','制动','越野','驱动','马力','重量lbs','获取方式','DLC来源'];
+  const rows=list.map(v=>[
+    v.year,v.make,v.model,catZh(v.category),v.pi_class||'',v.pi||'',
+    v.stats?.speed??'',v.stats?.handling??'',v.stats?.acceleration??'',v.stats?.launch??'',
+    v.stats?.braking??'',v.stats?.offroad??'',v.drivetrain||'',v.power_hp||'',v.weight_lbs||'',
+    v.acquisition.map(acqZh).join('/'),v.added||''
+  ]);
+  const csv='\uFEFF'+[head,...rows].map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(',')).join('\r\n');
+  const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='FH5车辆筛选结果.csv';a.click();URL.revokeObjectURL(a.href);
+  toast(`✓ 已导出 ${list.length} 辆车`);
+});
+
+/* ---------- 启动 ---------- */
+loadData();
